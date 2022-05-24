@@ -1,8 +1,9 @@
-### Última atualização: 13.mai.2022
+### Última atualização: 24.mai.2022
 
 # MARP
 
 ## Listas fragmentadas sem marcadores (bullets)
+
 ```markdown
 <div data-marpit-fragment>
 
