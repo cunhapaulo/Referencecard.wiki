@@ -1,10 +1,5 @@
 ### Última atualização: 01.jun.2022
 
-<br><br><br><br><br><br>
-
-# MARKDOWN
-<br>
-
 ## COMENTÁRIOS
 - Comentários para o código:
   ```markdown
