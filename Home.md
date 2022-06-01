@@ -1,7 +1,7 @@
 Welcome to my _Reference Card_ page.
 
-I hope this remarks are useful to the greater number of people possible!
-Sugestions are very welcome!
+I hope these observations are useful to as many people as possible!!
+Suggestions are most welcome!
 
 ###  Topics:
 - [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
