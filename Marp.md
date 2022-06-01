@@ -1,3 +1,13 @@
+## Special commands
+
+```markdown
+---
+
+### <!--fit--> :ok_hand:
+
+---
+```
+
 ## Divisor de Slides
 
 ```markdown
