@@ -4,8 +4,9 @@ I hope this remarks are useful to the greater number of people possible!
 Sugestions are very welcome!
 
 ## Topics:
-- [LaTeX]()
+- [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
 - [Markdown to LaTeX via Pandoc]()
+- [Marp]()
 
 
 Thanks!
