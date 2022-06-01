@@ -5,6 +5,4 @@ Sugestions are very welcome!
 
 Thanks!
 
-Paulo Cunha
-Belém - Brasil 
-June 2022.
+Paulo Cunha - June 2022.
