@@ -1,7 +1,7 @@
-### Última atualização: 01.jun.2022
+## Coding Comments
 
-## COMENTÁRIOS
-- Comentários para o código:
+Header comments to separate slides in a deck:
+
   ```markdown
   <!-- 
   #~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#~#
@@ -12,13 +12,15 @@
   <!-- -:-:-:-:-:-:-:-:-:-:-:-: [ SLIDE ] :-:-:-:-:-:-:-:-:-:-:-:-:- -->
   ```
 
-.
-## COLUNAS
-> **Referência**: [Documentação do PANDOC - Columns](https://pandoc.org/MANUAL.html#columns)
-- **SIMPLES**:
+## Multiple Colunas
+
+Reference: [PANDOC on columns](https://pandoc.org/MANUAL.html#columns)
+
+- Slide with header and two columns:
+
   ```markdown
 
-  ## Simple
+  ## Header
 
   ::: columns
   :::: column
@@ -30,7 +32,8 @@
   :::
   ```
 
-- **SIMPLES and aligned to the center**:
+
+- Slide with header and two center-aligned columns:
   ```markdown
 
   ## Simple
