@@ -1,3 +1,7 @@
+## Comandos importantes
+- `\xspace` acrescenta, de forma inteligente, espaços ao final de um texto definido através de um `\def`.
+- `\def \name {definition}`
+
 ## ARGUMENTOS NO CABEÇALHO YAML
 
 - `aspectratio=169:` muda a razão de proporção.
