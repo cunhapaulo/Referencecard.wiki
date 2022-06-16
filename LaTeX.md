@@ -7,15 +7,22 @@
 
 ### Definições
   ```latex
-  \def \askesis     {\textit{áskesis}\xspace}
+  \def \askesis {\textit{áskesis}\xspace}
   ```
 
 ## Escrever em mais de um idioma (`Multilingual text`)
 ```latex
+% No cabeçalho:
 \usepackage[english, german, greek, main=brazilian]{babel}
 \babelprovide[import]{greek}
 
+% Uso no corpo do texto:
 \foreignlanguage{greek}{αλέθεια}
+
+% macros criadas para simplificar:
+\newcommand{\grego}[2] {\foreignlanguage{greek}{#1}, \textit{#2}\xspace }
+\def \aleteia     {\grego{αλέθεια}{alétheia}}
+
 ```
 
 ## Comandos importantes
