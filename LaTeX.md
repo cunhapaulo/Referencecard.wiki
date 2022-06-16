@@ -1,11 +1,22 @@
-- ## Escrever em mais de um idioma
+## Ampliando o LaTeX
+
+- ### Escrever novos comandos
+  ```latex
+  \newcommand{\NAME}[NUMBER] { COMMANDS }
+```
+
+- ### Definições
+  ```latex
+  \def \askesis     {\textit{áskesis}\xspace}
+  ```
+
+## Escrever em mais de um idioma (`Multilingual text`)
 ```latex
 \usepackage[english, german, greek, main=brazilian]{babel}
 \babelprovide[import]{greek}
 
 \foreignlanguage{greek}{αλέθεια}
 ```
-
 
 ## Comandos importantes
 - `\xspace` acrescenta, de forma inteligente, espaços ao final de um texto definido através de um `\def`.
