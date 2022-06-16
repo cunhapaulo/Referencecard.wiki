@@ -1,11 +1,11 @@
 ## Ampliando o LaTeX
 
-- ### Escrever novos comandos
+### Escrever novos comandos
   ```latex
   \newcommand{\NAME}[NUMBER] { COMMANDS }
 ```
 
-- ### Definições
+### Definições
   ```latex
   \def \askesis     {\textit{áskesis}\xspace}
   ```
