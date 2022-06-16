@@ -1,8 +1,17 @@
+- ## Escrever em mais de um idioma
+```latex
+\usepackage[english, german, greek, main=brazilian]{babel}
+\babelprovide[import]{greek}
+
+\foreignlanguage{greek}{αλέθεια}
+```
+
+
 ## Comandos importantes
 - `\xspace` acrescenta, de forma inteligente, espaços ao final de um texto definido através de um `\def`.
 - `\def \name {definition}`
 
-## ARGUMENTOS NO CABEÇALHO YAML
+## Argumentos no Cabeçalho YAML
 
 - `aspectratio=169:` muda a razão de proporção.
 - `header-includes: |` usado para inserir pacotes.
