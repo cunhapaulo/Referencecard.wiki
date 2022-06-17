@@ -22,8 +22,29 @@
 % macros criadas para simplificar:
 \newcommand{\grego}[2] {\foreignlanguage{greek}{#1}, \textit{#2}\xspace }
 \def \aleteia     {\grego{αλέθεια}{alétheia}}
-
 ```
+## Duas figuras em uma mesma linha
+```latex
+\begin{figure}[h]
+\begin{subfigure}[b]{0.385\textwidth}
+      \centering
+      \includegraphics[width=5cm]{./img/tetraktys.jpg}
+      $1+2+3+4=10$
+      \caption{Exemplo de tetraktys.} \label{fig:1a}
+\end{subfigure}
+\begin{subfigure}[b]{0.615\textwidth}
+      \centering
+      \includegraphics[width=8cm]{./img/tetraktys_geometria.png}
+      \caption{Geração a partir da unidade.} \label{fig:1b}
+\end{subfigure}
+\caption{Representações pitagoricas geometrico-numericas das quantidades.}
+\label{fig:1}
+\end{figure}
+```
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/174351910-3f46df1d-f96e-40e5-86cb-cfe672d395c0.png)
+
 
 ## Comandos importantes
 - `\xspace` acrescenta, de forma inteligente, espaços ao final de um texto definido através de um `\def`.
