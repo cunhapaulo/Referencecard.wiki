@@ -55,7 +55,56 @@ Resultado:
 - `aspectratio=169:` muda a razão de proporção.
 - `header-includes: |` usado para inserir pacotes.
 
-.
+## Diagrama
+```latex
+\begin{figure}[h]
+	$$
+		\text{Filosofia}
+		\begin{cases}
+			{\text{Teoria da Ciência}}
+			\begin{cases}
+				{\text{Formal: \textit{Lógica}}} \\ \\
+				{\text{Material: \textbf{\color{blue} \textit{Teoria do Conhecimento}}}}
+				\begin{cases}
+					{\text{\textit{Geral}}}    \\
+					{\text{\textit{Especial}}} \\
+				\end{cases}        \\
+			\end{cases} \\ \\
+
+			{\text{Teoria dos Valores}}
+			\begin{cases}
+				{\text{Éticos}: \textit{Ética}}                     \\
+				{\text{Estéticos}: \textit{Estética}}               \\
+				{\text{Religiosos}: \textit{Filosofia da Religião}} \\
+			\end{cases} \\ \\
+
+			{\text{Concepção do Universo}}
+			\begin{cases}
+				{\text{Metafísica}}
+				\begin{cases}
+					{\text{\textit{Metafísica da Natureza}}} \\
+					{\text{\textit{Metafísica do Espírito}}} \\
+				\end{cases} \\ \\
+				{\text{\textit{Teoria} do Universo}}
+				\begin{cases}
+					{Deus}         \\
+					{Liberdade}    \\
+					{Imortalidade} \\
+				\end{cases} \\
+			\end{cases} \\
+		\end{cases}
+	$$
+	\\
+	\caption{Divisão da Filosofia segundo \citeonline{Hessen1980}.}
+	\label{fig::filosofia}
+\end{figure}
+```
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/174417375-264886ac-718d-4818-bcc8-1b10f6d61117.png)
+
+
+
 ## CÓDIGO LATEX NO TEXTO MARKDOWN:
 
 1. Inserir no cabeçalho YAML a sessão para incluir no cabeçalho **header-includes**:
