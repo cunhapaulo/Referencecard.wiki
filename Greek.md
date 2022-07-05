@@ -1,18 +1,18 @@
 Greek Alphabet (Alfabeto Grego)
 
-| **Caracter**         | **Nome**   | **Caracter**           | **Nome**   |
-|:--------------------:|:----------:|:----------------------:|:----------:|
-| $\alpha$ , A          | a, alpha   | $\nu$, N               | n, nu      |
-| $\beta$, B           | b, beta    | o, O                   | o, omicron |
-| $\delta$, $\Delta$   | d, delta   | $\omega$, $\Omega$     | oh, omega  |
-| $\epsilon$, E        | e, epsilon | $\pi$, $\Pi$           | p, pi      |
-| $\eta$, H            | eh, eta    | $\psi$, $\Psi$         | p, psi     |
-| $\phi$, $\Phi$       | f, phi     | $\chi$, X              | qui, chi   |
-| $\gamma$, $\Gamma$   | g, gamma   | $\rho$, P              | r, rho     |
-| $\iota$, I           | i, iota    | $\sigma$, $\Sigma$     | s, sigma   |
-| $\kappa$, K          | k, kappa   | $\tau$, T              | t, tau     |
-| $\xi$, $\Xi$         | ksi, xi    | $\theta$, $\Theta$     | t, theta   |
-| $\lambda$, $\Lambda$ | l, lambda  | $\upsilon$, $\Upsilon$ | ü, upsilon |
-| $\mu$, M             | m, mu      | $\zeta$, Z             | z, zeta    |
+| Caracter             | Nome       | Caracter             | Nome       |
+|:--------------------:|:----------:|:--------------------:|:----------:|
+| &alpha;, &Alpha;     | a, alpha   | &nu;,&Nu;            | n, nu      |
+| &beta;, &Beta;       | b, beta    | &omicron;, &Omicron; | o, omicron |
+| &delta;, &Delta;     | d, delta   | &omega;, &Omega;     | oh, omega  |
+| &epsilon;, &Epsilon; | e, epsilon | &pi;, &Pi;           | p, pi      |
+| &eta;, &Eta;         | eh, eta    | &psi;, &Psi;         | p, psi     |
+| &phi;, &Phi;         | f, phi     | &chi;, &Chi;         | qui, chi   |
+| &gamma;, &Gamma;     | g, gamma   | &rho;, &Rho;         | r, rho     |
+| &iota;, &Iota;       | i, iota    | &sigma;, &Sigma;     | s, sigma   |
+| &kappa;, &Kappa;     | k, kappa   | &tau;, &Tau;         | t, tau     |
+| &xi;, &Xi;           | ksi, xi    | &theta;, &Theta;     | t, theta   |
+| &lambda;, &Lambda;   | l, lambda  | &upsilon;, &Upsilon; | ü, upsilon |
+| &mu;,&Mu;            | m, mu      | &zeta;, &Zeta;       | z, zeta    |
 
-$\alpha$ 
+ 
