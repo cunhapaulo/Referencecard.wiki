@@ -16,7 +16,6 @@
 | &mu;,&Mu;            | m, mu      | &zeta;, &Zeta;       | z, zeta    |
 
 
-# PDF created from LaTeX
 
 ![image](https://user-images.githubusercontent.com/28146759/177369400-b0b327b6-6f88-4fa9-83e3-75f73124472d.png)
  
