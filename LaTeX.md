@@ -3,8 +3,12 @@
 ### Escrever novos comandos
   ```latex
   \newcommand{\NAME}[NUMBER] { COMMANDS }
-```
-
+  ```
+### Símbolo de desvio (Donald Knuth)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Knuth%27s_dangerous_bend_symbol.svg/90px-Knuth%27s_dangerous_bend_symbol.svg.png?20120422203721)
+  ```latex
+  \newcommand{\dnote}[1]{\begin{tabular}{@{}m{0.12\textwidth}@{}m{0.87\textwidth}@{}}\huge\dbend & {#1}\end{tabular}}
+  ```
 ### Definições
   ```latex
   \def \askesis {\textit{áskesis}\xspace}
