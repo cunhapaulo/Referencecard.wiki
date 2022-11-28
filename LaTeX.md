@@ -12,13 +12,13 @@
   \usepackage{manfnt}
   \usepackage{array}
 
-\newcommand{\dnote}[1]{%
+  \newcommand{\dnote}[1]{%
     % \noindent % I guess this is intended...
     \begin{tabular}{@{}m{0.13\textwidth}@{}m{0.87\textwidth}@{}}%
         \huge\textdbend &#1%
     \end{tabular}%
     \par % ... and this too.
-}
+   }
   ```
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Knuth%27s_dangerous_bend_symbol.svg/90px-Knuth%27s_dangerous_bend_symbol.svg.png?20120422203721)
 
