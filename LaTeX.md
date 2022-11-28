@@ -9,6 +9,14 @@
   ```latex
   \def \askesis {\textit{áskesis}\xspace}
   ```
+### Definições de cores
+  ```latex
+    % Colors
+    \colorlet{darkgreen}{green!50!black}
+    \colorlet{lightgreen}{green!80!black}
+    \colorlet{darkred}{red!90!black}
+    \colorlet{lightred}{red!80!black}
+  ```
 
 ## Escrever em mais de um idioma (`Multilingual text`)
 ```latex
