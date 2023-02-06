@@ -1,5 +1,30 @@
 ## Special commands
 
+## Image Filters
+
+[Image filters](https://marpit.marp.app/image-syntax?id=image-filters)
+You can apply [CSS filters](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) to image through markdown image syntax. Include <filter-name>(:<param>(,<param>...)) to the alternate text of image.
+
+Filters can use in the inline image and [the advanced backgrounds](https://marpit.marp.app/image-syntax?id=advanced-backgrounds).
+
+
+
+Markdown | w/ arguments
+-- | --
+`![blur]()` | `![blur:10px]()`
+`![brightness]()` | `![brightness:1.5]()`
+`![contrast]()` | `![contrast:200%]()`
+`![drop-shadow]()` | `![drop-shadow:0,5px,10px,rgba(0,0,0,.4)]()`
+`![grayscale]()` | `![grayscale:1]()`
+`![hue-rotate]()` | `![hue-rotate:180deg]()`
+`![invert]()` | `![invert:100%]()`
+`![opacity]()` | `![opacity:.5]()`
+`![saturate]()` | `![saturate:2.0]()`
+`![sepia]()` | `![sepia:1.0]()`
+
+
+## Background
+
 ```markdown
 ![bg contain](https://example.com/background.jpg)
 ```
@@ -75,16 +100,4 @@ Hello, world!
 </div>
 </div>
 
-
 ```
-
-
-
-
-
-
-
-
-
-
-
