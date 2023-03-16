@@ -6,7 +6,6 @@
 \usepackage{framed}
 
 \newcommand{\ficha}[1]{
-   \noindent
    \begin{framed}
       \noindent #1
    \end{framed}
