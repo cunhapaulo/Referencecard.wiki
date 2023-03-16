@@ -1,6 +1,6 @@
 ## Comandos usuais:
 
-### Caixa com texto e um frame ao redor
+### Caixa com texto e um frame ao redor:
 ```latex
 
 \usepackage{framed}
