@@ -2,6 +2,9 @@
 
 ### Caixa com texto e um frame ao redor
 ```latex
+
+\usepackage{framed}
+
 \newcommand{\ficha}[1]{
    \noindent
    \begin{framed}
