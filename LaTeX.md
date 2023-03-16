@@ -11,7 +11,7 @@
    \end{framed}
 }
 ```
-
+![image](https://user-images.githubusercontent.com/28146759/225490387-73127e4e-0445-492f-a985-f3c7ae128b40.png)
 
 ### Todos os caracteres em maiúsculo:
 ```latex
