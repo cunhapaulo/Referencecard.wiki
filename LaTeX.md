@@ -1,5 +1,16 @@
 ## Comandos usuais:
 
+### Caixa com texto e um frame ao redor
+```latex
+\newcommand{\ficha}[1]{
+   \noindent
+   \begin{framed}
+      \noindent #1
+   \end{framed}
+}
+```
+
+
 ### Todos os caracteres em maiúsculo:
 ```latex
 \MakeUppercase
