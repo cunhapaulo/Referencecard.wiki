@@ -6,10 +6,19 @@
 \usepackage{framed}
 
 \newcommand{\ficha}[1]{
-   \begin{framed}
-      \noindent #1
-   \end{framed}
+\begin{framed}
+\noindent #1
+\end{framed}
 }
+
+% ---------------------------------------------------------------------------
+% Fichamento Capítulo 1
+% ---------------------------------------------------------------------------
+\ficha{
+SILVEIRA, Cláudia Regina. Capítulo 1 - Pesquisa, Ciência e
+Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianópolis: Publicações do IF-SC, 2011.}
+}
+
 ```
 ![image](https://user-images.githubusercontent.com/28146759/225490387-73127e4e-0445-492f-a985-f3c7ae128b40.png)
 
