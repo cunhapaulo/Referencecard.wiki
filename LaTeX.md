@@ -22,6 +22,46 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 ```
 ![image](https://user-images.githubusercontent.com/28146759/225490387-73127e4e-0445-492f-a985-f3c7ae128b40.png)
 
+### Ficha Bibliográfica
+
+```latex
+% ----------------------------------------------
+% 
+% ----------------------------------------------
+\newcommand{\ficha}[7]{
+\begin{center}
+    \begin{tabular}{| p{16cm} |}
+        \hline
+        \textbf{ASSUNTO:} #1 \\ \hline
+        \textbf{TEMA:} #2  \hfill \textbf{PÁGINA:} #3\\ \hline
+        \textbf{REFERÊNCIA DA OBRA PESQUISADA:} \\
+        #4 \\ \\ %\hline
+        \textbf{RESUMO:} \\ 
+        #5 \\ \\ %\hline
+        \textbf{COMENTÁRIOS E CRÍTICAS:} \\ 
+        #6 \\ \\ %\hline
+        \textbf{CITAÇÕES:} \\ 
+        #7 \\ \\ \hline  
+    \end{tabular} 
+\end{center}    
+}
+
+%%------------------------------------
+%% FORMA DE USO
+%%------------------------------------
+\ficha
+{} % ASSUNTO
+{} % TEMA
+{} % PAGINA
+{} % REFERÊNCIA DA OBRA
+{} % RESUMO
+{} % COMENTARIOS E CRITICAS
+{} % CITACOES
+```
+
+![image](https://user-images.githubusercontent.com/28146759/226602505-0c9689a2-507b-4b6d-adb1-d04644172d2a.png)
+
+
 ### Todos os caracteres em maiúsculo:
 ```latex
 \MakeUppercase
