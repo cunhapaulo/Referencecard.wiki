@@ -30,17 +30,23 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 % ----------------------------------------------
 \newcommand{\ficha}[7]{
 \begin{center}
+    %\singlespacing
     \begin{tabular}{| p{16cm} |}
         \hline
-        \textbf{ASSUNTO:} #1 \\ \hline
-        \textbf{TEMA:} #2  \hfill \textbf{PÁGINA:} #3\\ \hline
-        \textbf{REFERÊNCIA DA OBRA PESQUISADA:} \\
-        #4 \\ \\ %\hline
-        \textbf{RESUMO:} \\ 
+        \textbf{\textsf{ASSUNTO:}} #1 \\ \hline
+        \textbf{\textsf{TEMA:}} #2  \hfill \textbf{\textsf{PÁGINA:}} #3\\ \hline
+        \textbf{\textsf{REFERÊNCIA DA OBRA PESQUISADA:}} \\
+        \hspace{10mm}
+        \begin{minipage}{.85\textwidth}
+        \singlespacing
+        #4 
+        \end{minipage}
+        \\ \\ %\hline
+        \textbf{\textsf{RESUMO:}} \\ 
         #5 \\ \\ %\hline
-        \textbf{COMENTÁRIOS E CRÍTICAS:} \\ 
+        \textbf{\textsf{COMENTÁRIOS E CRÍTICAS:}} \\ 
         #6 \\ \\ %\hline
-        \textbf{CITAÇÕES:} \\ 
+        \textbf{\textsf{CITAÇÕES:}} \\ 
         #7 \\ \\ \hline  
     \end{tabular} 
 \end{center}    
@@ -58,8 +64,9 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 {} % COMENTARIOS E CRITICAS
 {} % CITACOES
 ```
+![image](https://user-images.githubusercontent.com/28146759/226608877-2d180306-1390-46fc-80a9-cff517aa0231.png)
 
-![image](https://user-images.githubusercontent.com/28146759/226602505-0c9689a2-507b-4b6d-adb1-d04644172d2a.png)
+
 
 
 ### Todos os caracteres em maiúsculo:
