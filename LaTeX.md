@@ -103,10 +103,7 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 \end{center}    
 }
 ```
-
-![image](https://user-images.githubusercontent.com/28146759/229292835-bdabc392-16a7-4aa8-b9ba-ef5bea2a5518.png)
-
-
+![image](https://user-images.githubusercontent.com/28146759/229295059-382e867e-f23f-46c6-b49c-5c80bfa0ba57.png)
 
 ### Todos os caracteres em maiúsculo:
 ```latex
