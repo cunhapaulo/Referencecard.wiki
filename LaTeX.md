@@ -36,6 +36,8 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 % ----------------------------------------------
 % 
 % ----------------------------------------------
+\def \cardlmargin {10mm}
+\def \cardwidth   {.9\textwidth}
 \newcommand{\ficha}[7]{
 \begin{center}
     %\singlespacing
@@ -44,18 +46,33 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
         \textbf{\textsf{ASSUNTO:}} #1 \\ \hline
         \textbf{\textsf{TEMA:}} #2  \hfill \textbf{\textsf{PÁGINA:}} #3\\ \hline
         \textbf{\textsf{REFERÊNCIA DA OBRA PESQUISADA:}} \\
-        \hspace{10mm}
-        \begin{minipage}{.85\textwidth}
-        \singlespacing
-        #4 
-        \end{minipage}
+            \hspace{\cardlmargin}
+            \begin{minipage}{\cardwidth}
+            \singlespacing
+            #4 
+            \end{minipage}
         \\ \\ %\hline
-        \textbf{\textsf{RESUMO:}} \\ 
-        #5 \\ \\ %\hline
+        \textbf{\textsf{RESUMO:}} \\
+            \hspace{\cardlmargin}
+            \begin{minipage}{.85\textwidth}
+                \singlespacing
+                #5
+                \end{minipage} 
+        \\ \\ %\hline
         \textbf{\textsf{COMENTÁRIOS E CRÍTICAS:}} \\ 
-        #6 \\ \\ %\hline
+            \hspace{\cardlmargin}
+            \begin{minipage}{.85\textwidth}
+                \singlespacing
+                #6
+                \end{minipage}        
+        \\ \\ %\hline
         \textbf{\textsf{CITAÇÕES:}} \\ 
-        #7 \\ \\ \hline  
+            \hspace{\cardlmargin}
+            \begin{minipage}{.85\textwidth}
+                \singlespacing
+                #7
+                \end{minipage}
+        \\ \\ \hline  
     \end{tabular} 
 \end{center}    
 }
@@ -72,8 +89,7 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 {} % COMENTARIOS E CRITICAS
 {} % CITACOES
 ```
-![image](https://user-images.githubusercontent.com/28146759/226608877-2d180306-1390-46fc-80a9-cff517aa0231.png)
-
+![image](https://user-images.githubusercontent.com/28146759/229288021-402b4f02-1876-4798-942b-a570a0cc09c7.png)
 
 
 
