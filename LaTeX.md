@@ -3,7 +3,13 @@
 ### Pgfplots:
 - [How I make beautiful GRAPHS and PLOTS using LaTeX](https://www.youtube.com/watch?v=5jmIHOWpEg0&t=31s)
 
+### paragraph spacing
 
+```latex
+\setlength{\parindent}{horizontal len}
+\setlength{\parskip}{vertical len}
+
+```
 
 
 ## Comandos usuais:
