@@ -42,7 +42,7 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 % ----------------------------------------------
 % 
 % ----------------------------------------------
-\def \cardlmargin {10mm}
+\def \cardlmargin {8mm}
 \def \cardwidth   {.9\textwidth}
 \newcommand{\ficha}[7]{
 \begin{center}
@@ -60,21 +60,21 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
         \\ \\ %\hline
         \textbf{\textsf{RESUMO:}} \\
             \hspace{\cardlmargin}
-            \begin{minipage}{.85\textwidth}
+            \begin{minipage}{\cardwidth}
                 \singlespacing
                 #5
                 \end{minipage} 
         \\ \\ %\hline
         \textbf{\textsf{COMENTÁRIOS E CRÍTICAS:}} \\ 
             \hspace{\cardlmargin}
-            \begin{minipage}{.85\textwidth}
+            \begin{minipage}{\cardwidth}
                 \singlespacing
                 #6
                 \end{minipage}        
         \\ \\ %\hline
         \textbf{\textsf{CITAÇÕES:}} \\ 
             \hspace{\cardlmargin}
-            \begin{minipage}{.85\textwidth}
+            \begin{minipage}{\cardwidth}
                 \singlespacing
                 #7
                 \end{minipage}
@@ -82,7 +82,6 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
     \end{tabular} 
 \end{center}    
 }
-
 %%------------------------------------
 %% FORMA DE USO
 %%------------------------------------
