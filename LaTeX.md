@@ -1,6 +1,7 @@
 ## Pacotes importantes:
 
-### [How I make beautiful GRAPHS and PLOTS using LaTeX](https://www.youtube.com/watch?v=5jmIHOWpEg0&t=31s)
+### Pgfplots:
+- [How I make beautiful GRAPHS and PLOTS using LaTeX](https://www.youtube.com/watch?v=5jmIHOWpEg0&t=31s)
 
 
 
