@@ -90,7 +90,9 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 {} % CITACOES
 ```
 <center>
+
 ![image](https://user-images.githubusercontent.com/28146759/229288021-402b4f02-1876-4798-942b-a570a0cc09c7.png)
+
 </center>
 
 
