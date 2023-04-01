@@ -40,10 +40,29 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 
 ```latex
 % ----------------------------------------------
-% 
+%  \ficha{}{}{}{}{}{}{}
+%
+%  FORMA DE USO:
+%
+% 	\ficha
+% 	{} % ASSUNTO
+% 	% TEMA
+% 	{} 
+% 	% PAGINA
+% 	{} 
+% 	% REFERÊNCIA DA OBRA
+% 	{} 
+% 	% RESUMO
+% 	{} 
+% 	% COMENTARIOS E CRITICAS
+% 	{} 
+% 	% CITACOES
+% 	{}
+%
 % ----------------------------------------------
 \def \cardlmargin {8mm}
 \def \cardwidth   {.9\textwidth}
+\def \cardvspace  {3mm}
 \newcommand{\ficha}[7]{
 \begin{center}
     %\singlespacing
@@ -51,13 +70,14 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
         \hline
         \textbf{\textsf{ASSUNTO:}} #1 \\ \hline
         \textbf{\textsf{TEMA:}} #2  \hfill \textbf{\textsf{PÁGINA:}} #3\\ \hline
-        \textbf{\textsf{REFERÊNCIA DA OBRA PESQUISADA:}} \\
+		\textbf{\textsf{REFERÊNCIA DA OBRA PESQUISADA:}} \\
             \hspace{\cardlmargin}
             \begin{minipage}{\cardwidth}
             \singlespacing
             #4 
             \end{minipage}
-        \\ \\ %\hline
+        \vspace{\cardvspace}\\ \hline
+		\vspace{-2mm}
         \textbf{\textsf{RESUMO:}} \\
             \hspace{\cardlmargin}
             \begin{minipage}{\cardwidth}
@@ -82,23 +102,6 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
     \end{tabular} 
 \end{center}    
 }
-%%------------------------------------
-%% FORMA DE USO
-%%------------------------------------
-\ficha
-{} % ASSUNTO
-% TEMA
-{} 
-% PAGINA
-{} 
-% REFERÊNCIA DA OBRA
-{} 
-% RESUMO
-{} 
-% COMENTARIOS E CRITICAS
-{} 
-% CITACOES
-{} 
 ```
 
 ![image](https://user-images.githubusercontent.com/28146759/229292835-bdabc392-16a7-4aa8-b9ba-ef5bea2a5518.png)
