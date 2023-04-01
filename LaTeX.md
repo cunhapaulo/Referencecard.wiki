@@ -88,12 +88,18 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 %%------------------------------------
 \ficha
 {} % ASSUNTO
-{} % TEMA
-{} % PAGINA
-{} % REFERÊNCIA DA OBRA
-{} % RESUMO
-{} % COMENTARIOS E CRITICAS
-{} % CITACOES
+% TEMA
+{} 
+% PAGINA
+{} 
+% REFERÊNCIA DA OBRA
+{} 
+% RESUMO
+{} 
+% COMENTARIOS E CRITICAS
+{} 
+% CITACOES
+{} 
 ```
 <center>
 
