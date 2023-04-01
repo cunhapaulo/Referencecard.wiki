@@ -40,24 +40,6 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 
 ```latex
 % ----------------------------------------------
-%  \ficha{}{}{}{}{}{}{}
-%
-%  FORMA DE USO:
-%
-% 	\ficha
-% 	{} % ASSUNTO
-% 	% TEMA
-% 	{} 
-% 	% PAGINA
-% 	{} 
-% 	% REFERÊNCIA DA OBRA
-% 	{} 
-% 	% RESUMO
-% 	{} 
-% 	% COMENTARIOS E CRITICAS
-% 	{} 
-% 	% CITACOES
-% 	{}
 %
 % ----------------------------------------------
 \def \cardlmargin {8mm}
@@ -102,6 +84,36 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
     \end{tabular} 
 \end{center}    
 }
+
+%============================================================================
+%       ___                     ___           ___           ___     
+%      /  /\      ___          /  /\         /__/\         /  /\    
+%     /  /:/_    /  /\        /  /:/         \  \:\       /  /::\   
+%    /  /:/ /\  /  /:/       /  /:/           \__\:\     /  /:/\:\  
+%   /  /:/ /:/ /__/::\      /  /:/  ___   ___ /  /::\   /  /:/~/::\ 
+%  /__/:/ /:/  \__\/\:\__  /__/:/  /  /\ /__/\  /:/\:\ /__/:/ /:/\:\
+%  \  \:\/:/      \  \:\/\ \  \:\ /  /:/ \  \:\/:/__\/ \  \:\/:/__\/
+%   \  \::/        \__\::/  \  \:\  /:/   \  \::/       \  \::/     
+%    \  \:\        /__/:/    \  \:\/:/     \  \:\        \  \:\     
+%     \  \:\       \__\/      \  \::/       \  \:\        \  \:\    
+%      \__\/                   \__\/         \__\/         \__\/    
+%
+%============================================================================
+\ficha
+{} % ASSUNTO
+% TEMA
+{} 
+% PAGINA
+{} 
+% REFERÊNCIA DA OBRA
+{} 
+% RESUMO
+{} 
+% COMENTARIOS E CRITICAS
+{} 
+% CITACOES
+{}
+
 ```
 ![image](https://user-images.githubusercontent.com/28146759/229295059-382e867e-f23f-46c6-b49c-5c80bfa0ba57.png)
 
