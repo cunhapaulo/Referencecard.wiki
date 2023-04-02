@@ -10,7 +10,12 @@
 \setlength{\parskip}{vertical len}
 
 ```
+### Setas com texto sobre e sob
 
+```latex
+**$1857$** $\xrightarrow[\text{anos}]{\text{100}}$ **$1957$** $\xrightarrow[\text{anos}]{\text{100}}$ **$2057$**
+```
+![image](https://user-images.githubusercontent.com/28146759/229380265-6edd7fcb-a571-420c-a670-2187ce0cd63a.png)
 
 ## Comandos usuais:
 
