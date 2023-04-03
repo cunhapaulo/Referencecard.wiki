@@ -58,17 +58,18 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
     %\singlespacing
     \begin{tabular}{| p{16cm} |}
         \hline
-        \textbf{\textsf{ASSUNTO:}} #1 \\ \hline
-        \textbf{\textsf{TEMA:}} #2  \hfill \textbf{\textsf{PÁGINA:}} #3\\ \hline
-		\textbf{\textsf{REFERÊNCIA DA OBRA PESQUISADA:}} \\
-            \hspace{\cardlmargin}
-            \begin{minipage}{\cardwidth}
-            \singlespacing
-            #4 
-            \end{minipage}
+        \textbf{\textsf{ASSUNTO:}} \ #1 \\ \hline
+        \textbf{\textsf{TEMA:}} \ #2  \hfill \textbf{\textsf{PÁGINA(S):}} #3\\ \hline
+		\textbf{\textsf{REFERÊNCIA DA OBRA PESQUISADA:}} \ #4 %\newline 
+            % \hspace{\cardlmargin}
+            % \begin{minipage}{\cardwidth}
+            % \singlespacing
+            % #4 
+            % \end{minipage}
         \vspace{\cardvspace}\\ \hline
 		\vspace{-2mm}
         \textbf{\textsf{RESUMO:}} \\
+		\vspace{-6mm}
             \hspace{\cardlmargin}
             \begin{minipage}{\cardwidth}
                 \singlespacing
@@ -76,6 +77,7 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
                 \end{minipage} 
         \\ \\ %\hline
         \textbf{\textsf{COMENTÁRIOS E CRÍTICAS:}} \\ 
+		\vspace{-6mm}
             \hspace{\cardlmargin}
             \begin{minipage}{\cardwidth}
                 \singlespacing
@@ -83,6 +85,7 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
                 \end{minipage}        
         \\ \\ %\hline
         \textbf{\textsf{CITAÇÕES:}} \\ 
+		\vspace{-6mm}
             \hspace{\cardlmargin}
             \begin{minipage}{\cardwidth}
                 \singlespacing
@@ -121,9 +124,10 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 {} 
 % CITACOES
 {}
-
 ```
-![image](https://user-images.githubusercontent.com/28146759/229295059-382e867e-f23f-46c6-b49c-5c80bfa0ba57.png)
+
+![image](https://user-images.githubusercontent.com/28146759/229544908-73ef6942-fba7-4240-939d-b7005ec172c7.png)
+
 
 ### Todos os caracteres em maiúsculo:
 ```latex
