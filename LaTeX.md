@@ -181,7 +181,12 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 ```
 Resultado:
 
-![image](https://user-images.githubusercontent.com/28146759/230178296-aaa64da3-9b09-4c25-9ad0-3033872656a4.png)
+![image](https://user-images.githubusercontent.com/28146759/230179603-071c3d8b-160e-4755-963b-314ffe8a7029.png)
+
+### Importante observar os parâmetros de configuração:
+- \begin{enumerate}[label=\arabic*]    % Especifica o tipo de numeração;
+- \begin{enumerate*}[label*=.\arabic*] % Segue o padrão de numeração do nível anterior, mantendo tudo na mesma linha;
+- \begin{enumerate}[label*=.\arabic*]  % Segue o padrão de numeração do nível anterior.
 
 
 
