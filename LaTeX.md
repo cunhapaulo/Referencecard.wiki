@@ -151,6 +151,41 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 \end{enumerate*}
 ```
 
+```latex
+  \begin{enumerate}[label=\Alph*.]
+        \item \textbf{Formatação:} A4; 12pt; margens esq.+sup.: 3cm; margens dir.+inf.: 2cm; espaçamento 1,5; citação longa (> 3 linhas): margem de 4cm, 10pt, itálico e alinhado à esquerda. 
+        \item \textbf{Elementos Pré-textuais:} Capa; Folha de Rosto; Sumário.
+        \item \textbf{Elementos Textuais:}
+            \begin{enumerate}[label=\arabic*]
+                \item \textbf{INTRODUÇÃO} (p.~91)
+                    \begin{enumerate}[label*=.\arabic*]
+                        \item Justificativa (p.~92)
+                        \item Definição do Problema
+                        \item Objetivo Geral
+                        \item Objetivos Específicos
+                    \end{enumerate}
+                \item \textbf{REVISÃO DE LITERATURA}
+                \item \textbf{METODOLOGIA}
+                \item \textbf{RECURSOS UTILIZADOS}
+                    \begin{enumerate}[label*=.\arabic*]
+                        \item Recursos Humanos
+                        \item Recursos Materiais
+                        \item Recursos Financeiros
+                    \end{enumerate}
+                \item \textbf{CRONOGRAMA DE UTILIZAÇÃO} (p.~93)
+                \item \textbf{RESULTADOS ESPERADOS}
+                \item \textbf{REFERÊNCIAS}
+                \item \textbf{ANEXOS} (se houver)
+            \end{enumerate}
+    \end{enumerate}
+```
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/230178296-aaa64da3-9b09-4c25-9ad0-3033872656a4.png)
+
+
+
+
 ### Escrever novos comandos:
 ```latex
 \newcommand{\NAME}[NUMBER] { COMMANDS }
