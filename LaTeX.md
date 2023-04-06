@@ -26,6 +26,7 @@
 - `\footciteref{Thompson1998}`
 
 Resultado: 
+
 ![image](https://user-images.githubusercontent.com/28146759/230481711-a3d555b3-ce3e-4d50-a8bc-33a12ab281ab.png)
 
 
