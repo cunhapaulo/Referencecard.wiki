@@ -41,9 +41,11 @@ Resultado:
 > - `\apudonline[p.~2--3]{Kant1784}{Adorno2020}`
 
 ```latex
-Como afirma Kant\footciteref{Kant1784} ``AUFKLÄRUNG ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.''\ \apud[p.~2--3]{Kant1784}{Adorno2020}.
+  Como afirma Kant\footciteref{Kant1784} ``AUFKLÄRUNG ist der Ausgang des Menschen aus 
+  seiner selbstverschuldeten Unmündigkeit.''\ \apud[p.~2--3]{Kant1784}{Adorno2020}.
 
-Como afirma \apudonline[p.~2--3]{Kant1784}{Adorno2020} ``AUFKLÄRUNG ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.''
+  Como afirma \apudonline[p.~2--3]{Kant1784}{Adorno2020} ``AUFKLÄRUNG ist der Ausgang des 
+  Menschen aus seiner selbstverschuldeten Unmündigkeit.''
 ```
 
 Resultado:
