@@ -23,11 +23,28 @@
 ## Comandos usuais:
 
 ### Referência no footnote
+
 - `\footciteref{Thompson1998}`
 
 Resultado: 
 
 ![image](https://user-images.githubusercontent.com/28146759/230481711-a3d555b3-ce3e-4d50-a8bc-33a12ab281ab.png)
+
+### Apud
+
+- `\apud[p.~2--3]{Sage1992}{Evans1987}`
+
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/230487058-c59abd2f-ee31-4aaa-b969-43e90d144bc4.png)
+
+- `\apudonline[p.~3]{Silva1992}{Abreu1999}`
+
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/230487298-c95b6a59-9d9d-4f17-8056-3d56f21c1f10.png)
+
+
 
 
 ### Caixa com texto e um frame ao redor:
