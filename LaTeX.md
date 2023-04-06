@@ -24,6 +24,8 @@
 
 ### Referência no footnote
 
+Neste caso, a referência completa é inserida no rodapé.
+
 - `\footciteref{Thompson1998}`
 
 Resultado: 
@@ -32,19 +34,21 @@ Resultado:
 
 ### Apud
 
-- `\apud[p.~2--3]{Sage1992}{Evans1987}`
+**`Apud`** é um termo latino que significa **"citado por"**. É usado quando um fragmento de texto de uma obra é citada por um documento sob pesquisa, e não é possível acessar a obra original. Neste caso, cita-se a obra como tendo sido citada pelo autor do documento. Por exemplo:
+
+> No livro **Educação e Emancipação**, Adorno cita o texto "O que é o Iluminismo" de Kant que não está disponível em português e nem acessível. Neste caso cita-se Kant, citado por Adorno. Assim utiliza-se um dos dois comandos:
+> - `\apud[p.~2--3]{Kant1784}{Adorno2020}`
+> - `\apudonline[p.~2--3]{Kant1784}{Adorno2020}`
+
+```latex
+Como afirma Kant\footciteref{Kant1784} ``AUFKLÄRUNG ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.''\ \apud[p.~2--3]{Kant1784}{Adorno2020}.
+
+Como afirma \apudonline[p.~2--3]{Kant1784}{Adorno2020} ``AUFKLÄRUNG ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.''
+```
 
 Resultado:
 
-![image](https://user-images.githubusercontent.com/28146759/230487058-c59abd2f-ee31-4aaa-b969-43e90d144bc4.png)
-
-- `\apudonline[p.~3]{Silva1992}{Abreu1999}`
-
-Resultado:
-
-![image](https://user-images.githubusercontent.com/28146759/230487298-c95b6a59-9d9d-4f17-8056-3d56f21c1f10.png)
-
-
+![image](https://user-images.githubusercontent.com/28146759/230493364-0ddcd9d1-de17-4e8b-a3cb-44eff128faf2.png)
 
 
 ### Caixa com texto e um frame ao redor:
