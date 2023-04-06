@@ -41,16 +41,16 @@ Resultado:
 > - `\apudonline[p.~2--3]{Kant1784}{Adorno2020}`
 
 ```latex
-  Como afirma Kant\footciteref{Kant1784} ``AUFKLÄRUNG ist der Ausgang des Menschen aus 
-  seiner selbstverschuldeten Unmündigkeit.''\ \apud[p.~2--3]{Kant1784}{Adorno2020}.
+   Adorno, em sua obra, cita Kant\footciteref{Kant1784} ao dizer que ``AUFKLÄRUNG ist der Ausgang des 
+   Menschen aus seiner selbstverschuldeten Unmündigkeit.'' \apud[p.~2--3]{Kant1784}{Adorno2020}.
 
-  Como afirma \apudonline[p.~2--3]{Kant1784}{Adorno2020} ``AUFKLÄRUNG ist der Ausgang des 
-  Menschen aus seiner selbstverschuldeten Unmündigkeit.''
+   Como afirma \apudonline[p.~2--3]{Kant1784}{Adorno2020} ``AUFKLÄRUNG ist der Ausgang des Menschen aus 
+   seiner selbstverschuldeten Unmündigkeit.''
 ```
 
 Resultado:
 
-![image](https://user-images.githubusercontent.com/28146759/230493364-0ddcd9d1-de17-4e8b-a3cb-44eff128faf2.png)
+![image](https://user-images.githubusercontent.com/28146759/230495187-612cfdfc-a16c-4496-8b55-76461d76ccc2.png)
 
 
 ### Caixa com texto e um frame ao redor:
