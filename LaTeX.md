@@ -162,14 +162,14 @@ Conhecimento Científico. In:~\textbf{Metodologia da Pesquisa}. 2.~ed. Florianó
 
 ### Todos os caracteres em maiúsculo:
 
-`\MakeUppercase`
+- `\MakeUppercase`
 
 
 ## Ampliando o LaTeX:
 
 ### Acessar o arquivo BibTeX do Mendeley:
 
-`\bibliography{C:/Users/paulo.cunha/OneDrive/__MARKDOWN/bibtex/library.bib}{}`
+- `\bibliography{C:/Users/paulo.cunha/OneDrive/__MARKDOWN/bibtex/library.bib}{}`
 
 
 ### Lista ordenada inline:
