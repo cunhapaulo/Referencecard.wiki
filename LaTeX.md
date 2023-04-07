@@ -215,9 +215,9 @@ Resultado:
 ![image](https://user-images.githubusercontent.com/28146759/230179603-071c3d8b-160e-4755-963b-314ffe8a7029.png)
 
 ### Importante observar os parâmetros de configuração:
-- \begin{enumerate}[label=\arabic*]    % Especifica o tipo de numeração;
-- \begin{enumerate*}[label*=.\arabic*] % Segue o padrão de numeração do nível anterior, mantendo tudo na mesma linha;
-- \begin{enumerate}[label*=.\arabic*]  % Segue o padrão de numeração do nível anterior.
+- `\begin{enumerate}[label=\arabic*]`    % Especifica o tipo de numeração;
+- `\begin{enumerate*}[label*=.\arabic*]` % Segue o padrão de numeração do nível anterior, mantendo tudo na mesma linha;
+- `\begin{enumerate}[label*=.\arabic*]`  % Segue o padrão de numeração do nível anterior.
 
 ## TABELAS
 
@@ -255,9 +255,10 @@ Resultado:
 
 
 ### Escrever novos comandos:
-```latex
-\newcommand{\NAME}[NUMBER] { COMMANDS }
-```
+
+`\newcommand{\NAME}[NUMBER] { COMMANDS }`
+
+
 ### Símbolo de desvio (Donald Knuth):
 
 |     Command     |     Symbol       |
