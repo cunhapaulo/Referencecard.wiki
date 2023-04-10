@@ -1,10 +1,15 @@
 ## Formatação de Tabelas
 
+### Dividindo Celulas no LaTeX
+
+- Origem: [Baeldung em Bucareste.](https://www.baeldung.com/cs/latex-split-table-cell)
+
+
 Um dos principais problemas em tabelas ocorre com textos grandes em uma célula, os quais precisam ocupar várias linhas.
 Seguem algumas sugestões de solução para os casos em questão:
 
 ### Wrapping Text in LaTeX Tables
-- Origem:[Baeldung](https://www.baeldung.com/cs/latex-tables-wrap-text)
+- Origem: [Baeldung](https://www.baeldung.com/cs/latex-tables-wrap-text)
 
 1. Exemplo de tabela com texto muito largo
  ```latex
