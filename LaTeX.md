@@ -255,7 +255,7 @@ Resultado:
 
 ### Escrever novos comandos:
 
-`\newcommand{\NAME}[NUMBER] { COMMANDS }`
+- `\newcommand{\NAME}[NUMBER] { COMMANDS }`
 
 
 ### Símbolo de desvio (Donald Knuth):
