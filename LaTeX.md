@@ -1,3 +1,150 @@
+## Formatação de Tabelas
+
+Um dos principais problemas em tabelas ocorre com textos grandes em uma célula, os quais precisam ocupar várias linhas.
+Seguem algumas sugestões de solução para os casos em questão:
+
+### Wrapping Text in LaTeX Tables
+- Origem:[Baeldung](https://www.baeldung.com/cs/latex-tables-wrap-text)
+
+1. Exemplo de tabela com texto muito largo
+ ```latex
+ \documentclass[12pt]{article}
+ \begin{document}
+    \begin{tabular}{|l|l|}\hline
+       Persian Cat & Dachsund Dog\\\hline
+       A long-haired domestic cat, with a broad round head. &
+       A short-legged, long-bodied, hound-type dog breed.\\\hline
+    \end{tabular}
+ \end{document}
+ ```
+
+Resultado: 
+
+![image](https://user-images.githubusercontent.com/28146759/230908597-8cd4c1ff-bf07-4431-a135-46e2a1635522.png)
+
+### É possível controlar a largura da coluna:
+
+- `\begin{tabular}{|p{1.5in}|p{1.5in}|}\hline`
+
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/230908857-1eaa428f-419d-453b-9a37-be3c31081651.png)
+
+### Utilizando o pacote `ragged2e`
+
+ ```latex
+ \usepackage[raggedrightboxes]{ragged2e}
+ ```
+
+Um exemplo de controle fino sobre a justificação pode ser obtido neste fragmento:
+
+Observe:
+- `\Centering{}`
+- `\RaggedRight{}`
+- `\RaggedLeft{}`
+
+ ```latex
+ \documentclass[12pt]{article}
+ 
+\usepackage{ragged2e}
+
+\begin{document}
+   \begin{tabular}{|p{1.5in}|p{1.5in}|}\hline
+       \Centering{Persian Cat} & \RaggedRight{Dachsund Dog}\\\hline
+       \RaggedRight{A long-haired domestic cat, with a broad round head.} &
+      \RaggedLeft{A short-legged, long-bodied, hound-type dog breed.}\\\hline
+   \end{tabular}
+\end{document}
+ ```
+
+Resultado em:
+
+![image](https://user-images.githubusercontent.com/28146759/230909693-6e3fcb46-787f-4e4f-b7b0-af4ceca9e5b3.png)
+
+### Quebras de linha manuais
+
+Podem ser obtidas com o comndo `\newline`, como no exemplo abaixo:
+
+Observe:
+- `\newline`
+
+```latex
+\begin{tabular}{|p{1.5in}|p{1.5in}|}\hline 
+   Persian Cat     & Dachsund Dog\\\hline
+   A long-haired\newline domestic cat,\newline with a broad\newline round head. &
+   A short-legged, long-bodied, hound-type dog breed.\\\hline
+\end{tabular}
+```
+Resultando em:
+
+![image](https://user-images.githubusercontent.com/28146759/230910431-469df2e0-c27d-4d60-9bdb-0aecb03f88cc.png)
+
+Outro exemplo:
+
+```latex
+\begin{tabular}{|p{1.6in}|p{1.6in}|}\hline
+   John Smith        &     Jane Smith\\\hline
+   \RaggedRight{A seventy-three-year-old grandfather:\newline {\em loves golf}} &
+   \RaggedRight{A sixty-five-year-old grandmother:\newline {\em suffers from diabetes.}}\\\hline
+\end{tabular}
+```
+
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/230910904-90390b6d-7c91-4b17-b955-c4cea1634ced.png)
+
+## O ambiente `tabular*`
+
+Características principais:
+
+- Usado quando a largura das colunas da tabela tem de ter dimensões específicas, independentemente do texto dentro das celulas;
+
+Exemplo:
+
+```latex
+\begin{tabular*}{5in}{@{\extracolsep{\fill}}|p{1.2in}p{1.2in}p{1.2in}|}\hline
+    Persian Cat & Dachsund Dog & Holstein Cow\\\hline
+    \RaggedRight{A long-haired domestic cat, with a broad round head.}&
+    \RaggedRight{A short-legged, long-bodied, hound-type dog breed.}&
+    \RaggedRight{A breed of large dairy cattle originating in northern Holland.}\\\hline
+\end{tabular*}
+```
+
+Características principais:
+
+- Designa a largura da tabela exatamente em 5in;
+- Designa a largura de cada coluna em 1.2in;
+- Designa um espaço entre colunas de 1.2in também, o que somando tudo perfaz as 5in.
+
+![image](https://user-images.githubusercontent.com/28146759/230913062-77fe86c5-4e9c-4397-9390-b7a8835f7f66.png)
+
+## O ambiente `tabularx`
+
+Este ambiente permite a criação de tabelas com colunas unifomemente espaçadas que se somam à largura especificada. Ela utiliza um novo tipo de coluna chamado de `X` exatamente para esse propósito:
+
+```latex
+\usepackage{ragged2e}
+\usepackage{tabularx}
+
+\begin{document}
+
+\begin{tabularx}{5in}{|X|X|X|}\hline
+    Persian Cat & Dachsund Dog & Holstein Cow\\\hline
+    \RaggedRight{A long-haired domestic cat, with a broad round head.}&
+    \RaggedRight{A short-legged, long-bodied, hound-type dog breed.}&
+    \RaggedRight{A breed of large dairy cattle originating in northern Holland.}\\\hline
+\end{tabularx}
+
+\end{document}
+```
+
+Resultado:
+
+![image](https://user-images.githubusercontent.com/28146759/230913705-ee2f46e9-ce64-49ab-9e64-d1cf431aea70.png)
+
+
+
+
 ## Pacotes importantes:
 
 ### Pgfplots:
