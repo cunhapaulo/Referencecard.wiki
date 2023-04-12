@@ -1,3 +1,19 @@
+## Fonts
+
+Command | Output
+-- | --
+\tiny |  
+\scriptsize |  
+\footnotesize |  
+\small |  
+\normalsize |  
+\large |  
+\Large |  
+\LARGE |  
+\huge |  
+\Huge |  
+
+
 ## Formatação de Tabelas
 
 ### Dividindo Celulas no LaTeX
