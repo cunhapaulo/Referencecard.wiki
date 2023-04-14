@@ -151,7 +151,7 @@ pages = {179-189},
 }
 ```
 
-BOSI, A. Uma figura machadiana. In: ASSIS, M. de. **Obra completa em quatro volumes**. Organização: Aluizio Leite, Ana Lima Cecilio e Heloisa Jahn. 2. ed. Rio de Janeiro: Nova Fronteira, 2008. v. 1, p. 179–189. (Biblioteca luso-brasileira. Série brasileira).
+- BOSI, A. Uma figura machadiana. In: ASSIS, M. de. **Obra completa em quatro volumes**. Organização: Aluizio Leite, Ana Lima Cecilio e Heloisa Jahn. 2. ed. Rio de Janeiro: Nova Fronteira, 2008. v. 1, p. 179–189. (Biblioteca luso-brasileira. Série brasileira).
 
 ### @article
 
@@ -171,7 +171,7 @@ year = {2014},
 }
 ```
 
-NEGRÃO, E. V.; VIOTTI, E. Brazilian Portuguese as a transatlantic language: agents of linguistic contact. **Interdisciplinary Journal of Portuguese Diaspora Studies**, v. 3, p. 135–154, 2014.
+- NEGRÃO, E. V.; VIOTTI, E. Brazilian Portuguese as a transatlantic language: agents of linguistic contact. **Interdisciplinary Journal of Portuguese Diaspora Studies**, v. 3, p. 135–154, 2014.
 
 ### @thesis
 
@@ -189,7 +189,7 @@ eventyear = {1985},
 }
 ```
 
-ELISEU, A. M. G. S. **Verbos ergativos do Português**: descrição e análise. Dissertação (Mestrado em Linguística) – Universidade de Lisboa, Lisboa, 1985.
+- ELISEU, A. M. G. S. **Verbos ergativos do Português**: descrição e análise. Dissertação (Mestrado em Linguística) – Universidade de Lisboa, Lisboa, 1985.
 
 Uma tese de doutorado:
 
@@ -206,7 +206,7 @@ eventyear = {2015},
 }
 ```
 
-AMARAL, L. L. **A alternância transitivo-intransitiva no português brasileiro**: fenômenos semânticos. Tese (Doutorado em Linguística) – Universidade Federal de Minas Gerais, Belo Horizonte, 2015.
+- AMARAL, L. L. **A alternância transitivo-intransitiva no português brasileiro**: fenômenos semânticos. Tese (Doutorado em Linguística) – Universidade Federal de Minas Gerais, Belo Horizonte, 2015.
 
 ## Referência 
 - [biblate-abnt 3.4](https://github.com/cunhapaulo/biblatex-abnt/blob/dev/doc/biblatex-abnt.pdf)
