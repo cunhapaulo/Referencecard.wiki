@@ -24,7 +24,7 @@ style = abnt, % Sistema alfabético
 \printbibliography                % para imprimir a bibliografia.
 ``` 
 ## Exemplo prático:
-- `\usepackage[backend=biber, style=abnt, indent, sccite, backref]{biblatex}`
+- `\usepackage[backend=biber, style=abnt, indent, sccite, backref, repeatfields]{biblatex}`
 - `\addbibresource{C:/Users/paulo.cunha/OneDrive/__MARKDOWN/bibtex/library.bib}`
 - `\printbibliography`
 
