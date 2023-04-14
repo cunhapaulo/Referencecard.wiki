@@ -1,10 +1,12 @@
 ## Fonts
 
-## Source Sans Pro
+### Source Sans Pro
 
 Fonte muito especial semelhante ao arial:
 
 - `\usepackage[default]{sourcesanspro}`
+
+### Estilos de Fontes:
 
 Command | Output
 -- | --
