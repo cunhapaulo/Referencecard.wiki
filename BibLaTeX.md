@@ -208,5 +208,31 @@ eventyear = {2015},
 
 - AMARAL, L. L. **A alternância transitivo-intransitiva no português brasileiro**: fenômenos semânticos. Tese (Doutorado em Linguística) – Universidade Federal de Minas Gerais, Belo Horizonte, 2015.
 
+### @inproceedings
+
+Trabalhos publicados em resumos ou anais de eventos:
+
+```latex
+@inproceedings{negrão13,
+title = {A emergência da sintaxe do
+português brasileiro},
+subtitle = {absolutas, alçamento do
+possuidor e passivas},
+author = {Esmeralda Vailati Negrão and Evani Viotti},
+eventtitle = {Encontro nacional do gt de
+teoria da gramática da ANPOLL},
+number = {28},
+venue = {Florianópolis},
+eventyear = {2013},
+booktitle = {Caderno de Resumos},
+publisher = {ANPOLL},
+location = {Campinas},
+year = {2013},
+}
+``` 
+
+- NEGRÃO, E. V.; VIOTTI, E. A emergência da sintaxe do português brasileiro: absolutas, alçamento do possuidor e passivas. In: ENCONTRO NACIONAL DO
+GT DE TEORIA DA GRAMÁTICA DA ANPOLL, 28., 2013, Florianópolis. **Caderno de Resumos**. Campinas: ANPOLL, 2013.
+
 ## Referência 
 - [biblate-abnt 3.4](https://github.com/cunhapaulo/biblatex-abnt/blob/dev/doc/biblatex-abnt.pdf)
