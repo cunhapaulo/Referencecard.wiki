@@ -1,6 +1,11 @@
 ## Special commands
 
-## Image Filters
+## Special example in GitHub.
+
+This is an full fledged example of MARP, created by its creator, to ilustrate its use within the GitHub web environement.
+[Click here](https://github.dev/marp-team/marp-vscode/blob/main/docs/example.md)
+
+### Image Filters
 
 [Image filters](https://marpit.marp.app/image-syntax?id=image-filters)
 You can apply [CSS filters](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) to image through markdown image syntax. Include <filter-name>(:<param>(,<param>...)) to the alternate text of image.
