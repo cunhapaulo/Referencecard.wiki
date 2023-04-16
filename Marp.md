@@ -1,9 +1,11 @@
-## Special commands
-
 ## Special example in GitHub.
 
 This is an full fledged example of MARP, created by its creator, to ilustrate its use within the GitHub web environement.
+
 [Click here](https://github.dev/marp-team/marp-vscode/blob/main/docs/example.md)
+
+
+## Special commands
 
 ### Image Filters
 
