@@ -6,6 +6,30 @@ Fonte muito especial semelhante ao arial:
 
 - `\usepackage[default]{sourcesanspro}`
 
+### Outros Estilos de Fonte:
+
+```latex
+%-- FONT SELECTION:   ----------------------------------------------------------------
+ \usepackage{tgpagella}             %-- FONT SELECTION:   
+ \usepackage[default]{sourcesanspro}
+ \usepackage{xspace}                %--Times New Roman
+ \usepackage{mathpazo}              %--Times New Roman
+ \usepackage{palatino}              %--Times New Roman
+ \usepackage{libertine}             %--
+%--
+%--  Best:
+%--        libertine, mathpazo, kpfonts, palatino,
+%--         mathptmx (from Times Roman)
+%--
+%--  Others:
+%--       stix, arial, tgpagella, newcent, bookman, 
+%--       fourier, fouriernc, avantgarde, chancery, 
+%--       helvet, ncs, times, beraserif, tgschola, 
+%--       cmbright, utopia
+%-- 
+%-- FONT SELECTION:   ----------------------------------------------------------------
+```
+
 ### Estilos de Fontes:
 
 Command | Output
