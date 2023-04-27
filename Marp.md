@@ -29,6 +29,22 @@ Markdown | w/ arguments
 `![saturate]()` | `![saturate:2.0]()`
 `![sepia]()` | `![sepia:1.0]()`
 
+## Local Directives
+
+Name | Description
+--: | --
+`paginate `| Show page number on the slide if you set true.
+`header `| Specify the content of slide header.
+`footer` | Specify the content of slide footer.
+`class `| Specify HTML class of slide’s <section> element.
+`backgroundColor` | Setting background-color style of slide.
+`backgroundImage` | Setting background-image style of slide.
+`backgroundPosition` | Setting background-position style of slide.
+`backgroundRepeat` | Setting background-repeat style of slide.
+`backgroundSize` | Setting background-size style of slide.
+`color` | Setting color style of slide.
+
+
 
 ## Background
 
