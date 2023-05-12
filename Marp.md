@@ -36,15 +36,15 @@ Filters can use in the inline image and [the advanced backgrounds](https://marpi
 
 Markdown | w/ arguments
 -- | --
-`![blur]()` | `![blur:10px]()`
-`![brightness]()` | `![brightness:1.5]()`
-`![contrast]()` | `![contrast:200%]()`
+`![blur]()` | `![blur:3px]()`
+`![brightness]()` | `![brightness:1.3]()`
+`![contrast]()` | `![contrast:120%]()`
 `![drop-shadow]()` | `![drop-shadow:0,5px,10px,rgba(0,0,0,.4)]()`
 `![grayscale]()` | `![grayscale:1]()`
 `![hue-rotate]()` | `![hue-rotate:180deg]()`
 `![invert]()` | `![invert:100%]()`
 `![opacity]()` | `![opacity:.5]()`
-`![saturate]()` | `![saturate:2.0]()`
+`![saturate]()` | `![saturate:1.2]()`
 `![sepia]()` | `![sepia:1.0]()`
 
 ## Local Directives
