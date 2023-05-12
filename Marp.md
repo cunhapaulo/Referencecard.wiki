@@ -7,6 +7,22 @@ This is an full fledged example of MARP, created by its creator, to ilustrate it
 
 ## Special commands
 
+## One special example
+
+```markdown
+<!----------------- [ SLIDE ] ------------------->
+
+![bg left:40% vertical saturate:1.2](https://a-z-animals.com/media/2023/01/iStock-509311994-1024x683.jpg)
+![bg  saturate:1.2](https://d1csarkz8obe9u.cloudfront.net/posterpreviews/usa-flag-poster-template-design-f2805e015229a0455fb32b3331291440_screen.jpg?ts=1587406538)
+
+# Mecanismos de Controle Social
+
+* **China**: Reforço comportamental pela bonificação social
+
+* **EUA**: Monitoramento radical da internet (Snowden)
+---
+```
+
 ### Image Filters
 
 [Image filters](https://marpit.marp.app/image-syntax?id=image-filters)
