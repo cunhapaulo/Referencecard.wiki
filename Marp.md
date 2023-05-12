@@ -9,6 +9,8 @@ This is an full fledged example of MARP, created by its creator, to ilustrate it
 
 ## One special example
 
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/55d747bc-9b1c-40f4-9789-731936f4cc26)
+
 ```markdown
 <!----------------- [ SLIDE ] ------------------->
 
