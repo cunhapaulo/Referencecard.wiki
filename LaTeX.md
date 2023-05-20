@@ -1,6 +1,12 @@
 ## Fonts
 
-### Source Sans Pro
+### Aspas em alemão:
+- `«` — tecla `ALT + 174`;
+- `»` — tecla `ALT + 175`;
+- `‹` — tecla `ALT + 0139`;
+- `›` — tecla `ALT + 0155`;
+
+### Fonte True Type »Source Sans Pro«
 
 Fonte muito especial semelhante ao arial:
 
