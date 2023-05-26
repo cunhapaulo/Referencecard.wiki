@@ -51,6 +51,8 @@ Command | Output
 \huge |  
 \Huge |  
 
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/93052825-47c7-4195-880a-d62482a617a2)
+
 
 ## Formatação de Tabelas
 
