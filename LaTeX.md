@@ -3,7 +3,8 @@
 ### Aspas em alemão:
 - (abre aspas) `»` — tecla `ALT + 175`;
 - (fecha aspas) `«` — tecla `ALT + 174`;
-Ex.: »Dies ist ein gutes Beispiel für die Verwendung von Anführungszeichen!«
+
+> Ex.: »Dies ist ein gutes Beispiel für die Verwendung von Anführungszeichen!«
 
 - `‹` — tecla `ALT + 0139`;
 - `›` — tecla `ALT + 0155`;
