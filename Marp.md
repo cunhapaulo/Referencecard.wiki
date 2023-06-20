@@ -1,3 +1,8 @@
+## Font Embeding
+Read this page to gain some insight on how to embed fonts in a site ou presentation:
+
+[Embed Fonts](https://www.cdnfonts.com/oak-sans.font)
+
 ## Special example in GitHub.
 
 This is an full fledged example of MARP, created by its creator, to ilustrate its use within the GitHub web environement.
