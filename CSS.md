@@ -1,1 +1,30 @@
-Text
+# How-to embed fonts in a CSS file
+
+1. Start by defining the `@font-face` rule and give it a name. Inside the rule, specify the `font-family` property with the desired name for your font.
+
+```css
+@font-face {
+  font-family: MyCustomFont;
+}
+```
+
+2. Specify the source of the font file using the `src` property. You can provide the path to a local font file or a URL to a font hosted online. Make sure to include different file formats to support cross-browser compatibility.
+
+```css
+@font-face {
+  font-family: MyCustomFont;
+  src: url('path/to/font.ttf') format('truetype'),
+       url('path/to/font.woff') format('woff'),
+       url('path/to/font.eot') format('embedded-opentype');
+}
+```
+
+3. Once you have defined the `@font-face` rule, you can use the specified `font-family` name in your CSS styles to apply the embedded font to specific elements.
+
+```css
+body {
+  font-family: MyCustomFont, Arial, sans-serif;
+}
+```
+
+In this example, the font specified in the @font-face rule will be applied to the body element, and if the font is not available, it will fallback to Arial and then to a generic sans-serif font.
