@@ -11,6 +11,8 @@ C:\> xelatax main.tex
 
 ## Comandos:
 
+> **ATENÇÃO**: o comando para carregar o arquivo contendo as referencias (ex.: `\addbibresource{arquivo.bib}`) tem de ser localizado junto ao carregamento do package do biblatex (`\usepackage[style=abnt]{biblatex}`) no preâmbulo, e não perto do local de impressão das referências, onde fica o comando `\printbibliography`.
+
 ```latex
 \usepackage[
 style = abnt, % Sistema alfabético
@@ -21,7 +23,13 @@ style = abnt, % Sistema alfabético
 \addbibresource{arquivo.bib}      % Seus arquivos de
 \addbibresource{outroarquivo.bib} % bibliografia vão aqui.
 
-\printbibliography                % para imprimir a bibliografia.
+\begin{document}
+    .
+    .
+    .
+  \printbibliography                % para imprimir a bibliografia.
+
+\end{document}
 ``` 
 ## Exemplo prático:
 - `\usepackage[backend=biber, style=abnt, indent, sccite, backref, repeatfields]{biblatex}`
