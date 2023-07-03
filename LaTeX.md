@@ -230,6 +230,12 @@ Resultado:
 ```
 **$1857$** $\xRightarrow[\text{anos}]{\text{100}}$ **$1957$** $\xrightarrow[\text{anos}]{\text{100}}$ **$2057$**
 
+Uma tabela com mais exemplos pode ser encontrada em:
+
+- https://www.ptep-online.com/ctan/symbols.pdf;
+- https://math.uoregon.edu/wp-content/uploads/2014/12/compsymb-1qyb3zd.pdf.
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/ed749e19-ca59-4111-8314-cdb0e0f8e475)
 
 ## Comandos usuais:
 
