@@ -299,6 +299,22 @@ Resultado:
 }
 ```
 
+```latex
+\def \destaque#1#2{
+    \vspace{2mm}
+	\begin{center}
+	\begin{minipage}{0.8\textwidth}		
+		\begin{mdframed}[style=comentarios]
+			\begin{center}
+				{\large \textrm{\textit{``\textbf{#1}''}}} \\  \vspace{2.5mm}{\footnotesize #2}
+			\end{center}
+		\end{mdframed}
+	\end{minipage}
+	\end{center}
+    \vspace{2mm}
+}
+```
+
 Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/78280f54-4599-4b16-a857-a8bafff16959)
