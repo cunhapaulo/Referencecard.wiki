@@ -270,7 +270,42 @@ Resultado:
 ![image](https://user-images.githubusercontent.com/28146759/230495187-612cfdfc-a16c-4496-8b55-76461d76ccc2.png)
 
 
-### Caixa com texto e um frame ao redor:
+## Caixa com texto e um frame ao redor:
+
+### Mode #1:
+
+```latex
+
+\usepackage{framed}
+
+\global\mdfdefinestyle{comentarios}{% 
+    linecolor=white,%
+    backgroundcolor=black!10!white,%
+    linewidth=1pt,% 
+    innerleftmargin=50,innerrightmargin=50,%
+    innertopmargin=20,innerbottommargin=20,%
+    leftmargin=2cm,%
+    rightmargin=2cm 
+}
+
+\def \destaque#1#2{
+    \vspace{2.5mm}
+    \begin{mdframed}[style=comentarios]
+        \begin{center}
+            {\large \textrm{\textit{``\textbf{#1}''}}} \\  \vspace{2.5mm}{\footnotesize #2}
+        \end{center}
+    \end{mdframed}
+    \vspace{2.5mm}
+}
+```
+
+Resultado:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/78280f54-4599-4b16-a857-a8bafff16959)
+
+
+
+
 ```latex
 
 \usepackage{framed}
