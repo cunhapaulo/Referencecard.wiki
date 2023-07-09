@@ -275,43 +275,61 @@ Resultado:
 ### Mode #1:
 
 ```latex
-
-\usepackage{framed}
-
 \global\mdfdefinestyle{comentarios}{% 
-    linecolor=white,%
-    backgroundcolor=black!10!white,%
-    linewidth=1pt,% 
-    innerleftmargin=50,innerrightmargin=50,%
-    innertopmargin=20,innerbottommargin=20,%
-    leftmargin=2cm,%
-    rightmargin=2cm 
+	linecolor=white,%
+	linewidth=1pt,% 
+	backgroundcolor=black!8!white,%
+	innerleftmargin=50,innerrightmargin=50,%
+	innertopmargin=30,innerbottommargin=20,%
+	leftmargin=0.5cm,%
+	rightmargin=0.5cm
 }
 
 \def \destaque#1#2{
-    \vspace{2.5mm}
-    \begin{mdframed}[style=comentarios]
-        \begin{center}
-            {\large \textrm{\textit{``\textbf{#1}''}}} \\  \vspace{2.5mm}{\footnotesize #2}
-        \end{center}
-    \end{mdframed}
-    \vspace{2.5mm}
+	\begin{center}
+		\begin{minipage}{0.9\textwidth}
+			\begin{mdframed}[style=comentarios]
+				\begin{center}
+					{
+						\begin{spacing}{0.9}
+							\large \textrm{``#1''}
+						\end{spacing}
+					}
+					\vspace{1.5mm}
+					% \begin{flushright}
+					{\footnotesize #2}
+					% \end{flushright}
+				\end{center}
+			\end{mdframed}
+		\end{minipage}
+	\end{center}
+	\vspace{2mm}
 }
 ```
 
+Ou então, sem centralização:
+
 ```latex
-\def \destaque#1#2{
-    \vspace{2mm}
+\def \destaqueSimples#1#2{
+	\vspace{2mm}
 	\begin{center}
-	\begin{minipage}{0.8\textwidth}		
-		\begin{mdframed}[style=comentarios]
-			\begin{center}
-				{\large \textrm{\textit{``\textbf{#1}''}}} \\  \vspace{2.5mm}{\footnotesize #2}
-			\end{center}
-		\end{mdframed}
-	\end{minipage}
+		\begin{minipage}{0.8\textwidth}
+			\begin{mdframed}[style=comentarios]
+				{
+					\begin{spacing}{0.9}
+						\large \textrm{``#1''}
+					\end{spacing}
+				}
+				% \vspace{1mm}
+				\begin{center}
+					% \begin{flushright}
+					{\footnotesize #2}
+					% \end{flushright}
+				\end{center}
+			\end{mdframed}
+		\end{minipage}
 	\end{center}
-    \vspace{2mm}
+	\vspace{2mm}
 }
 ```
 
