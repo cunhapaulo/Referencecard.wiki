@@ -1,8 +1,12 @@
+# Colors in CSS
+
+- [W3 Color Study](https://www.w3schools.com/colors/default.asp)
+
 # Fonts provider in internet
 
 https://www.cdnfonts.com/oak-sans.font
 
-# How-to embed fonts in a CSS file
+## How-to embed fonts in a CSS file
 
 1. Start by defining the `@font-face` rule and give it a name. Inside the rule, specify the `font-family` property with the desired name for your font.
 
