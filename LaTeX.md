@@ -1,3 +1,7 @@
+## Apps interessantes:
+
+- Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math/)
+
 ## Fonts
 
 ### Aspas em alemão:
