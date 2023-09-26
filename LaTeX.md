@@ -2,6 +2,32 @@
 
 - Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math/)
 
+## Math:
+
+```latex
+$$
+\sum_{i=1}^n i = \left(\sum_{i=1}^{n-1} i\right) + n =
+\frac{(n-1)(n)}{2} + n = \frac{n(n+1)}{2}
+$$
+
+
+$$
+\begin{align*}
+y  = 1 + &  \left(  \frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3} + \ldots \right.\\
+         &  \left. \quad + \frac{1}{x^{n-1}} + \frac{1}{x^n} \right)
+\end{align*}
+$$
+
+$$
+( \big( \Big( \bigg( \Bigg(
+$$
+```
+
+Resultado:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/d1e6a575-bb37-4dcb-bc39-ea6c4345fefc)
+
+
 ## Fonts
 
 ### Aspas em alemão:
