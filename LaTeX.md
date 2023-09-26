@@ -1,4 +1,4 @@
-## Apps interessantes:
+## Interesting Apps:
 
 - Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math/)
 
@@ -28,7 +28,7 @@ Resultado:
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/d1e6a575-bb37-4dcb-bc39-ea6c4345fefc)
 
 
-## Fonts
+## Special Characters
 
 ### Aspas em alemão:
 - (abre aspas) `»` — tecla `ALT + 175`;
@@ -38,6 +38,19 @@ Resultado:
 
 - `‹` — tecla `ALT + 0139`;
 - `›` — tecla `ALT + 0155`;
+
+## LaTeX Fonts 
+
+### TEX Gyre Pagella
+
+Link: [Font Catalog](https://tug.org/FontCatalogue/texgyrepagella/)
+
+The `TEX Gyre Pagella` family of fonts is based on the [URW Palladio](https://tug.org/FontCatalogue/urwpalladio/) family, but heavily extended. Math support is available in OpenType format.
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/23979e6e-16ea-412e-a3e3-70da4593b677)
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/aeae52c0-c9bd-4af0-916b-7e0442ea92be)
+
+
 
 ### Fonte True Type »Source Sans Pro«
 
