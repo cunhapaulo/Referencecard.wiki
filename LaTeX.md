@@ -359,7 +359,9 @@ Resultado:
 ### Result
 
 ```latex
-highlight{Trecho da CRP \cite[p.~72 ou KPV p.~47]{Kant2017}}{Porém, algo diferente e totalmente paradoxal entra no lugar dessa dedução do princípio moral, buscada inutilmente, }
+    highlight{Trecho da CRP \cite[p.~72 ou KPV p.~47]{Kant2017}}{Porém, algo 
+    diferente e totalmente paradoxal entra no lugar dessa dedução do princípio 
+    moral, buscada inutilmente, }
 ```
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2285fa07-ccfc-478a-8527-8a8d81f08e2e)
