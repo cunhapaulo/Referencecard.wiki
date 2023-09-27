@@ -316,54 +316,57 @@ Resultado:
 ## Caixa com texto e um frame ao redor (citação)
 
 ```latex
-	%------------------------------------------------------------------------------------
-	% Inserts a highlight graybox to feature some information with a title
-	%------------------------------------------------------------------------------------
-	%                1     2
-	%  \highlight{TITLE}{TEXT}
-	%------------------------------------------------------------------------------------	
 
-        \usepackage{contour}
-        \usepackage{ulem}
-        
-        \renewcommand{\ULdepth}{1.8pt}
-        \contourlength{0.8pt}
-        
-        \newcommand{\myuline}[1]{%
-          \uline{\phantom{#1}}%
-          \llap{\contour{white}{#1}}%
-        }
-    	
-        \newcommand{\highlight}[2]{
-            %define here the required width of the highlight box
-            \def \boxwidth {\textwidth} %{.85\textwidth}
-            \begin{center}
-                \noindent
-                \parbox{\boxwidth}{%
-                      \begin{shaded}
-                            %\rule{\textwidth}{0.4pt}
-                            $\triangleright$ \textbf{\sffamily #1}:\nl
-                            %\rule[3mm]{\textwidth}{0.4pt}
-                            \begin{center}
-                            \begin{minipage}{.9\textwidth}
-                                {\sffamily #2}
-                            \end{minipage}
-                            \end{center}
-                      \end{shaded}
-                }            
-            \end{center}
-        }
+%------------------------------------------------------------------------------------
+% Inserts a highlight graybox to feature some information with a title
+%------------------------------------------------------------------------------------
+%                1     2
+%  \highlight{TITLE}{TEXT}
+%------------------------------------------------------------------------------------	
+
+    \usepackage{contour}
+    \usepackage{ulem}
+    
+    \renewcommand{\ULdepth}{1.8pt}
+    \contourlength{0.8pt}
+    
+    \newcommand{\myuline}[1]{%
+        \uline{\phantom{#1}}%
+        \llap{\contour{white}{#1}}%
+    }
+    
+    \newcommand{\highlight}[2]{
+        %define here the required width of the highlight box
+        \def \boxwidth {\textwidth} %{.85\textwidth}
+        \begin{center}
+            \noindent
+            \parbox{\boxwidth}{%
+                    \begin{shaded}
+                        %\rule{\textwidth}{0.4pt}
+                        $\triangleright$ \textbf{\sffamily #1}:\nl
+                        %\rule[3mm]{\textwidth}{0.4pt}
+                        \begin{center}
+                        \begin{minipage}{.9\textwidth}
+                            {\sffamily #2}
+                        \end{minipage}
+                        \end{center}
+                    \end{shaded}
+            }            
+        \end{center}
+    }
+
     
 ```
 
 ### Result
 
 ```latex
-    highlight{Trecho da CRP \cite[p.~72 ou KPV p.~47]{Kant2017}}{Porém, algo 
-    diferente e totalmente paradoxal entra no lugar dessa dedução do princípio 
-    moral, buscada inutilmente, }
+    \highlight{Trecho da CRP \cite[p.~72 ou KPV p.~47]{Kant2017}}{Porém, algo 
+               diferente e totalmente paradoxal entra no lugar dessa dedução 
+               do princípio moral, buscada inutilmente, }
 ```
 
+Result:
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2285fa07-ccfc-478a-8527-8a8d81f08e2e)
 
 
