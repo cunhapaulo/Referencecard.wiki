@@ -12,7 +12,7 @@
 Resultado:
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2c434a5d-a481-4299-a636-1940c0cf3366)
 
-## Cabeçalho de pagina
+## Cabeçalho de Página
 
 ```typst
 #set page(
@@ -36,3 +36,24 @@ Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/acf84dba-e10f-49b7-ba1c-199696fb7687)
 
+## Duas Colunas
+
+```typst
+#grid(
+  columns: (1fr, 1fr),
+  align(center)[
+    Therese Tungsten \
+    Artos Institute \
+    #link("mailto:tung@artos.edu")
+  ],
+  align(center)[
+    Dr. John Doe \
+    Artos Institute \
+    #link("mailto:doe@artos.edu")
+  ]
+)
+```
+
+Resultado:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/0eab1b27-5bd2-4182-a990-cc77f57b2376)
