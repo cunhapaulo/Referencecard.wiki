@@ -57,3 +57,9 @@ Resultado:
 Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/0eab1b27-5bd2-4182-a990-cc77f57b2376)
+
+## Multiplas Colunas
+
+```typst
+  #show: rest => columns(2, rest)
+```
