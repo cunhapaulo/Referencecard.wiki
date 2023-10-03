@@ -1,5 +1,6 @@
 ## Figuras
 
+### Inserir uma figura com legenda
 ```typst
 #figure(
   image("finish.jpg", width: 70%),
@@ -11,6 +12,38 @@
 
 Resultado:
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2c434a5d-a481-4299-a636-1940c0cf3366)
+
+### Uma figura como tabela
+
+```typst
+#set text(10pt, style: "italic")
+#let cell = rect.with(
+  inset: 8pt,
+  fill: rgb("e4e5ea"),
+  width: 100%,
+  radius: 6pt
+)
+#grid(
+  columns: (60pt, 1fr, 60pt),
+  rows: (60pt, auto),
+  gutter: 3pt,
+  cell(height: 100%)[Easy to learn],
+  cell(height: 100%)[Great output],
+  cell(height: 100%)[Intuitive],
+  cell[Our best Typst yet],
+  cell[
+    Responsive design in print
+    for everyone
+  ],
+  cell[One more thing...],
+)
+```
+
+Resultado:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c566266d-0693-4b26-ab51-7134d0be6008)
+
+
 
 ## Cabeçalho de Página
 
