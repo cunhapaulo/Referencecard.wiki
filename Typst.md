@@ -69,7 +69,7 @@ Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/acf84dba-e10f-49b7-ba1c-199696fb7687)
 
-## Duas Colunas
+## DUAS COLUNAS
 
 ```typst
 #grid(
