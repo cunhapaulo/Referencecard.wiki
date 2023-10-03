@@ -1,5 +1,22 @@
 ## FIGURAS
 
+## MEDIDAS
+
+```typst
+#let thing(body) = style(styles => {
+  let size = measure(body, styles)
+  [Width of "#body" is #size.width]
+})
+
+#thing[Hey] \
+#thing[Welcome]
+```
+
+Resultado:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/38cd962b-5c6d-482d-b048-f410241a2660)
+
+
 ### Inserir uma figura com legenda
 ```typst
 #figure(
