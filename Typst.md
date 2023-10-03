@@ -1,4 +1,4 @@
-## Figuras
+## FIGURAS
 
 ### Inserir uma figura com legenda
 ```typst
@@ -45,7 +45,7 @@ Resultado:
 
 
 
-## Cabeçalho de Página
+## CABEÇALHO DE PÁGINA
 
 ```typst
 #set page(
