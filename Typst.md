@@ -1,3 +1,9 @@
+## Counterpart to LATEX:
+
+| LaTeX            | Typst      |
+|:----------------:|:----------:|
+|`\vfill`          | `#v(1fr)`  |
+
 ## MEDIDAS
 
 ```typst
