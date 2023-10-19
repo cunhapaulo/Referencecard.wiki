@@ -3,9 +3,9 @@ Welcome to my _Reference Card_ page.
 I hope these observations are useful to as many people as possible!!
 Suggestions are most welcome!
 
-#### Markdown languages:
-- [Marp](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
-- [Typst](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
+#### Markdown Tools:
+- [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
+- [Typst(typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 
 #### LaTeX and company:
 - [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
