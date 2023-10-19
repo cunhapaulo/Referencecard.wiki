@@ -3,6 +3,7 @@
 | LaTeX            | Typst      |
 |:----------------:|:----------:|
 |`\vfill`          | `#v(1fr)`  |
+|`\section*{...}`  | `#heading(numbering: none)[somehting]` |
 
 ## MEDIDAS
 
