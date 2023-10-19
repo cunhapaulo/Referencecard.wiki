@@ -4,9 +4,10 @@ I hope these observations are useful to as many people as possible!!
 Suggestions are most welcome!
 
 ###  Topics: 
+
+- [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
 - [Marp](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [Typst](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
-- [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/BibLaTeX)
 - [Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
