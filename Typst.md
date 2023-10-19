@@ -4,6 +4,8 @@
 |:----------------:|:----------:|
 |`\vfill`          | `#v(1fr)`  |
 |`\section*{...}`  | `#heading(numbering: none)[somehting]` |
+|                  | `#let nonumhead = heading.with(numbering: none)` |
+|                  | ` #let nonumhead(..args) = heading(numbering: none, ..args)` |
 
 ## MEDIDAS
 
