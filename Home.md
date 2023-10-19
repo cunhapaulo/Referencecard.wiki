@@ -5,11 +5,13 @@ Suggestions are most welcome!
 
 ###  Topics: 
 
-- [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
 - [Marp](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [Typst](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
-- [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
+
+- [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
 - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/BibLaTeX)
+- [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
+
 - [Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
 - [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
 - [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
