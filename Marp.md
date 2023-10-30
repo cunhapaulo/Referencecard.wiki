@@ -68,6 +68,11 @@ Name | Description
 `color` | Setting color style of slide.
 
 
+## Directives
+
+Stretch text across the line.
+
+`## <!-- fix -->   TEXT TO BE STRETCHED`
 
 ## Background
 
