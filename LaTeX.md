@@ -1,3 +1,24 @@
+## Shortcuts for editing
+
+Prefix | Shortcut | Command
+:--: | :--: | :--:
+fontsize |   | Opens font size select
+FNO | ctrl+l, ctrl+n | \textnormal{${1}}
+FRM | ctrl+l, ctrl+r | \textrm{${1}}
+FEM | ctrl+l, ctrl+e | \emph{${1}}
+FSF |   | \textsf{${1}}
+FTT | ctrl+l, ctrl+t | \texttt{${1}}
+FIT | ctrl+l, ctrl+i | \textit{${1}}
+FSL | ctrl+l, ctrl+s | \textsl{${1}}
+FSC | ctrl+l, ctrl+c | \textsc{${1}}
+FUL | ctrl+l, ctrl+u | \underline{${1}}
+FUC |   | \uppercase{${1}}
+FLC |   | \lowercase{${1}}
+FBF | ctrl+l, ctrl+b | \textbf{${1}}
+FSS | ctrl+l, ctrl+6 | \textsuperscript{${1}}
+FBS | ctrl+l, ctrl+minus | \textsubscript{${1}}
+
+
 ## Interesting Apps:
 
 - Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math/)
