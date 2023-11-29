@@ -1,4 +1,6 @@
-## Shortcuts for editing
+# Shortcuts for editing
+
+Link para a origem: [https://github.com/James-Yu/LaTeX-Workshop/wiki/Snippets#Sectioning](LaTeX-Workshop)
 
 Prefix | Shortcut | Command
 :--: | :--: | :--:
@@ -17,6 +19,29 @@ FLC |   | \lowercase{${1}}
 FBF | ctrl+l, ctrl+b | \textbf{${1}}
 FSS | ctrl+l, ctrl+6 | \textsuperscript{${1}}
 FBS | ctrl+l, ctrl+minus | \textsubscript{${1}}
+
+# Environments
+
+Some environments have a dedicated snippet in the form `BXY` where `XY` are the two first letters of the environment name. The starred versions use the prefix `BSXY`.
+
+Prefix | Environment name
+:--: | :--:
+BEQ | equation
+BSEQ | equation*
+BAL | align
+BSAL | align*
+BGA | gather
+BSGA | gather*
+BMU | multline
+BSMU | multline*
+BIT | itemize
+BEN | enumerate
+BSPL | split
+BCAS | cases
+BFR | frame
+BFI | figure
+BTA | table
+
 
 
 ## Interesting Apps:
