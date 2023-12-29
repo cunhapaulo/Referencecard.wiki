@@ -64,12 +64,7 @@ Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math
         % \fbox{
         \begin{minipage}[c]{4.95cm}
             \begin{minipage}[c]{2.2cm}
-                % \includegraphics[scale=.25]{img/eng_ship}\\
                 \includegraphics[scale=.1]{img/cube}
-                % \includegraphics[scale=.35]{img/scriptures}\\
-                % \includegraphics[scale=.35]{img/seed}\\
-                % \includegraphics[scale=1.75]{img/greek-ship.jpg}\\
-                % \includegraphics[scale=.2]{img/zeppelin1c}\\
             \end{minipage}
             \begin{minipage}[c]{2.5cm}
                 \setstretch{.75}
