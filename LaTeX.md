@@ -48,11 +48,15 @@ Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math
 		% }
     }
 }
+
+\maketitle
+
 ```
 
-- Result:
-
-![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c2f32413-3a00-40a6-8583-e1380389bc0a)
+Resultado|
+:--: |
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c2f32413-3a00-40a6-8583-e1380389bc0a) |
+Página Frontal |
 
 
 
