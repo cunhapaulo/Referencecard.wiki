@@ -1,7 +1,65 @@
-# Shortcuts for editing
 
+## Interesting Apps:
+Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math/)
+
+## Uma página inicial de documento:
+
+```latex
+\title{
+    \begin{flushleft}
+        \begin{minipage}{14cm}
+        {
+            \begin{flushleft}
+                \fontsize{28pt}{30pt}
+                \selectfont 
+                \DefDocTitle
+            \end{flushleft}
+        }\\%
+        \end{minipage}
+        \vspace{5mm}
+        \hline
+        \vspace{2mm}%
+        \large{\textit{\DefDocSubTitle}}\\%
+        \vspace{15mm}%
+        \large{\DefDocAuthor}\\%
+        \vspace{20pt}%
+        \vfill
+    \end{flushleft}
+    \vfill
+    \date{
+        % LOGO
+        \vspace{-5mm}
+        % \fbox{
+        \begin{minipage}[c]{4.95cm}
+            \begin{minipage}[c]{2.2cm}
+                % \includegraphics[scale=.25]{img/eng_ship}\\
+                \includegraphics[scale=.1]{img/cube}
+                % \includegraphics[scale=.35]{img/scriptures}\\
+                % \includegraphics[scale=.35]{img/seed}\\
+                % \includegraphics[scale=1.75]{img/greek-ship.jpg}\\
+                % \includegraphics[scale=.2]{img/zeppelin1c}\\
+            \end{minipage}
+            \begin{minipage}[c]{2.5cm}
+                \setstretch{.75}
+                {\small \textbf{HYPERCUBE}}\\ 
+                {\footnotesize Belém - Brasil}
+            \end{minipage}		
+        \end{minipage}
+		% }
+    }
+}
+```
+
+- Result:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c2f32413-3a00-40a6-8583-e1380389bc0a)
+
+
+
+## LaTeX Workshop:
 Link para a origem: [https://github.com/James-Yu/LaTeX-Workshop/wiki/Snippets#Sectioning](LaTeX-Workshop)
 
+### Shortcuts for usual commands:
 Prefix | Shortcut | Command
 :--: | :--: | :--:
 fontsize |   | Opens font size select
@@ -20,8 +78,7 @@ FBF | ctrl+l, ctrl+b | \textbf{${1}}
 FSS | ctrl+l, ctrl+6 | \textsuperscript{${1}}
 FBS | ctrl+l, ctrl+minus | \textsubscript{${1}}
 
-# Environments
-
+## Shortcuts for usual environments:
 Some environments have a dedicated snippet in the form `BXY` where `XY` are the two first letters of the environment name. The starred versions use the prefix `BSXY`.
 
 Prefix | Environment name
@@ -42,11 +99,6 @@ BFR | frame
 BFI | figure
 BTA | table
 
-
-
-## Interesting Apps:
-
-- Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math/)
 
 ## Math:
 
