@@ -62,4 +62,5 @@ Resultado |
 
 Resultado: |
 :---: |
+
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/03f0f9fd-5b9c-442b-bcb3-1423b20eef9e) |
