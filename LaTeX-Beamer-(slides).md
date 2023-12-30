@@ -2,7 +2,7 @@
 
 - Instruções originais na Overleaf: https://www.overleaf.com/learn/latex/Beamer
 
-## Simple Template
+## Template Básico
 
 ```latex
 \title[About Beamer] %optional
@@ -29,7 +29,7 @@
 
 \logo{\includegraphics[height=1cm]{overleaf-logo}}
 ```
-Resultado: |
+Resultado |
 :---: |
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/0b16c046-5a6e-4505-957c-b3d5e5da2859) |
 
@@ -59,3 +59,7 @@ Resultado: |
 
 \end{frame}
 ```
+
+Resultado: |
+:---: |
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/03f0f9fd-5b9c-442b-bcb3-1423b20eef9e) |
