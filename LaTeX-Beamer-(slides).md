@@ -2,7 +2,7 @@
 
 - Instruções originais na Overleaf: https://www.overleaf.com/learn/latex/Beamer
 
-### Simple Template
+## Simple Template
 
 ```latex
 \title[About Beamer] %optional
@@ -33,3 +33,29 @@ Resultado: |
 :---: |
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/0b16c046-5a6e-4505-957c-b3d5e5da2859) |
 
+
+## Alerts and Examples
+
+```latex
+\begin{frame}
+
+    \frametitle{Sample frame title}
+
+    In this slide, some important text will be
+    \alert{highlighted} because it's important.
+    Please, don't abuse it.
+
+    \begin{block}{Remark}
+        Sample text
+    \end{block}
+
+    \begin{alertblock}{Important theorem}
+        Sample text in red box
+    \end{alertblock}
+
+    \begin{examples}
+        Sample text in green box. The title of the block is ``Examples".
+    \end{examples}
+
+\end{frame}
+```
