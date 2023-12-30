@@ -1,4 +1,4 @@
-## Beamer Slides
+## Simple Template Slides
 
 - Instruções originais na Overleaf: https://www.overleaf.com/learn/latex/Beamer
 
