@@ -1,6 +1,6 @@
-## Simple Template Slides
+## Site original do Beamer
 
-- Instruções originais na Overleaf: https://www.overleaf.com/learn/latex/Beamer
+### Simple Template
 
 ```latex
 \title[About Beamer] %optional
