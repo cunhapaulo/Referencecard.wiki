@@ -18,7 +18,6 @@ Suggestions are most welcome!
 - [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
 
 
-Thanks.
 Hope you enjoy!
 
 Paulo Cunha - July, 2022.
