@@ -9,6 +9,7 @@ Suggestions are most welcome!
 
 #### LaTeX and company:
 - [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
+- [Beamer](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-Beamer-(slides))
 - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 
