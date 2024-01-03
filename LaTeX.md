@@ -1,90 +1,3 @@
-## Beamer Slides
-
-- Instruções originais na Overleaf: https://www.overleaf.com/learn/latex/Beamer
-
-```latex
-\title[About Beamer] %optional
-{About the Beamer class in presentation making}
-
-\subtitle{A short story}
-
-\author[Arthur, Doe] % (optional, for multiple authors)
-{A.~B.~Arthur\inst{1} \and J.~Doe\inst{2}}
-
-\institute[VFU] % (optional)
-{
-  \inst{1}%
-  Faculty of Physics\\
-  Very Famous University
-  \and
-  \inst{2}%
-  Faculty of Chemistry\\
-  Very Famous University
-}
-
-\date[VLC 2021] % (optional)
-{Very Large Conference, April 2021}
-
-\logo{\includegraphics[height=1cm]{overleaf-logo}}
-```
-Resultado: |
-:---: |
-![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/0b16c046-5a6e-4505-957c-b3d5e5da2859) |
-
-## Interesting Apps:
-Editor de equações LaTeX: [https://atomurl.net/math/](https://atomurl.net/math/)
-
-## Uma página inicial de documento:
-
-```latex
-\title{
-    \begin{flushleft}
-        \begin{minipage}{14cm}
-        {
-            \begin{flushleft}
-                \fontsize{28pt}{30pt}
-                \selectfont 
-                \DefDocTitle
-            \end{flushleft}
-        }\\%
-        \end{minipage}
-        \vspace{5mm}
-        \hline
-        \vspace{2mm}%
-        \large{\textit{\DefDocSubTitle}}\\%
-        \vspace{15mm}%
-        \large{\DefDocAuthor}\\%
-        \vspace{20pt}%
-        \vfill
-    \end{flushleft}
-    \vfill
-    \date{
-        % LOGO
-        \vspace{-5mm}
-        % \fbox{
-        \begin{minipage}[c]{4.95cm}
-            \begin{minipage}[c]{2.2cm}
-                \includegraphics[scale=.1]{img/cube}
-            \end{minipage}
-            \begin{minipage}[c]{2.5cm}
-                \setstretch{.75}
-                {\small \textbf{HYPERCUBE}}\\ 
-                {\footnotesize Belém - Brasil}
-            \end{minipage}		
-        \end{minipage}
-		% }
-    }
-}
-
-\maketitle
-
-```
-Resultado: |
-:--: |
-![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c2f32413-3a00-40a6-8583-e1380389bc0a) |
-Página Frontal |
-
-
 
 ## LaTeX Workshop:
 Link para a origem: [https://github.com/James-Yu/LaTeX-Workshop/wiki/Snippets#Sectioning](LaTeX-Workshop)
@@ -166,67 +79,6 @@ Resultado:
 
 - `‹` — tecla `ALT + 0139`;
 - `›` — tecla `ALT + 0155`;
-
-## LaTeX Fonts 
-
-### TEX Gyre Pagella
-
-Link: [Font Catalog](https://tug.org/FontCatalogue/texgyrepagella/)
-
-The `TEX Gyre Pagella` family of fonts is based on the [URW Palladio](https://tug.org/FontCatalogue/urwpalladio/) family, but heavily extended. Math support is available in OpenType format.
-
-![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/23979e6e-16ea-412e-a3e3-70da4593b677)
-![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/aeae52c0-c9bd-4af0-916b-7e0442ea92be)
-
-
-
-### Fonte True Type »Source Sans Pro«
-
-Fonte muito especial semelhante ao arial:
-
-- `\usepackage[default]{sourcesanspro}`
-
-### Outros Estilos de Fonte:
-
-```latex
-%-- FONT SELECTION:   ----------------------------------------------------------------
- \usepackage{tgpagella}             %-- FONT SELECTION:   
- \usepackage[default]{sourcesanspro}
- \usepackage{xspace}                %--Times New Roman
- \usepackage{mathpazo}              %--Times New Roman
- \usepackage{palatino}              %--Times New Roman
- \usepackage{libertine}             %--
-%--
-%--  Best:
-%--        libertine, mathpazo, kpfonts, palatino,
-%--         mathptmx (from Times Roman)
-%--
-%--  Others:
-%--       stix, arial, tgpagella, newcent, bookman, 
-%--       fourier, fouriernc, avantgarde, chancery, 
-%--       helvet, ncs, times, beraserif, tgschola, 
-%--       cmbright, utopia
-%-- 
-%-- FONT SELECTION:   ----------------------------------------------------------------
-```
-
-### Estilos de Fontes:
-
-Command | Output
--- | --
-\tiny |  
-\scriptsize |  
-\footnotesize |  
-\small |  
-\normalsize |  
-\large |  
-\Large |  
-\LARGE |  
-\huge |  
-\Huge |  
-
-![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/93052825-47c7-4195-880a-d62482a617a2)
-
 
 ## Formatação de Tabelas
 
@@ -936,8 +788,72 @@ Resultado:
    \end{center}
    ```
 
-.
-## FONTES IMPORTANTES PARA O LATEX
+## LaTeX Fonts
+
+### Times New Roman
+
+```latex
+\usepackage{newtxtext}       % 
+\usepackage[varvw]{newtxmath}       % selects Times Roman as basic font
+```
+
+### TEX Gyre Pagella
+
+Link: [Font Catalog](https://tug.org/FontCatalogue/texgyrepagella/)
+
+The `TEX Gyre Pagella` family of fonts is based on the [URW Palladio](https://tug.org/FontCatalogue/urwpalladio/) family, but heavily extended. Math support is available in OpenType format.
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/23979e6e-16ea-412e-a3e3-70da4593b677)
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/aeae52c0-c9bd-4af0-916b-7e0442ea92be)
+
+
+
+### Fonte True Type »Source Sans Pro«
+
+Fonte muito especial semelhante ao arial:
+
+- `\usepackage[default]{sourcesanspro}`
+
+### Outros Estilos de Fonte:
+
+```latex
+%-- FONT SELECTION:   ----------------------------------------------------------------
+ \usepackage{tgpagella}             %-- FONT SELECTION:   
+ \usepackage[default]{sourcesanspro}
+ \usepackage{xspace}                %--Times New Roman
+ \usepackage{mathpazo}              %--Times New Roman
+ \usepackage{palatino}              %--Times New Roman
+ \usepackage{libertine}             %--
+%--
+%--  Best:
+%--        libertine, mathpazo, kpfonts, palatino,
+%--         mathptmx (from Times Roman)
+%--
+%--  Others:
+%--       stix, arial, tgpagella, newcent, bookman, 
+%--       fourier, fouriernc, avantgarde, chancery, 
+%--       helvet, ncs, times, beraserif, tgschola, 
+%--       cmbright, utopia
+%-- 
+%-- FONT SELECTION:   ----------------------------------------------------------------
+```
+
+### Estilos de Fontes:
+
+Command | Output
+-- | --
+\tiny |  
+\scriptsize |  
+\footnotesize |  
+\small |  
+\normalsize |  
+\large |  
+\Large |  
+\LARGE |  
+\huge |  
+\Huge |  
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/93052825-47c7-4195-880a-d62482a617a2)
 
 - **XeLaTeX command to use fonts**:
   ```latex
