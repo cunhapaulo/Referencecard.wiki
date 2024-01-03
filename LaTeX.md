@@ -790,6 +790,17 @@ Resultado:
 
 ## LaTeX Fonts
 
+### Source Sans Pro
+
+```latex
+\usepackage[default]{sourcesanspro}
+```
+
+Resultado: |
+:---: |
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/53ee0f40-27f9-478e-aab6-783e7f29de2e)|
+
+
 ### Times New Roman
 
 ```latex
@@ -1053,6 +1064,5 @@ Site da universidade: [https://www.hs-rm.de](https://www.hs-rm.de/de/hochschule/
     \pgfpagesuselayout{4 on 1}[a4paper,border shrink=4mm,landscape]
     $endif$
 
-    %---- end(paulo.cunha)------------------------------------------------
-
+    %---- end(paulo.cunha)-------------------------------------------
     ```
