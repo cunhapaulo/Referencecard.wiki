@@ -3,6 +3,9 @@ Welcome to my _Reference Card_ page.
 I hope these observations are useful to as many people as possible!!
 Suggestions are most welcome!
 
+## Pyton:
+- [Python tools ](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
+
 #### Markdown Tools:
 - [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
