@@ -152,7 +152,9 @@ else:
     print('Nope. The number I was thinking of was ' + str(secretNumber))
 ```
 
-### Functions
+### LISTS
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
 
 
