@@ -1,8 +1,6 @@
 ## The Programming Language
 
-## Interesting Points
-
-### String
+### Strings
 
 ```python 
     myName = input()
@@ -103,14 +101,59 @@ for i in range(5, -1, -1):
 ```
 
 
-
 ### Importing Modules
 
 ```python
-import random
+import random, sys, os, math
+
 for i in range(5):
     print(random.randint(1, 10))
 ```
+
+### Ending a Program Early with the `sys.exit()` Function
+
+```python
+import sys
+
+while True:
+    print('Type exit to exit.')
+    response = input()
+    if response == 'exit':
+        sys.exit()
+    print('You typed ' + response + '.')
+```
+
+### A small program
+
+```python
+
+# This is a guess the number game.
+
+import random
+
+secretNumber = random.randint(1, 20)
+print('I am thinking of a number between 1 and 20.')
+
+# Ask the player to guess 6 times.
+for guessesTaken in range(1, 7):
+    print('Take a guess.')
+    guess = int(input())
+
+    if guess < secretNumber:
+        print('Your guess is too low.')
+    elif guess > secretNumber:
+        print('Your guess is too high.')
+    else:
+        break # This condition is the correct guess!
+
+if guess == secretNumber:
+    print('Good job! You guessed my number in ' + str(guessesTaken) + 'guesses!')
+else:
+    print('Nope. The number I was thinking of was ' + str(secretNumber))
+```
+
+### Functions
+
 
 
 
