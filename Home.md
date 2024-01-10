@@ -3,7 +3,7 @@ Welcome to my _Reference Card_ page.
 I hope these observations are useful to as many people as possible!!
 Suggestions are most welcome!
 
-## Pyton:
+## Python:
 - [Python tools ](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
 
 ## Markdown Tools:
