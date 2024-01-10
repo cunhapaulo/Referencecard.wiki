@@ -9,6 +9,7 @@ Suggestions are most welcome!
 ## Markdown Tools:
 - [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
+- [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
 
 ## LaTeX and company:
 - [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
