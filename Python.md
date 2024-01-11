@@ -251,12 +251,34 @@ Index 1 in supplies is: staplers
 Index 2 in supplies is: flamethrowers
 Index 3 in supplies is: binders
 ```
-
 Instead of using the range(len(someList)) technique with a for loop to obtain
 the integer index of the items in the list, you can call the enumerate() function
 instead. On each iteration of the loop, enumerate() will return two
 values: the index of the item in the list, and the item in the list itself.
 
+- Using the `random.choice()` and `random.shuffle()` Functions with Lists
+
+```python
+>>> import random
+>>> pets = ['Dog', 'Cat', 'Moose']
+>>> random.choice(pets)
+'Dog'
+>>> random.choice(pets)
+'Cat'
+>>> random.choice(pets)
+'Cat'
+
+------------------------------------------------------
+
+>>> import random
+>>> people = ['Alice', 'Bob', 'Carol', 'David']
+>>> random.shuffle(people)
+>>> people
+['Carol', 'David', 'Alice', 'Bob']
+>>> random.shuffle(people)
+>>> people
+['Alice', 'David', 'Bob', 'Carol']
+```
 
 ## Working with PDF and Word Documents
 
