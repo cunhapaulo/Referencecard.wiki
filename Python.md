@@ -1,5 +1,180 @@
 ## The Programming Language
 
+## IMPORTANTE
+
+- List: `["a", "b", "c"]`
+- Tuple:
+
+
+## **Listas:**
+   Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados mutáveis, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
+
+   Exemplo:
+   ```python
+   minha_lista = [1, 2, 'três', [4, 5]]
+   ```
+
+Algumas das principais funções e métodos disponíveis em Python para trabalhar com listas. Esta lista não é exaustiva, mas abrange muitas das operações comuns. Aqui estão elas:
+
+1. **Funções básicas:**
+   - `len(lista)`: Retorna o comprimento da lista.
+   - `max(lista)`: Retorna o elemento com o valor máximo na lista.
+   - `min(lista)`: Retorna o elemento com o valor mínimo na lista.
+   - `sum(lista)`: Retorna a soma de todos os elementos da lista.
+
+2. **Métodos de modificação:**
+   - `lista.append(elemento)`: Adiciona um elemento ao final da lista.
+   - `lista.extend(iterável)`: Adiciona os elementos do iterável ao final da lista.
+   - `lista.insert(posição, elemento)`: Insere um elemento em uma posição específica.
+   - `lista.remove(elemento)`: Remove a primeira ocorrência do elemento na lista.
+   - `lista.pop([índice])`: Remove e retorna o elemento na posição especificada (ou o último, se nenhum índice for fornecido).
+   - `lista.clear()`: Remove todos os elementos da lista.
+
+3. **Métodos de pesquisa:**
+   - `lista.index(elemento)`: Retorna o índice da primeira ocorrência do elemento.
+   - `elemento in lista`: Retorna `True` se o elemento estiver na lista, caso contrário, `False`.
+   - `lista.count(elemento)`: Retorna o número de ocorrências do elemento na lista.
+
+4. **Métodos de ordenação:**
+   - `lista.sort()`: Ordena os elementos da lista in-place.
+   - `sorted(lista)`: Retorna uma nova lista ordenada, sem modificar a original.
+
+5. **Métodos de cópia:**
+   - `nova_lista = lista.copy()`: Cria uma cópia rasa da lista.
+   - `nova_lista = list(lista)`: Cria uma nova lista com os mesmos elementos.
+
+6. **Métodos de fatiamento e manipulação:**
+   - `lista[start:stop]`: Retorna uma sublista a partir do índice `start` até `stop-1`.
+   - `lista[start:stop:step]`: Retorna uma sublista com um passo específico.
+
+Estas são apenas algumas das funções e métodos disponíveis para listas em Python. A linguagem é rica em recursos, permitindo uma manipulação versátil de estruturas de dados. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
+
+## **Dicionários:**
+   Dicionários em Python são representados por chaves (`{}`). Eles são estruturas de dados que armazenam pares chave-valor, permitindo que você associe um valor a uma chave específica. Dicionários são úteis para mapear informações de forma eficiente.
+
+   Exemplo:
+   ```python
+   meu_dicionario = {'nome': 'John', 'idade': 30, 'cidade': 'Example'}
+   ```
+
+Algumas das principais funções e métodos disponíveis em Python para trabalhar com dicionários. Aqui estão elas:
+
+1. **Operações básicas:**
+   - `len(dicionario)`: Retorna o número de itens no dicionário.
+   - `chave in dicionario`: Retorna `True` se a chave estiver presente no dicionário, caso contrário, `False`.
+   - `dicionario.keys()`: Retorna uma lista de todas as chaves no dicionário.
+   - `dicionario.values()`: Retorna uma lista de todos os valores no dicionário.
+   - `dicionario.items()`: Retorna uma lista de tuplas (chave, valor) para cada item no dicionário.
+
+2. **Métodos de modificação:**
+   - `dicionario[chave] = valor`: Adiciona ou atualiza um item no dicionário.
+   - `dicionario.update(dicionario2)`: Adiciona os itens de `dicionario2` ao dicionário.
+   - `dicionario.pop(chave)`: Remove e retorna o valor associado à chave.
+   - `dicionario.popitem()`: Remove e retorna o último par chave-valor inserido.
+   - `dicionario.clear()`: Remove todos os itens do dicionário.
+
+3. **Acesso seguro a valores:**
+   - `dicionario.get(chave)`: Retorna o valor associado à chave, ou `None` se a chave não existir.
+   - `dicionario.setdefault(chave, valor_padrao)`: Retorna o valor associado à chave, adicionando a chave com um valor padrão se não existir.
+
+4. **Cópias e Views:**
+   - `novo_dicionario = dicionario.copy()`: Cria uma cópia rasa do dicionário.
+   - `nova_view_chaves = dicionario.keys()`: Retorna uma visão (view) das chaves no dicionário.
+   - `nova_view_valores = dicionario.values()`: Retorna uma visão dos valores no dicionário.
+   - `nova_view_itens = dicionario.items()`: Retorna uma visão dos pares chave-valor no dicionário.
+
+Estas são apenas algumas das funções e métodos disponíveis para dicionários em Python. A linguagem oferece uma ampla gama de funcionalidades para manipulação eficiente de dicionários. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, sinta-se à vontade para perguntar!
+
+##  **Tuplas:**
+   As tuplas são representadas por parênteses (`()`). Ao contrário das listas, as tuplas são imutáveis, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
+
+   Exemplo:
+   ```python
+   minha_tupla = (1, 'dois', 3.0)
+   ```
+
+Olá [User], vou listar exaustivamente algumas das principais funções e operações disponíveis em Python para trabalhar com tuplas. Assim como com as listas, esta lista não é exaustiva, mas abrange muitas das operações comuns. Aqui estão elas:
+
+1. **Funções básicas:**
+   - `len(tupla)`: Retorna o número de elementos na tupla.
+   - `max(tupla)`: Retorna o elemento com o valor máximo na tupla.
+   - `min(tupla)`: Retorna o elemento com o valor mínimo na tupla.
+   - `sum(tupla)`: Retorna a soma de todos os elementos da tupla.
+
+2. **Operações básicas:**
+   - `tupla1 + tupla2`: Concatenação de tuplas.
+   - `tupla * n`: Repete a tupla `n` vezes.
+
+3. **Operações de pesquisa:**
+   - `elemento in tupla`: Retorna `True` se o elemento estiver na tupla, caso contrário, `False`.
+   - `tupla.index(elemento)`: Retorna o índice da primeira ocorrência do elemento.
+
+4. **Desempacotamento de tupla:**
+   - `(var1, var2, var3) = tupla`: Desempacota os elementos da tupla nas variáveis correspondentes.
+
+5. **Métodos de contagem:**
+   - `tupla.count(elemento)`: Retorna o número de ocorrências do elemento na tupla.
+
+6. **Slicing (fatiamento):**
+   - `tupla[start:stop]`: Retorna uma sub-tupla a partir do índice `start` até `stop-1`.
+   - `tupla[start:stop:step]`: Retorna uma sub-tupla com um passo específico.
+
+7. **Função `tuple()`:**
+   - `nova_tupla = tuple(iterável)`: Converte um iterável (lista, string, etc.) em uma tupla.
+
+Tuplas em Python **são imutáveis**, então as operações que modificam a estrutura da tupla, como adição ou remoção de elementos, não estão disponíveis. No entanto, as operações de pesquisa e manipulação de elementos são similares às das listas.
+
+Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
+
+
+## Percorrer itens de uma lista []:
+
+```python
+import pprint
+import os
+
+# ------------------------------------------------------------------------
+# 
+# 
+# ------------------------------------------------------------------------
+studentList = {"Paulo":  {"Tópicos de Filosofia Contemporânea": 10.0,
+                          "Lógica II": 8.5,
+                          "Ética II": 8.5,
+                          "Filosofia Política II": 9.0},
+               "Felipe": {"Tópicos de Filosofia Contemporânea": 6.5,
+                          "Lógica II": 7.5,
+                          "Tópicos de Filosofia Antiga": 7.5,
+                          "Filosofia Moderna I": 7.5,
+                          "Filosofia Política II": 5.0},
+               "Mara":   {"Tópicos de Filosofia Contemporânea": 5.0,
+                          "Lógica II": 5.5,
+                          "Filosofia Política II": 5.0},
+               "Moises": {"Tópicos de Filosofia Contemporânea": 5.0,
+                          "Lógica II": 5.5,
+                          "Metodologia da Pesquisa Filosófica I": 5.0,
+                          "Filosofia da Linguagem": 5.0},
+               }
+
+# ------------------------------------------------------------------------
+#
+#
+# ------------------------------------------------------------------------
+def disciplinesList(enrollment):
+
+    tempList = []
+
+    # Extract all discipline names without repetition
+    for student, disciplinList in enrollment.items():
+        for disciplineName, grades in disciplinList.items():
+            if disciplineName not in tempList:
+                tempList.append(disciplineName)
+
+    tempList.sort()
+    return tempList
+
+```
+
+
 ### Strings:
 
 ```python
@@ -440,6 +615,53 @@ False
 * * * h * * *
 * * * i * * *
 * * * e * * *
+```
+
+
+##  Dictionary Data Type
+
+```python
+import pprint
+import os
+
+allGuests = {
+    'Alice': {'apples': 5, 'pretzels': 12},
+    'Bob': {'ham sandwiches': 3, 'apples': 2},
+    'Carol': {'cups': 3, 'apple pies': 1}
+}
+
+
+def totalBrought(guests, item):
+
+    numBrought = 0
+
+    for k, v in guests.items():
+        # pprint.pprint(k)
+        # pprint.pprint(v)
+        numBrought = numBrought + v.get(item, 0)
+    return numBrought
+
+
+os.system("cls")
+
+print('Number of things being brought:')
+print(' - Apples ' + str(totalBrought(allGuests, 'apples')))
+print(' - Cups ' + str(totalBrought(allGuests, 'cups')))
+print(' - Cakes ' + str(totalBrought(allGuests, 'cakes')))
+print(' - Ham Sandwiches ' + str(totalBrought(allGuests, 'ham sandwiches')))
+print(' - Apple Pies ' + str(totalBrought(allGuests, 'apple pies')))
+
+```
+
+#### Resultado:
+
+```
+Number of things being brought:
+- Apples 7
+- Cups 3
+- Cakes 0
+- Ham Sandwiches 3
+- Apple Pies 1
 ```
 
 ## The Tuple Data Type
