@@ -1,6 +1,6 @@
 ## The Programming Language
 
-### Strings
+### Strings:
 
 ```python 
     myName = input()
@@ -10,7 +10,7 @@
     # str(54), int('54'), float('54.0')
 ```
 
-### Operators
+### Operators:
 
 | Op | Description |
 |:--:|:----------- |
@@ -28,7 +28,7 @@
 
 ### Flow control statements
 
-#### `if` statement
+#### `if` statement:
 
 ```python
 # If statement
@@ -36,14 +36,14 @@ if name == 'Alice':
     print('Hi, Alice.')
 
 
-# If Else statement
+# If Else statement:
 if name == 'Alice':
     print('Hi, Alice.')
 else:
     print('Hello, stranger.')
 
 
-# Elif statement
+# Elif statement:
 if name == 'Alice':
     print('Hi, Alice.')
 elif age < 12:
@@ -56,7 +56,7 @@ else:
     print('You are neither Alice nor a little kid.')
 ``` 
 
-#### `while` statement
+#### `while` statement:
 
 ```python
 # While loop statement
@@ -85,7 +85,8 @@ if numOfGuests:
 print('Done')
 ```
 
-#### `for` statement (`break` and `continue` allowed)
+#### `for` statement: 
+**Observation**: `break` and `continue` allowed.
 
 ```python
 
@@ -101,7 +102,7 @@ for i in range(5, -1, -1):
 ```
 
 
-### Importing Modules
+### Importing Modules:
 
 ```python
 import random, sys, os, math
@@ -110,7 +111,7 @@ for i in range(5):
     print(random.randint(1, 10))
 ```
 
-### Ending a Program Early with the `sys.exit()` Function
+### Ending a Program Early with the `sys.exit()` Function:
 
 ```python
 import sys
@@ -152,11 +153,42 @@ else:
     print('Nope. The number I was thinking of was ' + str(secretNumber))
 ```
 
-### LISTS
+### Exception handling:
+
+```python
+import time, sys
+
+indent = 0 # How many spaces to indent.
+indentIncreasing = True # Whether the indentation is increasing or not.
+
+try:
+    while True: # The main program loop.
+        print(' ' * indent, end='')
+        print('********')
+        time.sleep(0.1) # Pause for 1/10 of a second.
+        
+        if indentIncreasing:
+            # Increase the number of spaces:
+            indent = indent + 1
+            if indent == 10:
+                # Change direction:
+                indentIncreasing = False
+        else:
+            # Decrease the number of spaces:
+            indent = indent - 1
+            if indent == 0:
+                # Change direction:
+                indentIncreasing = True
+
+except KeyboardInterrupt:
+    sys.exit()
+```
+
+### List Data Type:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
-
+- Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
 
 ## Working with PDF and Word Documents
