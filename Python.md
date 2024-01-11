@@ -184,12 +184,44 @@ except KeyboardInterrupt:
     sys.exit()
 ```
 
-### List Data Type:
+### List Data Type
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
 - Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
+#### Getting a List from Another List with Slices:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/68ae06e8-76a5-4f98-9b51-3243341315bb)
+
+- Getting a List’s Length with the `len()` Function
+- List Concatenation and List Replication
+- Removing Values from Lists with `del` Statements
+```python
+    >>> spam = ['cat', 'bat', 'rat', 'elephant']
+    >>> del spam[2]
+    >>> spam
+    ['cat', 'bat', 'elephant']
+    >>> del spam[2]
+    >>> spam
+    ['cat', 'bat']
+``` 
+- Program
+```python
+catNames = []
+
+while True:
+    print('Enter the name of cat ' + str(len(catNames) + 1) +
+          ' (Or enter nothing to stop.):')
+    name = input()
+    if name == '':
+        break
+    catNames = catNames + [name] # list concatenation
+    
+print('The cat names are:')
+for name in catNames:
+    print(' ' + name)
+```
 
 ## Working with PDF and Word Documents
 
