@@ -241,6 +241,17 @@ for name in catNames:
 ```
 
 - Using the `enumerate()` Function with Lists
+
+```
+>>> supplies = ['pens', 'staplers', 'flamethrowers', 'binders']
+>>> for index, item in enumerate(supplies):
+... print('Index ' + str(index) + ' in supplies is: ' + item)
+Index 0 in supplies is: pens
+Index 1 in supplies is: staplers
+Index 2 in supplies is: flamethrowers
+Index 3 in supplies is: binders
+```
+
 Instead of using the range(len(someList)) technique with a for loop to obtain
 the integer index of the items in the list, you can call the enumerate() function
 instead. On each iteration of the loop, enumerate() will return two
