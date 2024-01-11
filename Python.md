@@ -184,18 +184,18 @@ except KeyboardInterrupt:
     sys.exit()
 ```
 
-### List Data Type
+## List Data Type
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
 - Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
-#### Getting a List from Another List with Slices:
+### Getting a List from Another List with Slices:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/68ae06e8-76a5-4f98-9b51-3243341315bb)
 
 - Getting a List’s Length with the `len()` Function
-- List Concatenation and List Replication
+- List Concatenation and List Replication with `+`
 - Removing Values from Lists with `del` Statements
 ```python
     >>> spam = ['cat', 'bat', 'rat', 'elephant']
@@ -222,6 +222,30 @@ print('The cat names are:')
 for name in catNames:
     print(' ' + name)
 ```
+
+- The `in` and `not in` Operators
+```python
+    myPets = ['Zophie', 'Pooka', 'Fat-tail']
+    print('Enter a pet name:')
+    name = input()
+    if name not in myPets:
+        print('I do not have a pet named ' + name)
+    else:
+        print(name + ' is my pet.')
+```
+
+- The Multiple Assignment Trick
+```python
+    >>> cat = ['fat', 'gray', 'loud']
+    >>> size, color, disposition = cat
+```
+
+- Using the `enumerate()` Function with Lists
+Instead of using the range(len(someList)) technique with a for loop to obtain
+the integer index of the items in the list, you can call the enumerate() function
+instead. On each iteration of the loop, enumerate() will return two
+values: the index of the item in the list, and the item in the list itself.
+
 
 ## Working with PDF and Word Documents
 
