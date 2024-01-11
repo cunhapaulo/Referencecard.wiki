@@ -2,12 +2,13 @@
 
 ## IMPORTANTE
 
-- List: `["a", "b", "c"]`
-- Tuple:
+- **List** (mutável): `["a", "b", "c"]`
+- **Dictionary** (mutável): `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}
+- **Tuple** (imutável): `(1, 'dois', 3.0)`
 
 
 ## **Listas:**
-   Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados mutáveis, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
+   Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
 
    Exemplo:
    ```python
@@ -86,7 +87,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 Estas são apenas algumas das funções e métodos disponíveis para dicionários em Python. A linguagem oferece uma ampla gama de funcionalidades para manipulação eficiente de dicionários. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, sinta-se à vontade para perguntar!
 
 ##  **Tuplas:**
-   As tuplas são representadas por parênteses (`()`). Ao contrário das listas, as tuplas são imutáveis, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
+   As tuplas são representadas por parênteses (`()`). Ao contrário das listas, **as tuplas são imutáveis**, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
 
    Exemplo:
    ```python
