@@ -1,13 +1,13 @@
-## The Programming Language
+## 1. The Programming Language
 
-## IMPORTANTE
+## 2. IMPORTANTE
 
 - **List** (mutável): `["a", "b", "c"]`
-- **Dictionary** (mutável): `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}
+- **Dictionary** (mutável): `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`
 - **Tuple** (imutável): `(1, 'dois', 3.0)`
 
 
-## **Listas:**
+## 3. **Listas:** `["a", "b", "c"]` (mutável) 
    Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
 
    Exemplo:
@@ -38,6 +38,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 4. **Métodos de ordenação:**
    - `lista.sort()`: Ordena os elementos da lista in-place.
+   - `lista.sort(key=str.lower)`: Ordena minúsculas primeiro.
    - `sorted(lista)`: Retorna uma nova lista ordenada, sem modificar a original.
 
 5. **Métodos de cópia:**
@@ -50,7 +51,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para listas em Python. A linguagem é rica em recursos, permitindo uma manipulação versátil de estruturas de dados. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
-## **Dicionários:**
+## 4. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}` (mutável):
    Dicionários em Python são representados por chaves (`{}`). Eles são estruturas de dados que armazenam pares chave-valor, permitindo que você associe um valor a uma chave específica. Dicionários são úteis para mapear informações de forma eficiente.
 
    Exemplo:
@@ -86,7 +87,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para dicionários em Python. A linguagem oferece uma ampla gama de funcionalidades para manipulação eficiente de dicionários. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, sinta-se à vontade para perguntar!
 
-##  **Tuplas:**
+##  5. **Tuplas:** `(1, 'dois', 3.0)` (imutável)
    As tuplas são representadas por parênteses (`()`). Ao contrário das listas, **as tuplas são imutáveis**, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
 
    Exemplo:
@@ -128,7 +129,7 @@ Tuplas em Python **são imutáveis**, então as operações que modificam a estr
 Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
 
-## Percorrer itens de uma lista []:
+## 6. Percorrer itens de uma lista []:
 
 ```python
 import pprint
@@ -176,7 +177,7 @@ def disciplinesList(enrollment):
 ```
 
 
-### Strings:
+### 6.1. Strings:
 
 ```python
     myName = input()
@@ -186,7 +187,7 @@ def disciplinesList(enrollment):
     # str(54), int('54'), float('54.0')
 ```
 
-### Operators:
+### 6.2. Operators:
 
 |  Op   | Description         |
 | :---: | :------------------ |
@@ -202,9 +203,9 @@ def disciplinesList(enrollment):
 |  and  | and                 |
 |  or   | or                  |
 
-### Flow control statements
+### 6.3. Flow control statements
 
-#### `if` statement:
+#### 6.3.1. `if` statement:
 
 ```python
 # If statement
@@ -232,7 +233,7 @@ else:
     print('You are neither Alice nor a little kid.')
 ```
 
-#### `while` statement:
+#### 6.3.2. `while` statement:
 
 ```python
 # While loop statement
@@ -261,7 +262,7 @@ if numOfGuests:
 print('Done')
 ```
 
-#### `for` statement:
+#### 6.3.3. `for` statement:
 
 **Observation**: `break` and `continue` allowed.
 
@@ -278,7 +279,7 @@ for i in range(5, -1, -1):
     print(i)
 ```
 
-### Importing Modules:
+### 6.4. Importing Modules:
 
 ```python
 import random, sys, os, math
@@ -287,7 +288,7 @@ for i in range(5):
     print(random.randint(1, 10))
 ```
 
-### Ending a Program Early with the `sys.exit()` Function:
+### 6.5. Ending a Program Early with the `sys.exit()` Function:
 
 ```python
 import sys
@@ -300,7 +301,7 @@ while True:
     print('You typed ' + response + '.')
 ```
 
-### A small program
+### 6.6. A small program
 
 ```python
 
@@ -329,7 +330,7 @@ else:
     print('Nope. The number I was thinking of was ' + str(secretNumber))
 ```
 
-### Exception handling:
+### 6.7. Exception handling:
 
 ```python
 import time, sys
@@ -360,13 +361,13 @@ except KeyboardInterrupt:
     sys.exit()
 ```
 
-## List Data Type
+## 7. List Data Type
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
 - Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
-### Getting a List from Another List with Slices:
+### 7.1. Getting a List from Another List with Slices:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/68ae06e8-76a5-4f98-9b51-3243341315bb)
 
@@ -619,7 +620,7 @@ False
 ```
 
 
-##  Dictionary Data Type
+##  8. Dictionary Data Type
 
 ```python
 import pprint
@@ -654,7 +655,7 @@ print(' - Apple Pies ' + str(totalBrought(allGuests, 'apple pies')))
 
 ```
 
-#### Resultado:
+- Resultado:
 
 ```
 Number of things being brought:
@@ -665,7 +666,7 @@ Number of things being brought:
 - Apple Pies 1
 ```
 
-## The Tuple Data Type
+## 9. The Tuple Data Type
 
 The tuple data type is almost identical to the list data type, except in two ways.
 First, tuples are typed with parentheses, ( and ), instead of square brackets,
@@ -694,7 +695,7 @@ eggs[1] = 99
 TypeError: 'tuple' object does not support item assignment
 ```
 
-### Converting Types with the list() and tuple() Functions:
+### 9.1. Converting Types with the list() and tuple() Functions:
 
 Just like how `str(42)` will return '42', the string representation of the integer
 `42`, the functions `list()` and `tuple()` will return list and tuple versions of the
@@ -715,16 +716,16 @@ values passed to them:
 Converting a tuple to a list is handy if you need a mutable version of a
 tuple value.
 
-## Working with PDF and Word Documents
+## 10. Working with PDF and Word Documents
 
-## Working with CSV Files and JSON Data
+## 11. Working with CSV Files and JSON Data
 
-## Pattern Matching with Regular Expressions
+## 12. Pattern Matching with Regular Expressions
 
-## Reading and Writing Files
+## 13. Reading and Writing Files
 
-## Organizing Files
+## 14. Organizing Files
 
-## Web Scraping
+## 15. Web Scraping
 
-## Working with Excel Spreadsheets
+## 16. Working with Excel Spreadsheets
