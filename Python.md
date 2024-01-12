@@ -182,7 +182,7 @@ def disciplinesList(enrollment):
 
 - Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
-### 1.6. Getting a List from Another List with Slices:
+#### 1.5.1. Getting a List from Another List with Slices:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/68ae06e8-76a5-4f98-9b51-3243341315bb)
 
@@ -200,7 +200,7 @@ def disciplinesList(enrollment):
     ['cat', 'bat']
 ```
 
-- Program
+#### 1.5.2. Program
 
 ```python
 catNames = []
@@ -218,7 +218,7 @@ for name in catNames:
     print(' ' + name)
 ```
 
-- The `in` and `not in` Operators:
+#### 1.5.3. The `in` and `not in` Operators:
 
 ```python
     myPets = ['Zophie', 'Pooka', 'Fat-tail']
@@ -230,14 +230,14 @@ for name in catNames:
         print(name + ' is my pet.')
 ```
 
-- The Multiple Assignment Trick
+#### 1.5.4. The Multiple Assignment Trick
 
 ```python
     >>> cat = ['fat', 'gray', 'loud']
     >>> size, color, disposition = cat
 ```
 
-- Using the `enumerate()` Function with Lists:
+#### 1.5.5. Using the `enumerate()` Function with Lists:
 
 ```
 >>> supplies = ['pens', 'staplers', 'flamethrowers', 'binders']
@@ -254,7 +254,7 @@ the integer index of the items in the list, you can call the enumerate() functio
 instead. On each iteration of the loop, enumerate() will return two
 values: the index of the item in the list, and the item in the list itself.
 
-- Using the `random.choice()` and `random.shuffle()` Functions with Lists:
+#### 1.5.6. Using the `random.choice()` and `random.shuffle()` Functions with Lists:
 
 ```python
 >>> import random
@@ -278,7 +278,7 @@ values: the index of the item in the list, and the item in the list itself.
 ['Alice', 'David', 'Bob', 'Carol']
 ```
 
-- Finding a Value in a List with the `index()` Method:
+#### 1.5.7. Finding a Value in a List with the `index()` Method:
 
 ```
 >>> spam = ['hello', 'hi', 'howdy', 'heyas']
@@ -295,7 +295,7 @@ ValueError: 'howdy howdy howdy' is not in list
 **Important**: When there are duplicates of the value in the list, the index of its first
 appearance is returned.
 
-- Adding Values to Lists with the `append()` and `insert()` Methods:
+#### 1.5.8. Adding Values to Lists with the `append()` and `insert()` Methods:
 
 ```
 >>> spam = ['cat', 'dog', 'bat']
@@ -311,7 +311,7 @@ appearance is returned.
 ['cat', 'chicken', 'dog', 'bat']
 ```
 
-- Removing Values from Lists with the `remove()` Method:
+#### 1.5.9. Removing Values from Lists with the `remove()` Method:
 
 ```
 >>> spam = ['cat', 'bat', 'rat', 'elephant']
@@ -379,7 +379,7 @@ TypeError: '<' not supported between instances of 'str' and 'int'
 ```
 
 
-- Reversing the Values in a List with the `reverse()` Method:
+#### 1.5.10. Reversing the Values in a List with the `reverse()` Method:
 
 ```
 >>> spam = ['cat', 'dog', 'moose']
@@ -435,7 +435,7 @@ False
 ```
 
 
-###  1.7. Dictionary Data Type
+###  1.6. Dictionary Data Type
 
 ```python
 import pprint
@@ -470,7 +470,7 @@ print(' - Apple Pies ' + str(totalBrought(allGuests, 'apple pies')))
 
 ```
 
-- Resultado:
+- Result:
 
 ```
 Number of things being brought:
@@ -481,7 +481,7 @@ Number of things being brought:
 - Apple Pies 1
 ```
 
-### 1.8. The Tuple Data Type
+### 1.7. The Tuple Data Type
 
 The tuple data type is almost identical to the list data type, except in two ways.
 First, tuples are typed with parentheses, ( and ), instead of square brackets,
@@ -510,7 +510,7 @@ eggs[1] = 99
 TypeError: 'tuple' object does not support item assignment
 ```
 
-### 1.9. Converting Types with the list() and tuple() Functions:
+### 1.8. Converting Types with the list() and tuple() Functions:
 
 Just like how `str(42)` will return '42', the string representation of the integer
 `42`, the functions `list()` and `tuple()` will return list and tuple versions of the
