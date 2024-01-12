@@ -1,13 +1,11 @@
-## 1. The Programming Language
-
-## 2. IMPORTANTE
+## 1. Data Types
 
 - **List** (mutável): `["a", "b", "c"]`
 - **Dictionary** (mutável): `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`
 - **Tuple** (imutável): `(1, 'dois', 3.0)`
 
 
-## 3. **Listas:** `["a", "b", "c"]` (mutável) 
+### 1.1. **Listas:** `["a", "b", "c"]` (mutável) 
    Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
 
    Exemplo:
@@ -51,7 +49,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para listas em Python. A linguagem é rica em recursos, permitindo uma manipulação versátil de estruturas de dados. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
-## 4. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}` (mutável):
+### 1.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}` (mutável):
    Dicionários em Python são representados por chaves (`{}`). Eles são estruturas de dados que armazenam pares chave-valor, permitindo que você associe um valor a uma chave específica. Dicionários são úteis para mapear informações de forma eficiente.
 
    Exemplo:
@@ -87,7 +85,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para dicionários em Python. A linguagem oferece uma ampla gama de funcionalidades para manipulação eficiente de dicionários. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, sinta-se à vontade para perguntar!
 
-##  5. **Tuplas:** `(1, 'dois', 3.0)` (imutável)
+###  1.3. **Tuplas:** `(1, 'dois', 3.0)` (imutável)
    As tuplas são representadas por parênteses (`()`). Ao contrário das listas, **as tuplas são imutáveis**, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
 
    Exemplo:
@@ -129,7 +127,7 @@ Tuplas em Python **são imutáveis**, então as operações que modificam a estr
 Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
 
-## 6. Percorrer itens de uma lista []:
+### 1.4. Percorrer itens de uma lista []:
 
 ```python
 import pprint
@@ -177,197 +175,14 @@ def disciplinesList(enrollment):
 ```
 
 
-### 6.1. Strings:
 
-```python
-    myName = input()
-    nameLength = len(myName) # length of a string
-    print("Seu nome é " + myName + " que tem " + str(nameLength) + " caracteres."
-
-    # str(54), int('54'), float('54.0')
-```
-
-### 6.2. Operators:
-
-|  Op   | Description         |
-| :---: | :------------------ |
-|  ==   | equal to            |
-|  !=   | not equal to        |
-|   <   | lower than          |
-|   >   | greater than        |
-|  <=   | lower or equal to   |
-|  >=   | greater or equal to |
-| True  | true                |
-| False | false               |
-|  not  | not                 |
-|  and  | and                 |
-|  or   | or                  |
-
-### 6.3. Flow control statements
-
-#### 6.3.1. `if` statement:
-
-```python
-# If statement
-if name == 'Alice':
-    print('Hi, Alice.')
-
-
-# If Else statement:
-if name == 'Alice':
-    print('Hi, Alice.')
-else:
-    print('Hello, stranger.')
-
-
-# Elif statement:
-if name == 'Alice':
-    print('Hi, Alice.')
-elif age < 12:
-    print('You are not Alice, kiddo.')
-elif age > 100:
-    print('You are not Alice, grannie.')
-elif age > 2000:
-    print('Unlike you, Alice is not an undead, immortal vampire.')
-else:
-    print('You are neither Alice nor a little kid.')
-```
-
-#### 6.3.2. `while` statement:
-
-```python
-# While loop statement
-while True:
-    print("Please, type you name.")
-    name = input()
-    if name != "Billy":
-        continue
-    print(Welcome back, Billy. Type your password")
-    password = input()
-    if password == "swordfish":
-        break
-print("Access granted.")
-
-```
-
-```python
-name = ''
-while not name:
-    print('Enter your name:')
-    name = input()
-print('How many guests will you have?')
-numOfGuests = int(input())
-if numOfGuests:
-    print('Be sure to have enough room for all your guests.')
-print('Done')
-```
-
-#### 6.3.3. `for` statement:
-
-**Observation**: `break` and `continue` allowed.
-
-```python
-
-print('My name is')
-for i in range(5):
-    print('Jimmy Five Times (' + str(i) + ')')
-
-for i in range(0, 10, 2):  # 0 - start; 10 - end; 2 - step
-    print(i)
-
-for i in range(5, -1, -1):
-    print(i)
-```
-
-### 6.4. Importing Modules:
-
-```python
-import random, sys, os, math
-
-for i in range(5):
-    print(random.randint(1, 10))
-```
-
-### 6.5. Ending a Program Early with the `sys.exit()` Function:
-
-```python
-import sys
-
-while True:
-    print('Type exit to exit.')
-    response = input()
-    if response == 'exit':
-        sys.exit()
-    print('You typed ' + response + '.')
-```
-
-### 6.6. A small program
-
-```python
-
-# This is a guess the number game.
-
-import random
-
-secretNumber = random.randint(1, 20)
-print('I am thinking of a number between 1 and 20.')
-
-# Ask the player to guess 6 times.
-for guessesTaken in range(1, 7):
-    print('Take a guess.')
-    guess = int(input())
-
-    if guess < secretNumber:
-        print('Your guess is too low.')
-    elif guess > secretNumber:
-        print('Your guess is too high.')
-    else:
-        break # This condition is the correct guess!
-
-if guess == secretNumber:
-    print('Good job! You guessed my number in ' + str(guessesTaken) + 'guesses!')
-else:
-    print('Nope. The number I was thinking of was ' + str(secretNumber))
-```
-
-### 6.7. Exception handling:
-
-```python
-import time, sys
-
-indent = 0 # How many spaces to indent.
-indentIncreasing = True # Whether the indentation is increasing or not.
-
-try:
-    while True: # The main program loop.
-        print(' ' * indent, end='')
-        print('********')
-        time.sleep(0.1) # Pause for 1/10 of a second.
-
-        if indentIncreasing:
-            # Increase the number of spaces:
-            indent = indent + 1
-            if indent == 10:
-                # Change direction:
-                indentIncreasing = False
-        else:
-            # Decrease the number of spaces:
-            indent = indent - 1
-            if indent == 0:
-                # Change direction:
-                indentIncreasing = True
-
-except KeyboardInterrupt:
-    sys.exit()
-```
-
-## 7. List Data Type
+### 1.5. List Data Type
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
 - Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
-### 7.1. Getting a List from Another List with Slices:
+### 1.6. Getting a List from Another List with Slices:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/68ae06e8-76a5-4f98-9b51-3243341315bb)
 
@@ -620,7 +435,7 @@ False
 ```
 
 
-##  8. Dictionary Data Type
+###  1.7. Dictionary Data Type
 
 ```python
 import pprint
@@ -666,7 +481,7 @@ Number of things being brought:
 - Apple Pies 1
 ```
 
-## 9. The Tuple Data Type
+### 1.8. The Tuple Data Type
 
 The tuple data type is almost identical to the list data type, except in two ways.
 First, tuples are typed with parentheses, ( and ), instead of square brackets,
@@ -695,7 +510,7 @@ eggs[1] = 99
 TypeError: 'tuple' object does not support item assignment
 ```
 
-### 9.1. Converting Types with the list() and tuple() Functions:
+### 1.9. Converting Types with the list() and tuple() Functions:
 
 Just like how `str(42)` will return '42', the string representation of the integer
 `42`, the functions `list()` and `tuple()` will return list and tuple versions of the
@@ -716,16 +531,202 @@ values passed to them:
 Converting a tuple to a list is handy if you need a mutable version of a
 tuple value.
 
-## 10. Working with PDF and Word Documents
+## 2. Working with PDF and Word Documents
 
-## 11. Working with CSV Files and JSON Data
+## 3. Working with CSV Files and JSON Data
 
-## 12. Pattern Matching with Regular Expressions
+## 4. Pattern Matching with Regular Expressions
 
-## 13. Reading and Writing Files
+## 5. Reading and Writing Files
 
-## 14. Organizing Files
+## 6. Organizing Files
 
-## 15. Web Scraping
+## 7. Web Scraping
 
-## 16. Working with Excel Spreadsheets
+## 8. Working with Excel Spreadsheets
+
+## 9. Generalities
+
+### 9.1. Strings:
+
+```python
+    myName = input()
+    nameLength = len(myName) # length of a string
+    print("Seu nome é " + myName + " que tem " + str(nameLength) + " caracteres."
+
+    # str(54), int('54'), float('54.0')
+```
+
+### 9.2. Operators:
+
+|  Op   | Description         |
+| :---: | :------------------ |
+|  ==   | equal to            |
+|  !=   | not equal to        |
+|   <   | lower than          |
+|   >   | greater than        |
+|  <=   | lower or equal to   |
+|  >=   | greater or equal to |
+| True  | true                |
+| False | false               |
+|  not  | not                 |
+|  and  | and                 |
+|  or   | or                  |
+
+### 9.3. Flow control statements
+
+#### 9.3.1. `if` statement:
+
+```python
+# If statement
+if name == 'Alice':
+    print('Hi, Alice.')
+
+
+# If Else statement:
+if name == 'Alice':
+    print('Hi, Alice.')
+else:
+    print('Hello, stranger.')
+
+
+# Elif statement:
+if name == 'Alice':
+    print('Hi, Alice.')
+elif age < 12:
+    print('You are not Alice, kiddo.')
+elif age > 100:
+    print('You are not Alice, grannie.')
+elif age > 2000:
+    print('Unlike you, Alice is not an undead, immortal vampire.')
+else:
+    print('You are neither Alice nor a little kid.')
+```
+
+#### 9.3.2. `while` statement:
+
+```python
+# While loop statement
+while True:
+    print("Please, type you name.")
+    name = input()
+    if name != "Billy":
+        continue
+    print(Welcome back, Billy. Type your password")
+    password = input()
+    if password == "swordfish":
+        break
+print("Access granted.")
+
+```
+
+```python
+name = ''
+while not name:
+    print('Enter your name:')
+    name = input()
+print('How many guests will you have?')
+numOfGuests = int(input())
+if numOfGuests:
+    print('Be sure to have enough room for all your guests.')
+print('Done')
+```
+
+#### 9.3.3. `for` statement:
+
+**Observation**: `break` and `continue` allowed.
+
+```python
+
+print('My name is')
+for i in range(5):
+    print('Jimmy Five Times (' + str(i) + ')')
+
+for i in range(0, 10, 2):  # 0 - start; 10 - end; 2 - step
+    print(i)
+
+for i in range(5, -1, -1):
+    print(i)
+```
+
+### 9.4. Importing Modules:
+
+```python
+import random, sys, os, math
+
+for i in range(5):
+    print(random.randint(1, 10))
+```
+
+### 9.5. Ending a Program Early with the `sys.exit()` Function:
+
+```python
+import sys
+
+while True:
+    print('Type exit to exit.')
+    response = input()
+    if response == 'exit':
+        sys.exit()
+    print('You typed ' + response + '.')
+```
+
+### 9.6. A small program
+
+```python
+
+# This is a guess the number game.
+
+import random
+
+secretNumber = random.randint(1, 20)
+print('I am thinking of a number between 1 and 20.')
+
+# Ask the player to guess 6 times.
+for guessesTaken in range(1, 7):
+    print('Take a guess.')
+    guess = int(input())
+
+    if guess < secretNumber:
+        print('Your guess is too low.')
+    elif guess > secretNumber:
+        print('Your guess is too high.')
+    else:
+        break # This condition is the correct guess!
+
+if guess == secretNumber:
+    print('Good job! You guessed my number in ' + str(guessesTaken) + 'guesses!')
+else:
+    print('Nope. The number I was thinking of was ' + str(secretNumber))
+```
+
+### 9.7. Exception handling:
+
+```python
+import time, sys
+
+indent = 0 # How many spaces to indent.
+indentIncreasing = True # Whether the indentation is increasing or not.
+
+try:
+    while True: # The main program loop.
+        print(' ' * indent, end='')
+        print('********')
+        time.sleep(0.1) # Pause for 1/10 of a second.
+
+        if indentIncreasing:
+            # Increase the number of spaces:
+            indent = indent + 1
+            if indent == 10:
+                # Change direction:
+                indentIncreasing = False
+        else:
+            # Decrease the number of spaces:
+            indent = indent - 1
+            if indent == 0:
+                # Change direction:
+                indentIncreasing = True
+
+except KeyboardInterrupt:
+    sys.exit()
+```
