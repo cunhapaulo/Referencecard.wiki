@@ -1,11 +1,17 @@
 ## 1. Data Types
 
-- **List** (mutável): `["a", "b", "c"]`
-- **Dictionary** (mutável): `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`
-- **Tuple** (imutável): `(1, 'dois', 3.0)`
+
+There are four collection data types in the Python programming language:
+
+|       Nome       |             Exemplo             | Odered | Indexed | Changeable | Duplicates |
+| ---------------: | :------------------------------ | :----: | :-----: | :--------: | :--------: |
+|       **`List`** | `["a", "b", "c"]`               |  yes   |   yes   |    yes     |    yes     |
+| **`Dictionary`** | `{'nome': 'John', 'idade': 30}` |  yes   |   yes   |    yes     |     no     |
+|      **`Tuple`** | `(1, 'dois', 3.0)`              |  yes   |   yes   |     no     |    yes     |
+|        **`Set`** | `{"apple", "banana", "cherry"}` |   no   |   no    |     no     |     no     |
 
 
-### 1.1. **Listas:** `["a", "b", "c"]` (mutável) 
+### 1.1. **Listas** 
    Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
 
    Exemplo:
@@ -85,7 +91,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para dicionários em Python. A linguagem oferece uma ampla gama de funcionalidades para manipulação eficiente de dicionários. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, sinta-se à vontade para perguntar!
 
-###  1.3. **Tuplas:** `(1, 'dois', 3.0)` (imutável)
+###  1.3. **Tuplas:** `(1, 'dois', 3.0)`
    As tuplas são representadas por parênteses (`()`). Ao contrário das listas, **as tuplas são imutáveis**, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
 
    Exemplo:
@@ -176,7 +182,7 @@ def disciplinesList(enrollment):
 
 
 
-### 1.5. List Data Type
+### 1.5. List 
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
@@ -435,7 +441,7 @@ False
 ```
 
 
-###  1.6. Dictionary Data Type
+###  1.6. `Dictionary`
 
 ```python
 import pprint
@@ -481,7 +487,7 @@ Number of things being brought:
 - Apple Pies 1
 ```
 
-### 1.7. The Tuple Data Type
+### 1.7. `Tuple `
 
 The tuple data type is almost identical to the list data type, except in two ways.
 First, tuples are typed with parentheses, ( and ), instead of square brackets,
@@ -559,7 +565,7 @@ tuple value.
 
 ### 9.2. Operators:
 
-|  Op   | Description         |
+|  Op   |     Description     |
 | :---: | :------------------ |
 |  ==   | equal to            |
 |  !=   | not equal to        |
