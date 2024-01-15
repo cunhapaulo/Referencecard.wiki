@@ -11,16 +11,29 @@ def main():
     
     os.system("cls")
     
-    my_dict = {"Paulo" : {'a','b','c'}, "Mara" : {'d','e','f'}, "Familia" : {'Paulo','Mara','Gabriel', 'Felipe'}}
-    
+    my_dict = {"Paulo" : {'a','b','c'}, "Mara" : {'d','e','f'}, "Família" : {'Paulo','Mara','Gabriel', 'Felipe'}}
+     
     print("my_dict")
     print(my_dict)
     print("\n")
     # RESULT:
     #
     # my_dict
-    # {'Paulo': {'b', 'a', 'c'}, 'Mara': {'d', 'f', 'e'}, 'Familia': {'Felipe', 'Gabriel', 'Paulo', 'Mara'}}
+    # {'Paulo': {'b', 'a', 'c'}, 'Mara': {'d', 'f', 'e'}, 'Família': {'Felipe', 'Gabriel', 'Paulo', 'Mara'}}
     
+    
+    my_dict["Felipe"] = {'x', 'y', 'z'}
+    print("Add member to Dictionary")
+    print("my_dict['Felipe'] = {'x', 'y', 'z'}")
+    print(my_dict)
+    print("\n")
+    # RESULT
+    #
+    #Add member to Dictionary
+    # my_dict['Felipe'] = {'x', 'y', 'z'}
+    # {'Paulo': {'b', 'c', 'a'}, 'Mara': {'d', 'e', 'f'}, 'Família': {'Mara', 'Paulo', 'Gabriel', 'Felipe'}, 'Felipe': {'y', 'z', 'x'}}
+    
+        
     keys = my_dict.keys()
     print("my_dict.keys()")
     print(keys)
@@ -28,7 +41,7 @@ def main():
     # RESULT:
     #
     # my_dict.keys()
-    # dict_keys(['Paulo', 'Mara', 'Familia'])
+    # dict_keys(['Paulo', 'Mara', 'Família'])
     
     values = my_dict.values()
     print("my_dict.values()")
@@ -46,7 +59,7 @@ def main():
     # RESULT:
     #
     # my_dict.items()
-    # dict_items([('Paulo', {'b', 'a', 'c'}), ('Mara', {'d', 'f', 'e'}), ('Familia', {'Felipe', 'Gabriel', 'Paulo', 'Mara'})])
+    # dict_items([('Paulo', {'b', 'a', 'c'}), ('Mara', {'d', 'f', 'e'}), ('Família', {'Felipe', 'Gabriel', 'Paulo', 'Mara'})])
     
     print("Individual items (tuples):")
     for v in items:
@@ -57,7 +70,7 @@ def main():
     # Individual items (tuples):
     # ('Paulo', {'b', 'c', 'a'})
     # ('Mara', {'d', 'e', 'f'})
-    # ('Familia', {'Felipe', 'Gabriel', 'Paulo', 'Mara'})
+    # ('Família', {'Felipe', 'Gabriel', 'Paulo', 'Mara'})
     
     print("Individual elements in the items (tuples):")
     for v in items:
@@ -72,7 +85,7 @@ def main():
     # {'b', 'c', 'a'}
     # Mara
     # {'d', 'e', 'f'}
-    # Familia
+    # Família
     # {'Felipe', 'Gabriel', 'Paulo', 'Mara'}
 
     print("Individual elements in the list of items:")
@@ -95,15 +108,21 @@ def main():
     # e
     # f        
     #
-    # Familia
+    # Família
     # Felipe
     # Gabriel
     # Paulo
     # Mara
+    
+    print("len(my_dict)")
+    size = len(my_dict)
+    print(size)
+    print("")
+    
+     
         
 
 if __name__ == "__main__":
     # calls the main function
     main()
-
 ```
