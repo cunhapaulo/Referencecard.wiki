@@ -14,7 +14,7 @@ There are four collection data types in the Python programming language:
 |        **`Set`** | `{"apple", "banana", "cherry"}` |   no   |   no    |     no     |     no     |
 
 
-### 1.1. **Listas** 
+## 1.1. **Listas** 
    Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
 
    Exemplo:
@@ -58,7 +58,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para listas em Python. A linguagem é rica em recursos, permitindo uma manipulação versátil de estruturas de dados. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
-### 1.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}` (mutável):
+## 1.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}` (mutável):
    Dicionários em Python são representados por chaves (`{}`). Eles são estruturas de dados que armazenam pares chave-valor, permitindo que você associe um valor a uma chave específica. Dicionários são úteis para mapear informações de forma eficiente.
 
    Exemplo:
@@ -94,7 +94,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para dicionários em Python. A linguagem oferece uma ampla gama de funcionalidades para manipulação eficiente de dicionários. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, sinta-se à vontade para perguntar!
 
-###  1.3. **Tuplas:** `(1, 'dois', 3.0)`
+##  1.3. **Tuplas:** `(1, 'dois', 3.0)`
    As tuplas são representadas por parênteses (`()`). Ao contrário das listas, **as tuplas são imutáveis**, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
 
    Exemplo:
