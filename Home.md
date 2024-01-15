@@ -4,7 +4,8 @@ I hope these observations are useful to as many people as possible!!
 Suggestions are most welcome!
 
 ## Python:
-- [Python tools ](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
+- [Python tools](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
+- [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
 
 ## Markdown Tools:
 - [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
