@@ -1,15 +1,14 @@
 ## Python language
 - [Definitions of Python Language](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
 
-# Lists:
 
-### 4.2. List 
+## 4.2. List 
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
 - Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
-#### 4.2.1. Getting a List from Another List with Slices:
+### 4.2.1. Getting a List from Another List with Slices:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/68ae06e8-76a5-4f98-9b51-3243341315bb)
 
@@ -27,7 +26,7 @@
     ['cat', 'bat']
 ```
 
-#### 4.2.2. Program
+### 4.2.2. Program
 
 ```python
 catNames = []
@@ -45,7 +44,7 @@ for name in catNames:
     print(' ' + name)
 ```
 
-#### 4.2.3. The `in` and `not in` Operators:
+### 4.2.3. The `in` and `not in` Operators:
 
 ```python
     myPets = ['Zophie', 'Pooka', 'Fat-tail']
@@ -57,14 +56,14 @@ for name in catNames:
         print(name + ' is my pet.')
 ```
 
-#### 4.2.4. The Multiple Assignment Trick
+### 4.2.4. The Multiple Assignment Trick
 
 ```python
     >>> cat = ['fat', 'gray', 'loud']
     >>> size, color, disposition = cat
 ```
 
-#### 4.2.5. Using the `enumerate()` Function with Lists:
+### 4.2.5. Using the `enumerate()` Function with Lists:
 
 ```
 >>> supplies = ['pens', 'staplers', 'flamethrowers', 'binders']
@@ -81,7 +80,7 @@ the integer index of the items in the list, you can call the enumerate() functio
 instead. On each iteration of the loop, enumerate() will return two
 values: the index of the item in the list, and the item in the list itself.
 
-#### 4.2.6. Using the `random.choice()` and `random.shuffle()` Functions with Lists:
+### 4.2.6. Using the `random.choice()` and `random.shuffle()` Functions with Lists:
 
 ```python
 >>> import random
@@ -105,7 +104,7 @@ values: the index of the item in the list, and the item in the list itself.
 ['Alice', 'David', 'Bob', 'Carol']
 ```
 
-#### 4.2.7. Finding a Value in a List with the `index()` Method:
+### 4.2.7. Finding a Value in a List with the `index()` Method:
 
 ```
 >>> spam = ['hello', 'hi', 'howdy', 'heyas']
@@ -122,7 +121,7 @@ ValueError: 'howdy howdy howdy' is not in list
 **Important**: When there are duplicates of the value in the list, the index of its first
 appearance is returned.
 
-#### 4.2.8. Adding Values to Lists with the `append()` and `insert()` Methods:
+### 4.2.8. Adding Values to Lists with the `append()` and `insert()` Methods:
 
 ```
 >>> spam = ['cat', 'dog', 'bat']
@@ -138,7 +137,7 @@ appearance is returned.
 ['cat', 'chicken', 'dog', 'bat']
 ```
 
-#### 4.2.9. Removing Values from Lists with the `remove()` Method:
+### 4.2.9. Removing Values from Lists with the `remove()` Method:
 
 ```
 >>> spam = ['cat', 'bat', 'rat', 'elephant']
@@ -206,7 +205,7 @@ TypeError: '<' not supported between instances of 'str' and 'int'
 ```
 
 
-#### 4.2.10. Reversing the Values in a List with the `reverse()` Method:
+### 4.2.10. Reversing the Values in a List with the `reverse()` Method:
 
 ```
 >>> spam = ['cat', 'dog', 'moose']
@@ -261,3 +260,49 @@ False
 * * * e * * *
 ```
 
+
+#  4.3. `Dictionary`
+
+```python
+import pprint
+import os
+
+allGuests = {
+    'Alice': {'apples': 5, 'pretzels': 12},
+    'Bob': {'ham sandwiches': 3, 'apples': 2},
+    'Carol': {'cups': 3, 'apple pies': 1}
+}
+
+
+def totalBrought(guests, item):
+
+    numBrought = 0
+
+    for k, v in guests.items():
+        # pprint.pprint(k)
+        # pprint.pprint(v)
+        numBrought += v.get(item, 0)
+    return numBrought
+
+
+os.system("cls")
+
+print('Number of things being brought:')
+print(' - Apples ' + str(totalBrought(allGuests, 'apples')))
+print(' - Cups ' + str(totalBrought(allGuests, 'cups')))
+print(' - Cakes ' + str(totalBrought(allGuests, 'cakes')))
+print(' - Ham Sandwiches ' + str(totalBrought(allGuests, 'ham sandwiches')))
+print(' - Apple Pies ' + str(totalBrought(allGuests, 'apple pies')))
+
+```
+
+- Result:
+
+```
+Number of things being brought:
+- Apples 7
+- Cups 3
+- Cakes 0
+- Ham Sandwiches 3
+- Apple Pies 1
+```
