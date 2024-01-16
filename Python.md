@@ -9,6 +9,8 @@ Link to the Pyhton exaples:
   - [2.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`](#22-dicionários-nome-john-idade-30-cidade-example)
   - [2.3. **Tuplas:** `(1, 'dois', 3.0)`](#23-tuplas-1-dois-30)
 - [3. Strings:](#3-strings)
+  - [Text justification with `rjust()`, `ljust()`, and `center()`](#text-justification-with-rjust-ljust-and-center)
+    - [Program:](#program)
 - [4. Operators:](#4-operators)
 - [5. Flow control statements](#5-flow-control-statements)
   - [5.1. `if` statement:](#51-if-statement)
@@ -165,6 +167,59 @@ Se precisar de mais detalhes sobre algum método específico ou tiver outras dú
 
      str(54), int('54'), float('54.0')
 ```
+
+ou
+
+```Python
+>>> name = 'Al'
+>>> age = 4000
+>>> f'My name is {name}. Next year I will be {age + 1}.'
+'My name is Al. Next year I will be 4001.'
+```
+ou
+
+```Python
+print("Meu nome é {0}, nasci no ano de {1}. Portanto, 
+       tenho {2} anos de idade.".format("Paulo", 1969, 54))
+```
+
+- Result:
+```
+Meu nome é Paulo, nasci no ano de 1969. Portanto, tenho 54 anos de idade.
+```
+
+## Text justification with `rjust()`, `ljust()`, and `center()`
+
+```python
+>>> "[Página Inicial]".center(80)
+'                                [Página Inicial]                                '
+
+>>> "[Página Inicial]".center(80, "=")
+'================================[Página Inicial]================================'
+
+>>> "[Página Inicial]".ljust(80, "=")
+'[Página Inicial]================================================================'
+
+>>> "[Página Inicial]".rjust(80, "=")
+'================================================================[Página Inicial]'
+```
+
+### Program:
+
+```Python
+def printPicnic(itemsDict, leftWidth, rightWidth):
+    print('PICNIC ITEMS'.center(leftWidth + rightWidth, '-'))
+    for k, v in itemsDict.items():
+        print(k.ljust(leftWidth, '.') + str(v).rjust(rightWidth))
+
+picnicItems = {'sandwiches': 4, 'apples': 12, 'cups': 4, 'cookies': 8000}
+printPicnic(picnicItems, 12, 5)
+printPicnic(picnicItems, 20, 6)
+```
+
+- Result:
+  
+![Alt text](image.png)
 
 
 # 4. Operators:
