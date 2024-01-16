@@ -1,8 +1,27 @@
 Link to the Pyhton exaples:
 - [Examples in Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
 
+# 1. Index
 
-# 1. Data Types
+- [1. Index](#1-index)
+- [2. Data Types](#2-data-types)
+  - [2.1. **Listas**](#21-listas)
+  - [2.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`](#22-dicionários-nome-john-idade-30-cidade-example)
+  - [2.3. **Tuplas:** `(1, 'dois', 3.0)`](#23-tuplas-1-dois-30)
+- [3. Strings:](#3-strings)
+- [4. Operators:](#4-operators)
+- [5. Flow control statements](#5-flow-control-statements)
+  - [5.1. `if` statement:](#51-if-statement)
+  - [5.2. `while` statement:](#52-while-statement)
+  - [5.3. `for` statement:](#53-for-statement)
+- [6. Important Informations](#6-important-informations)
+  - [6.1. Importing Modules:](#61-importing-modules)
+  - [6.2. Ending a Program Early with the `sys.exit()` Function:](#62-ending-a-program-early-with-the-sysexit-function)
+  - [6.3. A small program](#63-a-small-program)
+- [7. Exception handling:](#7-exception-handling)
+
+
+# 2. Data Types
 
 
 There are four collection data types in the Python programming language:
@@ -15,7 +34,7 @@ There are four collection data types in the Python programming language:
 |        **`Set`** | `{"apple", "banana", "cherry"}` |   no   |   no    |     no     |     no     |
 
 
-## 1.1. **Listas** 
+## 2.1. **Listas** 
    Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
 
    Exemplo:
@@ -59,7 +78,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para listas em Python. A linguagem é rica em recursos, permitindo uma manipulação versátil de estruturas de dados. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
-## 1.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`
+## 2.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`
    Dicionários em Python são representados por chaves (`{}`). Eles são estruturas de dados que armazenam pares chave-valor, permitindo que você associe um valor a uma chave específica. Dicionários são úteis para mapear informações de forma eficiente.
 
    Exemplo:
@@ -95,7 +114,7 @@ Algumas das principais funções e métodos disponíveis em Python para trabalha
 
 Estas são apenas algumas das funções e métodos disponíveis para dicionários em Python. A linguagem oferece uma ampla gama de funcionalidades para manipulação eficiente de dicionários. Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, sinta-se à vontade para perguntar!
 
-##  1.3. **Tuplas:** `(1, 'dois', 3.0)`
+##  2.3. **Tuplas:** `(1, 'dois', 3.0)`
    As tuplas são representadas por parênteses (`()`). Ao contrário das listas, **as tuplas são imutáveis**, ou seja, após criadas, seus elementos não podem ser alterados. Elas são geralmente utilizadas para armazenar coleções de dados relacionados.
 
    Exemplo:
@@ -136,7 +155,7 @@ Tuplas em Python **são imutáveis**, então as operações que modificam a estr
 
 Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
-# 2. Strings:
+# 3. Strings:
 
 ```python
     myName = input()
@@ -146,7 +165,7 @@ Se precisar de mais detalhes sobre algum método específico ou tiver outras dú
     # str(54), int('54'), float('54.0')
 ```
 
-# 3. Operators:
+# 4. Operators:
 
 |  Op   |     Description     |
 | :---: | :------------------ |
@@ -162,9 +181,9 @@ Se precisar de mais detalhes sobre algum método específico ou tiver outras dú
 |  and  | and                 |
 |  or   | or                  |
 
-# 4. Flow control statements
+# 5. Flow control statements
 
-## 4.1. `if` statement:
+## 5.1. `if` statement:
 
 ```python
 # If statement
@@ -192,7 +211,7 @@ else:
     print('You are neither Alice nor a little kid.')
 ```
 
-## 4.2. `while` statement:
+## 5.2. `while` statement:
 
 ```python
 # While loop statement
@@ -221,7 +240,7 @@ if numOfGuests:
 print('Done')
 ```
 
-## 4.3. `for` statement:
+## 5.3. `for` statement:
 
 **Observation**: `break` and `continue` allowed.
 
@@ -238,9 +257,9 @@ for i in range(5, -1, -1):
     print(i)
 ```
 
-# 5. Important Informations
+# 6. Important Informations
 
-## 5.1. Importing Modules:
+## 6.1. Importing Modules:
 
 ```python
 import random, sys, os, math
@@ -249,7 +268,7 @@ for i in range(5):
     print(random.randint(1, 10))
 ```
 
-## 5.2. Ending a Program Early with the `sys.exit()` Function:
+## 6.2. Ending a Program Early with the `sys.exit()` Function:
 
 ```python
 import sys
@@ -262,7 +281,7 @@ while True:
     print('You typed ' + response + '.')
 ```
 
-## 5.3. A small program
+## 6.3. A small program
 
 ```python
 
@@ -291,7 +310,7 @@ else:
     print('Nope. The number I was thinking of was ' + str(secretNumber))
 ```
 
-# 6. Exception handling:
+# 7. Exception handling:
 
 ```python
 import time, sys
