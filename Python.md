@@ -155,15 +155,17 @@ Tuplas em Python **são imutáveis**, então as operações que modificam a estr
 
 Se precisar de mais detalhes sobre algum método específico ou tiver outras dúvidas, fique à vontade para perguntar!
 
+
 # 3. Strings:
 
 ```python
     myName = input()
-    nameLength = len(myName) # length of a string
+    nameLength = len(myName)  length of a string
     print("Seu nome é " + myName + " que tem " + str(nameLength) + " caracteres."
 
-    # str(54), int('54'), float('54.0')
+     str(54), int('54'), float('54.0')
 ```
+
 
 # 4. Operators:
 
