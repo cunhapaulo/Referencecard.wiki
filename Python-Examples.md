@@ -1,44 +1,44 @@
 Python language reference
 - [Definitions of Python Language](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
 
-# 1. Python Examples
+# 1. Index
 
-- [1. Python Examples](#1-python-examples)
-  - [1.1. Data Structures](#11-data-structures)
-    - [1.1.1. List](#111-list)
-      - [1.1.1.1. Getting a List from Another List with Slices:](#1111-getting-a-list-from-another-list-with-slices)
-      - [1.1.1.2. Program](#1112-program)
-      - [1.1.1.3. The `in` and `not in` Operators:](#1113-the-in-and-not-in-operators)
-      - [1.1.1.4. The Multiple Assignment Trick](#1114-the-multiple-assignment-trick)
-      - [1.1.1.5. Using the `enumerate()` Function with Lists:](#1115-using-the-enumerate-function-with-lists)
-      - [1.1.1.6. Using the `random.choice()` and `random.shuffle()` Functions with Lists:](#1116-using-the-randomchoice-and-randomshuffle-functions-with-lists)
-      - [1.1.1.7. Finding a Value in a List with the `index()` Method:](#1117-finding-a-value-in-a-list-with-the-index-method)
-      - [1.1.1.8. Adding Values to Lists with the `append()` and `insert()` Methods:](#1118-adding-values-to-lists-with-the-append-and-insert-methods)
-      - [1.1.1.9. Removing Values from Lists with the `remove()` Method:](#1119-removing-values-from-lists-with-the-remove-method)
-      - [1.1.1.10. Reversing the Values in a List with the `reverse()` Method:](#11110-reversing-the-values-in-a-list-with-the-reverse-method)
-    - [1.1.2. `Dictionary`](#112-dictionary)
-    - [1.1.3. `Tuple `](#113-tuple-)
-    - [1.1.4. Converting Types with the list() and tuple() Functions:](#114-converting-types-with-the-list-and-tuple-functions)
-  - [1.2. Special Uses](#12-special-uses)
-    - [1.2.1. Working with PDF and Word Documents](#121-working-with-pdf-and-word-documents)
-    - [1.2.2. Working with CSV Files and JSON Data](#122-working-with-csv-files-and-json-data)
-    - [1.2.3. Pattern Matching with Regular Expressions](#123-pattern-matching-with-regular-expressions)
-    - [1.2.4. Reading and Writing Files](#124-reading-and-writing-files)
-    - [1.2.5. Organizing Files](#125-organizing-files)
-    - [1.2.6. Web Scraping](#126-web-scraping)
-    - [1.2.7. Working with Excel Spreadsheets](#127-working-with-excel-spreadsheets)
-    - [1.2.8. Generalities](#128-generalities)
-    - [1.2.9. Strings:](#129-strings)
+- [1. Index](#1-index)
+- [2. Data Structures](#2-data-structures)
+  - [2.1. List](#21-list)
+    - [2.1.1. Getting a List from Another List with Slices:](#211-getting-a-list-from-another-list-with-slices)
+    - [2.1.2. Program](#212-program)
+    - [2.1.3. The `in` and `not in` Operators:](#213-the-in-and-not-in-operators)
+    - [2.1.4. The Multiple Assignment Trick](#214-the-multiple-assignment-trick)
+    - [2.1.5. Using the `enumerate()` Function with Lists:](#215-using-the-enumerate-function-with-lists)
+    - [2.1.6. Using the `random.choice()` and `random.shuffle()` Functions with Lists:](#216-using-the-randomchoice-and-randomshuffle-functions-with-lists)
+    - [2.1.7. Finding a Value in a List with the `index()` Method:](#217-finding-a-value-in-a-list-with-the-index-method)
+    - [2.1.8. Adding Values to Lists with the `append()` and `insert()` Methods:](#218-adding-values-to-lists-with-the-append-and-insert-methods)
+    - [2.1.9. Removing Values from Lists with the `remove()` Method:](#219-removing-values-from-lists-with-the-remove-method)
+    - [2.1.10. Reversing the Values in a List with the `reverse()` Method:](#2110-reversing-the-values-in-a-list-with-the-reverse-method)
+  - [2.2. `Dictionary`](#22-dictionary)
+  - [2.3. `Tuple `](#23-tuple-)
+  - [2.4. Converting Types with the list() and tuple() Functions:](#24-converting-types-with-the-list-and-tuple-functions)
+- [3. Special Uses](#3-special-uses)
+  - [3.1. Working with PDF and Word Documents](#31-working-with-pdf-and-word-documents)
+  - [3.2. Working with CSV Files and JSON Data](#32-working-with-csv-files-and-json-data)
+  - [3.3. Pattern Matching with Regular Expressions](#33-pattern-matching-with-regular-expressions)
+  - [3.4. Reading and Writing Files](#34-reading-and-writing-files)
+  - [3.5. Organizing Files](#35-organizing-files)
+  - [3.6. Web Scraping](#36-web-scraping)
+  - [3.7. Working with Excel Spreadsheets](#37-working-with-excel-spreadsheets)
+  - [3.8. Generalities](#38-generalities)
+  - [3.9. Strings:](#39-strings)
 
-## 1.1. Data Structures
+# 2. Data Structures
 
-### 1.1.1. List 
+## 2.1. List 
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
 
 - Python will give you an `IndexError` error message if you use an index that exceeds the number of values in your list value.
 
-#### 1.1.1.1. Getting a List from Another List with Slices:
+### 2.1.1. Getting a List from Another List with Slices:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/68ae06e8-76a5-4f98-9b51-3243341315bb)
 
@@ -56,7 +56,7 @@ Python language reference
     ['cat', 'bat']
 ```
 
-#### 1.1.1.2. Program
+### 2.1.2. Program
 
 ```python
 catNames = []
@@ -67,14 +67,14 @@ while True:
     name = input()
     if name == '':
         break
-    catNames = catNames + [name] # list concatenation
+    catNames = catNames + [name]  list concatenation
 
 print('The cat names are:')
 for name in catNames:
     print(' ' + name)
 ```
 
-#### 1.1.1.3. The `in` and `not in` Operators:
+### 2.1.3. The `in` and `not in` Operators:
 
 ```python
     myPets = ['Zophie', 'Pooka', 'Fat-tail']
@@ -86,14 +86,14 @@ for name in catNames:
         print(name + ' is my pet.')
 ```
 
-#### 1.1.1.4. The Multiple Assignment Trick
+### 2.1.4. The Multiple Assignment Trick
 
 ```python
     >>> cat = ['fat', 'gray', 'loud']
     >>> size, color, disposition = cat
 ```
 
-#### 1.1.1.5. Using the `enumerate()` Function with Lists:
+### 2.1.5. Using the `enumerate()` Function with Lists:
 
 ```
 >>> supplies = ['pens', 'staplers', 'flamethrowers', 'binders']
@@ -110,7 +110,7 @@ the integer index of the items in the list, you can call the enumerate() functio
 instead. On each iteration of the loop, enumerate() will return two
 values: the index of the item in the list, and the item in the list itself.
 
-#### 1.1.1.6. Using the `random.choice()` and `random.shuffle()` Functions with Lists:
+### 2.1.6. Using the `random.choice()` and `random.shuffle()` Functions with Lists:
 
 ```python
 >>> import random
@@ -134,7 +134,7 @@ values: the index of the item in the list, and the item in the list itself.
 ['Alice', 'David', 'Bob', 'Carol']
 ```
 
-#### 1.1.1.7. Finding a Value in a List with the `index()` Method:
+### 2.1.7. Finding a Value in a List with the `index()` Method:
 
 ```
 >>> spam = ['hello', 'hi', 'howdy', 'heyas']
@@ -151,7 +151,7 @@ ValueError: 'howdy howdy howdy' is not in list
 **Important**: When there are duplicates of the value in the list, the index of its first
 appearance is returned.
 
-#### 1.1.1.8. Adding Values to Lists with the `append()` and `insert()` Methods:
+### 2.1.8. Adding Values to Lists with the `append()` and `insert()` Methods:
 
 ```
 >>> spam = ['cat', 'dog', 'bat']
@@ -167,7 +167,7 @@ appearance is returned.
 ['cat', 'chicken', 'dog', 'bat']
 ```
 
-#### 1.1.1.9. Removing Values from Lists with the `remove()` Method:
+### 2.1.9. Removing Values from Lists with the `remove()` Method:
 
 ```
 >>> spam = ['cat', 'bat', 'rat', 'elephant']
@@ -235,7 +235,7 @@ TypeError: '<' not supported between instances of 'str' and 'int'
 ```
 
 
-#### 1.1.1.10. Reversing the Values in a List with the `reverse()` Method:
+### 2.1.10. Reversing the Values in a List with the `reverse()` Method:
 
 ```
 >>> spam = ['cat', 'dog', 'moose']
@@ -249,7 +249,7 @@ TypeError: '<' not supported between instances of 'str' and 'int'
 ```python
 import random
 
-# EXCEPTIONS TO INDENTATION RULES IN PYTHON
+ EXCEPTIONS TO INDENTATION RULES IN PYTHON
 messages = ['It is certain',
     'It is decidedly so',
     'Yes definitely',
@@ -291,7 +291,7 @@ False
 ```
 
 
-###  1.1.2. `Dictionary`
+##  2.2. `Dictionary`
 
 ```python
 import pprint
@@ -309,8 +309,8 @@ def totalBrought(guests, item):
     numBrought = 0
 
     for k, v in guests.items():
-        # pprint.pprint(k)
-        # pprint.pprint(v)
+         pprint.pprint(k)
+         pprint.pprint(v)
         numBrought += v.get(item, 0)
     return numBrought
 
@@ -338,7 +338,7 @@ Number of things being brought:
 ```
 
 
-### 1.1.3. `Tuple `
+## 2.3. `Tuple `
 
 The tuple data type is almost identical to the list data type, except in two ways.
 First, tuples are typed with parentheses, ( and ), instead of square brackets,
@@ -367,7 +367,7 @@ eggs[1] = 99
 TypeError: 'tuple' object does not support item assignment
 ```
 
-### 1.1.4. Converting Types with the list() and tuple() Functions:
+## 2.4. Converting Types with the list() and tuple() Functions:
 
 Just like how `str(42)` will return '42', the string representation of the integer
 `42`, the functions `list()` and `tuple()` will return list and tuple versions of the
@@ -389,23 +389,23 @@ Converting a tuple to a list is handy if you need a mutable version of a
 tuple value.
 
 
-## 1.2. Special Uses
+# 3. Special Uses
 
-### 1.2.1. Working with PDF and Word Documents
-### 1.2.2. Working with CSV Files and JSON Data
-### 1.2.3. Pattern Matching with Regular Expressions
-### 1.2.4. Reading and Writing Files
-### 1.2.5. Organizing Files
-### 1.2.6. Web Scraping
-### 1.2.7. Working with Excel Spreadsheets
-### 1.2.8. Generalities
+## 3.1. Working with PDF and Word Documents
+## 3.2. Working with CSV Files and JSON Data
+## 3.3. Pattern Matching with Regular Expressions
+## 3.4. Reading and Writing Files
+## 3.5. Organizing Files
+## 3.6. Web Scraping
+## 3.7. Working with Excel Spreadsheets
+## 3.8. Generalities
 
-### 1.2.9. Strings:
+## 3.9. Strings:
 
 ```python
     myName = input()
-    nameLength = len(myName) # length of a string
+    nameLength = len(myName)  length of a string
     print("Seu nome é " + myName + " que tem " + str(nameLength) + " caracteres."
 
-    # str(54), int('54'), float('54.0')
+     str(54), int('54'), float('54.0')
 ```
