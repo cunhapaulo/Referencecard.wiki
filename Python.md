@@ -17,6 +17,7 @@ Link to the Pyhton exaples:
   - [5.2. `while` statement:](#52-while-statement)
   - [5.3. `for` statement:](#53-for-statement)
 - [6. Exception handling:](#6-exception-handling)
+- [List Comprehension:](#list-comprehension)
 
 
 # 2. Data Types
@@ -464,4 +465,30 @@ try:
 
 except KeyboardInterrupt:
     sys.exit()
+```
+
+# List Comprehension:
+
+**Syntax**:
+```Python
+    lst_instance = list(range(1,10))
+    lst_tuple_squares = [ (x, x**2) for x in lst_instance]
+    lst_even_squares  = [ x**2      for x in lst_instance if x%2 == 0]
+    lst_squares       = [ ]
+ 
+    # Execution:
+    # >>> lst_squares
+    # [(1, 1), (2, 4), (3, 9), (4, 16), (5, 25)]
+    # >>> lst_even_squares
+    # [4, 16]
+
+```
+
+**Example**:
+
+```Python
+>>> list_instance = [('nome', 1), ('idade', 2), ('endereço', 3)]
+>>> l = [(y,x) for (x,y) in list_instance]
+>>> l
+[(1, 'nome'), (2, 'idade'), (3, 'endereço')]
 ```
