@@ -17,7 +17,7 @@ Link to the Pyhton exaples:
   - [5.2. `while` statement:](#52-while-statement)
   - [5.3. `for` statement:](#53-for-statement)
 - [6. Exception handling:](#6-exception-handling)
-- [List Comprehension:](#list-comprehension)
+- [7. List Comprehension:](#7-list-comprehension)
 
 
 # 2. Data Types
@@ -467,7 +467,7 @@ except KeyboardInterrupt:
     sys.exit()
 ```
 
-# List Comprehension:
+# 7. List Comprehension:
 
 **Syntax**:
 ```Python
