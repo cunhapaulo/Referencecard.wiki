@@ -1,7 +1,9 @@
 # Description
 
-This is a very naïve C++ program that plots trigonometric funtions
+This is an absolutly naïve C++ program that plots trigonometric funtions
 graphics in text mode.
+
+Available to be run at [Wandbox](https://wandbox.org/)
 
 ```C++
 /*
