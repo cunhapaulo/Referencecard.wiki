@@ -1,4 +1,4 @@
-# Description
+## Description
 
 This is an absolutly naïve C++ program that plots trigonometric funtions
 graphics in text mode.
