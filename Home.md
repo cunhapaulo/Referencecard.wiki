@@ -3,9 +3,14 @@ Welcome to my _Reference Card_ page.
 I hope these observations are useful to as many people as possible!!
 Suggestions are most welcome!
 
-## Python:
+## Programming Languages
+
+### Python:
 - [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
 - [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
+
+### C++
+- [C++](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
 
 ## Markdown Tools:
 - [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
