@@ -12,9 +12,15 @@ Suggestions are most welcome!
 ### C++ Programming:
 - [C++](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
 
-## Markdown Tools:
+## Markdown Tools
+
+### MARP (Markdown slides):
 - [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
+
+### Typst:
 - [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
+
+### CSS (Cascade Style Sheet):
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
 
 ### LaTeX and company:
@@ -23,9 +29,13 @@ Suggestions are most welcome!
 - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 
-## Tools:
+## Tools
+
+### PANDOC:
 - [Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
+### CSS:
 - [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
+### Greek Alphabet:
 - [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
 
 
