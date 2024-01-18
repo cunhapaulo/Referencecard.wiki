@@ -1,3 +1,8 @@
+# Description
+
+This is a very naïve C++ program that plots trigonometric funtions
+graphics in text mode.
+
 ```C++
 /*
  ****************************************
