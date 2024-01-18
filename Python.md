@@ -492,3 +492,19 @@ except KeyboardInterrupt:
 >>> l
 [(1, 'nome'), (2, 'idade'), (3, 'endereço')]
 ```
+
+**Program**:
+
+```Python
+    file_info = [
+        ("Usuário do programa", os.getlogin()),
+        # ("Nome do arquivo",     reader.getDocumentInfo),
+        ("Nome do arquivo",     os.path.basename(file_path)),
+        ("Número de páginas",   document_page_number),
+        ("PDF Creator",         metadata_info.creator),
+        ("PDF Producer",        metadata_info.producer),
+    ]
+
+    # List comprehension
+    [print((str(x)+':').ljust(25,'.') + str(y)) for (x, y) in file_info]
+```
