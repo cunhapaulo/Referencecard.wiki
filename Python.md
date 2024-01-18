@@ -469,7 +469,7 @@ except KeyboardInterrupt:
 
 # 7. List Comprehension:
 
-**Syntax**:
+## Syntax:
 ```Python
     lst_instance = list(range(1,10))
     lst_tuple_squares = [ (x, x**2) for x in lst_instance]
@@ -484,7 +484,7 @@ except KeyboardInterrupt:
 
 ```
 
-**Example**:
+## Example:
 
 ```Python
 >>> list_instance = [('nome', 1), ('idade', 2), ('endereço', 3)]
@@ -493,7 +493,7 @@ except KeyboardInterrupt:
 [(1, 'nome'), (2, 'idade'), (3, 'endereço')]
 ```
 
-**Program**:
+## Program:
 
 ```Python
     file_info = [
