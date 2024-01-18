@@ -39,6 +39,5 @@ Suggestions are most welcome!
 - [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
 
 
-Hope you enjoy!
-
-Paulo Cunha - July, 2022.
+Hope you enjoy! <br> Paulo Cunha - July, 2022.
+Updated in (jan.2024)
