@@ -5,11 +5,11 @@ Suggestions are most welcome!
 
 ## Programming Languages
 
-### Python:
+### Python Programming:
 - [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
 - [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
 
-### C++
+### C++ Programming:
 - [C++](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
 
 ## Markdown Tools:
