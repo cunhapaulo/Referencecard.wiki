@@ -3,7 +3,12 @@
 This is an absolutly naïve C++ program that plots trigonometric funtions
 graphics in text mode.
 
-Available to be run at [Wandbox](https://wandbox.org/).
+You may compile it with gcc 10.x and the following command line:
+```bash 
+$ g++ prog.cc -Wall -Wextra -O2 -march=native -I/opt/wandbox/boost-1.75.0-gcc-10.5.0/include -std=gnu++2a -pedantic
+```
+
+Available to be run at [Wandbox](https://wandbox.org/permlink/76WF1MINbPRhNU7v).
 
 ```C++
 /*
