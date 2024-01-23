@@ -284,6 +284,40 @@ Se precisar de mais detalhes sobre algum método específico ou tiver outras dú
 
 # 3. Strings:
 
+## What are f-strings?
+
+- Introduced in Python 3.6, f-strings (formatted string literals) offer a concise and efficient way to embed expressions directly within strings.
+- They're denoted by an f preceding the opening quotation mark. 
+- Expressions are placed within curly braces {} within the string. 
+- Upon evaluation, expressions are replaced with their corresponding values.
+
+```python
+name = "Alice"
+age = 30
+greeting = f"Hello, {name}! You are {age} years old."
+print(greeting)  # Output: Hello, Alice! You are 30 years old.
+```
+
+### Key features:
+
+- Direct expression embedding: No need for format() or percent signs (%).
+- Readable and clean: Code is often more intuitive and maintainable.
+- Multi-line support: Use triple quotes for f-strings spanning multiple lines.
+- Expression evaluation: Any valid Python expression can be used within the braces.
+
+### Formatting options:
+
+- Control alignment, padding, and precision using f-string expressions:
+
+```python
+
+item_price = 12.54321
+formatted_price = f"Price: ${item_price:.2f}"  # Output: Price: $12.54
+
+
+```
+
+
 ```python
     myName = input()
     nameLength = len(myName)  length of a string
