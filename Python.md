@@ -476,6 +476,9 @@ for i in range(5, -1, -1):
 
 # 6. Exception handling:
 
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/ad9eba9b-cbbf-4f42-8b97-d2c289693b02)
+
+
 ```python
 import time, sys
 
