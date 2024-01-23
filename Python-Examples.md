@@ -36,6 +36,15 @@ Python language reference
 
 # 2. Data Structures
 
+
+|       Nome       |             Exemplo             | Odered | Indexed | Changeable | Duplicates |
+| :--------------: | :------------------------------ | :----: | :-----: | :--------: | :--------: |
+|       **`List`** | `["a", "b", "c"]`               |  yes   |   yes   |    yes     |    yes     |
+| **`Dictionary`** | `{'nome': 'John', 'idade': 30}` |  yes   |   yes   |    yes     |     no     |
+|      **`Tuple`** | `(1, 'dois', 3.0)`              |  yes   |   yes   |     no     |    yes     |
+|        **`Set`** | `{"apple", "banana", "cherry"}` |   no   |   no    |     no     |     no     |
+
+
 ## 2.1. List 
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/15fbe08c-7a1a-4dec-9724-890590b5b898)
