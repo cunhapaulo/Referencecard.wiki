@@ -297,6 +297,15 @@ age = 30
 greeting = f"Hello, {name}! You are {age} years old."
 print(greeting)  # Output: Hello, Alice! You are 30 years old.
 ```
+Other example:
+
+
+```python
+
+item_price = 12.54321
+formatted_price = f"Price: ${item_price:.2f}"  # Output: Price: $12.54
+
+```
 
 ### Key features:
 
@@ -308,14 +317,6 @@ print(greeting)  # Output: Hello, Alice! You are 30 years old.
 ### Formatting options:
 
 - Control alignment, padding, and precision using f-string expressions:
-
-```python
-
-item_price = 12.54321
-formatted_price = f"Price: ${item_price:.2f}"  # Output: Price: $12.54
-
-
-```
 
 
 ```python
