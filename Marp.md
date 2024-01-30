@@ -1,6 +1,6 @@
 ## SLIDES TRANSITIONS
 
-### [Example slide](html/transitions.html)
+### [Example slide](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp/html/transitions.html)
 
 How to use transitions in slides:
 
