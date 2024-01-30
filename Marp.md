@@ -3,6 +3,70 @@ How to use transitions in slides:
 
 ![](https://user-images.githubusercontent.com/3993388/171993952-8c9c896b-27fc-41ba-91dd-8eb1463eda48.gif)
 
+### Template
+`<!-- transition: cover -->`
+
+```markdown
+---
+transition: fade
+---
+
+# Fade transition
+
+---
+
+<!-- transition: cover -->
+
+Changed the kind of transition to `cover`.
+
+---
+
+<!-- _transition: none -->
+
+Disabled transition for this slide.
+
+---
+
+Got back cover transition.
+```
+
+### Buit-in types of transitions
+
+- `clockwise`
+- `counterclockwise`
+- `cover`
+- `coverflow`
+- `cube`
+- `cylinder`
+- `diamond`
+- `drop`
+- `explode`
+- `fade`
+- `fade-out`
+- `fall`
+- `flip`
+- `glow`
+- `implode`
+- `in-out`
+- `iris-in`
+- `iris-out`
+- `melt`
+- `overlap`
+- `pivot`
+- `pull`
+- `push`
+- `reveal`
+- `rotate`
+- `slide`
+- `star`
+- `swap`
+- `swipe`
+- `swoosh`
+- `wipe`
+- `wiper`
+- `zoom`
+
+
 ### Custom transitions
 [How to make custom transitions](https://marp.app/blog/how-to-make-custom-transition)
 
