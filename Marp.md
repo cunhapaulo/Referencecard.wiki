@@ -3,8 +3,13 @@ How to use transitions in slides:
 
 ![](https://user-images.githubusercontent.com/3993388/171993952-8c9c896b-27fc-41ba-91dd-8eb1463eda48.gif)
 
+### Custom transitions
 [How to make custom transitions](https://marp.app/blog/how-to-make-custom-transition)
 
+### All transition effects
+[All Transition effects](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
+
+[Slides showcase](https://marp-cli-page-transitions.glitch.me/)
 
 ## Font Embeding
 Read this page to gain some insight on how to embed fonts in a site ou presentation:
