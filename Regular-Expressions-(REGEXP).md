@@ -4,14 +4,15 @@
 ## Código Python para usar regexp:
 
 ```python
+
 import re
 
-def main:
+def main():
 
     # creates an regexp operator with the proper pattern
     # ATTENTION: use an raw string begining with 'r'
 
-    cepREGEXP = re.compile(r"(\d{2})[.]*(\d{3})-(\d{3}\b)")
+    cepREGEXP = re.compile(r"((\d{2})[.]*(\d{3})-(\d{3}\b))")
     
     # captures the result of pattern matching
 
@@ -27,6 +28,10 @@ def main:
 
     for cep in results:
         print(f"CEP found: {cep}")
+
+if __name__ == "__main__":
+    # calls the main funtion
+    main()
 
 ```
 
