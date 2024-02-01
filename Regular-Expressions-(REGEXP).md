@@ -1,4 +1,4 @@
-# Site de REGEXP para Python
+# Python
 [Site de RegExp para Phyton](https://pythex.org/)
 
 ## Código Python para usar regexp:
