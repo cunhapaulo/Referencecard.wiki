@@ -3,10 +3,10 @@
 
 ## Modelos de Expressões Regulares
 
-| Item | REGEXP | Exemplo(s)
-| :------ | :------- |:-----: |
-|Endereço de e-mail | `([\w\-.]+)@([\w\-]+\.\w+\.?\w*)` | `paulo.cunha.doc@gmail.com` |
-| CEP brasileiro | `(\d{2})[.]*(\d{3})-(\d{3})` | `66050-520`, `66.050-520` | 
-| Telefone brasileiro | `([\(\d{2}\)]*) (\d{5})-(\d{4})` | `(91) 98113-5678`, `98113-5678`
+| Item | REGEXP | Exemplo(s) | Parte(s) |
+| :------ | :------- |:-----: | :-----: |
+|Endereço de e-mail | `([\w\-.]+)@([\w\-]+\.\w+\.?\w*)` | `paulo.cunha.doc@gmail.com` |(paulo.cunha.doc), (gmail.com)|
+| CEP brasileiro | `(\d{2})[.]*(\d{3})-(\d{3}\b)` | `66050-520`, `66.050-520` | 
+| Telefone brasileiro | `([\(\d{2}\)]*) (\d{5})-(\d{4}\b)` | `(91) 98113-5678`, `98113-5678`|
 
 
