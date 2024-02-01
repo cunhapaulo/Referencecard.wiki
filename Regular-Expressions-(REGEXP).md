@@ -21,6 +21,7 @@ def main():
     # uses patterns found
 
     print(f"First CEP found: {result.group()}")
+    print(f"First CEP found: {result.groups()}")
 
     # Finds all ucurrences
 
