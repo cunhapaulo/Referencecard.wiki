@@ -5,6 +5,9 @@ Suggestions are most welcome!
 
 ## Programming Languages
 
+### Regular Expressions (REGEXP)
+- [Expressões Regulares](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
+
 ### Python Programming:
 - [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
 - [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
