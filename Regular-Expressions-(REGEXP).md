@@ -1,13 +1,42 @@
-## Site de REGEXP para Python
+# Site de REGEXP para Python
 [Site de RegExp para Phyton](https://pythex.org/)
+
+## Código Python para usar regexp:
+
+```python
+import re
+
+def main:
+
+    # creates an regexp operator with the proper pattern
+    # ATTENTION: use an raw string begining with 'r'
+
+    cepREGEXP = re.compile(r"(\d{2})[.]*(\d{3})-(\d{3}\b)")
+    
+    # captures the result of pattern matching
+
+    result = cepREGEXP.search("Na minha cidade o CEP é 66.040-100 ou 66050-520")
+
+    # uses patterns found
+
+    print(f"First CEP found: {result.group()}")
+
+    # Finds all ucurrences
+
+    results = cepREGEXP.findall("Na minha cidade o CEP é 66.040-100 ou 66050-520")
+
+    for cep in results:
+        print(f"CEP found: {cep}")
+
+```
 
 ## Modelos de Expressões Regulares
 
-| Item | REGEXP | Exemplo(s) | Parte(s) |
-| :------ | :------- |:-----: | :-----: |
-|Endereço de e-mail | `([\w\-.]+)@([\w\-]+\.\w+\.?\w*)` | `paulo.cunha.doc@gmail.com` |`(paulo.cunha.doc)`, `(gmail.com)`|
-| CEP brasileiro | `(\d{2})[.]*(\d{3})-(\d{3}\b)` | `66050-520` ou `66.050-520` | `(66050)`, `(520)` ou `(66.050)`, `(520)` |
-| Telefone brasileiro | `([\(\d{2}\)]*) (\d{5})-(\d{4}\b)` | `(91) 98113-5678` ou `98113-5678`| `((91))`, `(98113)`, `(5678)` ou `(empty)` `(98113)`, `(5678)` |
+| Item                | REGEXP                             |            Exemplo(s)             |                            Parte(s)                       |
+ | :------------------ | :--------------------------------- | :-------------------------------: | :------------------------------------------------------------: |
+| Endereço de e-mail  | `([\w\-.]+)@([\w\-]+\.\w+\.?\w*)`  |    `paulo.cunha.doc@gmail.com`    |               `(paulo.cunha.doc)`, `(gmail.com)`               |
+| CEP brasileiro      | `(\d{2})[.]*(\d{3})-(\d{3}\b)`     |    `66050-520` ou `66.050-520`    |           `(66050)`, `(520)` ou `(66.050)`, `(520)`            |
+| Telefone brasileiro | `([\(\d{2}\)]*) (\d{5})-(\d{4}\b)` | `(91) 98113-5678` ou `98113-5678` | `((91))`, `(98113)`, `(5678)` ou `(empty)` `(98113)`, `(5678)` |
 
 ## Classes de Caractres
 
