@@ -1,6 +1,31 @@
 Python language reference
 - [Definitions of Python Language](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
 
+# 0. Working with Filesystem 
+
+```Python
+import os, path
+
+main():
+
+    file_type = "*.dll"
+   
+    my_path = Path("C:/WINDOWS/SYSTEM32")
+    my_path.glob(file_type)
+    list_dlls = list(my_path)
+
+    pprint(list_dlls)
+
+    ##
+    ## More directly
+    ##
+
+    my_path = Path("C:/WINDOWS/SYSTEM32")
+    list_dlls = list(my_path.glob("*.dll")
+    pprint(list_dlls)
+
+```
+
 # 1. Index
 
 - [1. Index](#1-index)
