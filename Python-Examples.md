@@ -21,7 +21,7 @@ main():
     ##
 
     my_path = Path("C:/WINDOWS/SYSTEM32")
-    list_dlls = list(my_path.glob("*.dll")
+    list_dlls = list(my_path.glob("*.dll") # Turns into List all files conforming to "*.dll"
     pprint(list_dlls)
 
 ```
