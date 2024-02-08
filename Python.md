@@ -1,9 +1,9 @@
 Link to the Pyhton exaples:
 - [Examples in Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
 
-# 1. Index
+# Index
 
-- [1. Index](#1-index)
+- [1. Python Obfuscation](#1-python-obfuscation)
 - [2. Data Types](#2-data-types)
   - [2.1. **Listas**](#21-listas)
   - [2.2. **Dicionários:** `{'nome': 'John', 'idade': 30, 'cidade': 'Example'}`](#22-dicionários-nome-john-idade-30-cidade-example)
@@ -22,11 +22,11 @@ Link to the Pyhton exaples:
   - [7.2. Example:](#72-example)
   - [7.3. Program:](#73-program)
 
-# Python Obfuscation
+# 1. Python Obfuscation
 
 Python has a compiler to byte-code:
 
-`'python -OO -m py_compile <your program.py>`
+`python -OO -m py_compile <your program.py>`
 
 produces a `.pyo` file that contains byte-code, and where docstrings are removed, etc. You can rename the `.pyo` file with a `.py` extension, and python <your program.py> runs like your program but does not contain your source code.
 
