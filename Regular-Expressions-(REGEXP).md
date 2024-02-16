@@ -20,15 +20,15 @@ def main():
 
     # uses patterns found
 
-    print(f"First CEP found: {result.group()}")
-    print(f"First CEP found: {result.groups()}")
+    print(f"1. First CEP found: {result.group()}")
+    print(f"2. First CEP found: {result.groups()}")
 
     # Finds all ucurrences
 
     results = cepREGEXP.findall("Na minha cidade o CEP é 66.040-100 ou 66050-520")
 
     for cep in results:
-        print(f"CEP found: {cep}")
+        print(f"> CEP found: {cep}")
 
 if __name__ == "__main__":
     # calls the main funtion
@@ -38,10 +38,10 @@ if __name__ == "__main__":
 
 - RESULT:
 ```
-First CEP found: 66.040-100
-First CEP found: ('66.040-100', '66', '040', '100')
-CEP found: ('66.040-100', '66', '040', '100')
-CEP found: ('66050-520', '66', '050', '520')
+1.First CEP found: 66.040-100
+2.First CEP found: ('66.040-100', '66', '040', '100')
+> CEP found: ('66.040-100', '66', '040', '100')
+> CEP found: ('66050-520', '66', '050', '520')
 ```
 
 ## Modelos de Expressões Regulares
