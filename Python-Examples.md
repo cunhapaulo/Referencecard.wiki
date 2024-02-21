@@ -476,3 +476,21 @@ if len(sys.argv) < 2:
 
 keyphrase = sys.argv[1] # first command line arg is the keyphrase
 ```
+
+# Lambda Programming
+
+```Python
+from datetime import date
+from functools import reduce
+
+
+def numOfDays(date1, date2):
+	return reduce(lambda x, y: (y-x).days, [date1, date2])
+
+
+date1 = date(2018, 12, 13)
+date2 = date(2019, 2, 25)
+print(numOfDays(date1, date2), "days")
+
+# This code is contributed by Jyothi pinjala
+```
