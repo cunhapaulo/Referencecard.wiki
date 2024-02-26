@@ -1,5 +1,8 @@
 # Python
-[Site de RegExp para Phyton](https://pythex.org/)
+
+## Interesting sites about REGEXP:
+- [Site de RegExp para Phyton](https://pythex.org/)
+- [Regexone](https://regexone.com/)
 
 ## Código Python para usar regexp:
 
@@ -53,7 +56,9 @@ if __name__ == "__main__":
 | Telefone brasileiro | `([\(\d{2}\)]*) (\d{5})-(\d{4}\b)` | `(91) 98113-5678` ou `98113-5678` | `((91))`, `(98113)`, `(5678)` ou `(empty)` `(98113)`, `(5678)` |
 | Data dd/mm/yyyy | `\d{1,2}\/\d{1,2}\/\d{2,4}` | `31/12/2023` | `31/12/2023` |
 | Data dd/mm/yyyy | `(\d{1,2})\/(\d{1,2})\/(\d{2,4})` | `31/12/2023` | `(31)`, `(12)`, `(2023)` |
-## Classes de Caractres
+| Números Americanos | `^-?\d+(,\d+)*(\.\d+(e\d+)?)?$` | `3.14529`, `-255.34`, `1.9e10`, `123,340.00`, `128` ||
+
+## Classes of Characters
 
 
 | Shorthand character class | Represents                                                                                            |
