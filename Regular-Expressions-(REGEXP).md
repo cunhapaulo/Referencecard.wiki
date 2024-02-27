@@ -3,6 +3,8 @@
 ## Interesting sites about REGEXP:
 - [Site de RegExp para Phyton](https://pythex.org/)
 - [Regexone](https://regexone.com/)
+- [Regex Classes](https://regexlearn.com/)
+  - [Regex Classes 101](https://regexlearn.com/learn/regex101)
 
 ## Código Python para usar regexp:
 
