@@ -61,12 +61,17 @@ if __name__ == "__main__":
 |   Data dd/mm/yyyy   |    `\d{1,2}\/\d{1,2}\/\d{2,4}`     |                    `31/12/2023`                     |                          `31/12/2023`                          |
 |   Data dd/mm/yyyy   | `(\d{1,2})\/(\d{1,2})\/(\d{2,4})`  |                    `31/12/2023`                     |                    `(31)`, `(12)`, `(2023)`                    |
 | Números Americanos  |  `^-?\d+(,\d+)*(\.\d+(e\d+)?)?$`   | `3.14529`, `-255.34`, `1.9e10`, `123,340.00`, `128` |                                                                |
+|        URIs         |  `^(\w+)://([\w\-\.]+)(:(\d+))?`   |                    figure below                     |                          figure below                          |
+
+
+![URI´s reached by regexp above](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/498f777b-1ce4-411e-9d8e-3516300abdbc)
+
 
 ## Lookarounds
 
 | Type                | Expression |   Example    | Result                         |
 | :------------------ | :--------: | :----------: | :----------------------------- |
-| Positive Lookahead  |   `(?=)`   | `\d+(?=PM)`  | Date:\n 4 Aug `3`PM              |
+| Positive Lookahead  |   `(?=)`   | `\d+(?=PM)`  | Date: 4 Aug `3`PM              |
 | Negative Lookahead  |   `(?!)`   | `\d+(?!PM)`  | Date: `4` Aug 3PM              |
 | Positive Lookbehind |  `(?<=)`   | `(?<=\$)\d+` | Product Code: 1064 Price: $`5` |
 | Negative Lookbehind |  `(?<!)`   | `(?<!\$)\d+` | Product Code: `1064` Price: $5 |
