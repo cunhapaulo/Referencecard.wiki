@@ -83,7 +83,6 @@ if __name__ == "__main__":
 |   `{n}`    | n-occurences                      |
 |  `{m,n}`   | from m to n occurences            |
 |  `{m,n}?`  | from m to n occurences, the least |
-|    `{,}    | range of repetition               |
 |    `\`     | Escape character                  |
 |    `^`     | begin of string                   |
 |    `$`     | end of string                     |
@@ -104,16 +103,16 @@ if __name__ == "__main__":
 
 ## Special Sequences
 
-|  item  | Description                                               |
-| :----: | --------------------------------------------------------- |
-|   \A   | start of string                                           |
-|   \b   | matches empty string at word boundary (between \w and \W) |
-|   \B   | matches empty string NOT at word boundary                 |
-|   \d   | digit                                                     |
-|   \D   | non-digit                                                 |
-|   \s   | whitespace: `[ \t\n\r\f\v]`                               |
-|   \S   | non-whitespace                                            |
-|   \w   | alphanumeric: [0-9a-zA-Z_]                                |
-|   \W   | non-alphanumeric                                          |
-|   \Z   | end of string                                             |
-| \g<id> | matches a previously defined group                        |
+|   item   | Description                                               |
+| :------: | --------------------------------------------------------- |
+|   `\A`   | start of string                                           |
+|   `\b`   | matches empty string at word boundary (between \w and \W) |
+|   `\B`   | matches empty string NOT at word boundary                 |
+|   `\d`   | digit                                                     |
+|   `\D`   | non-digit                                                 |
+|   `\s`   | whitespace: `[ \t\n\r\f\v]`                               |
+|   `\S`   | non-whitespace                                            |
+|   `\w`   | alphanumeric: [0-9a-zA-Z_]                                |
+|   `\W`   | non-alphanumeric                                          |
+|   `\Z`   | end of string                                             |
+| `\g<id>` | matches a previously defined group                        |
