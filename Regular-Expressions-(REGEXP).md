@@ -60,6 +60,16 @@ if __name__ == "__main__":
 | Data dd/mm/yyyy | `(\d{1,2})\/(\d{1,2})\/(\d{2,4})` | `31/12/2023` | `(31)`, `(12)`, `(2023)` |
 | Números Americanos | `^-?\d+(,\d+)*(\.\d+(e\d+)?)?$` | `3.14529`, `-255.34`, `1.9e10`, `123,340.00`, `128` ||
 
+## Lookarounds
+
+| Type | Expression |  Example  | Result |
+|:----:| :--------: |  :-----:  | :----: |
+| Positive Lookahead | `(?=)`   | `\d+(?=PM)` | Date: 4 Aug `3`PM |
+| Negative Lookahead | `(?!)`   | `\d+(?!PM)` | Date: `4` Aug 3PM |
+| Positive Lookbehind |`(?<=)`  |
+
+
+
 ## Classes of Characters
 
 
