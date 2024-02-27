@@ -70,6 +70,24 @@ if __name__ == "__main__":
 | Negative Lookbehind |`(?<!)`  | `(?<!\$)\d+` | Product Code: `1064` Price: $5 | 
 
 
+## Generalizations
+
+| Symbol   |  Use     |
+| :----:   | :-----:  |
+| `.`      | any      |   
+| `?`      | optional |
+| `^`      | not      |
+| `[]`     |        |
+| `{}`     | repetition|
+| `{,}     | range of repetition |
+| `^`      | begin  |
+| `$`      | end    |
+| `(|)`    | optional   |
+| `*`      |  0 or more |
+| `+`      |  1 or more |
+
+
+
 
 ## Classes of Characters
 
