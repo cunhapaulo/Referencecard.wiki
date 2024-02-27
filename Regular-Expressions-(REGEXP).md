@@ -66,7 +66,7 @@ if __name__ == "__main__":
 
 | Type                | Expression |   Example    | Result                         |
 | :------------------ | :--------: | :----------: | :----------------------------- |
-| Positive Lookahead  |   `(?=)`   | `\d+(?=PM)`  | Date: 4 Aug `3`PM              |
+| Positive Lookahead  |   `(?=)`   | `\d+(?=PM)`  | Date:\n 4 Aug `3`PM              |
 | Negative Lookahead  |   `(?!)`   | `\d+(?!PM)`  | Date: `4` Aug 3PM              |
 | Positive Lookbehind |  `(?<=)`   | `(?<=\$)\d+` | Product Code: 1064 Price: $`5` |
 | Negative Lookbehind |  `(?<!)`   | `(?<!\$)\d+` | Product Code: `1064` Price: $5 |
