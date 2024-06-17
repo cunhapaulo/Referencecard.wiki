@@ -47,6 +47,8 @@ BTA | table
 
 ## Math:
 
+### TeX e LaTeX mode in math:
+
 TeX commands usually used to write math (unsafe):
 
 ```latex
@@ -64,10 +66,11 @@ $$E^{2}=m.c$$
 
 ### Uso de parênteses maiores e do pacote 'align':
 
+```latex
 %
 % Uso simples do comando \left(
 %
-```latex
+
 $$
 \sum_{i=1}^n i = \left(\sum_{i=1}^{n-1} i\right) + n =
 \frac{(n-1)(n)}{2} + n = \frac{n(n+1)}{2}
