@@ -1,3 +1,5 @@
+## LaTeX Tools
+- [Detexify](https://detexify.kirelabs.org/classify.html) : Find your symbol bydrawing it.
 
 ## LaTeX Workshop:
 Link para a origem: [https://github.com/James-Yu/LaTeX-Workshop/wiki/Snippets#Sectioning](LaTeX-Workshop)
@@ -45,13 +47,36 @@ BTA | table
 
 ## Math:
 
+TeX commands usually used to write math (unsafe):
+
+```latex
+% TeX mode
+$E^{2}=m.c$
+
+$$E^{2}=m.c$$
+
+%LaTeX mode
+\(E^{2}=m.c\)
+
+\[E^{2}=m.c\]
+```
+
+
+### Uso de parênteses maiores e do pacote 'align':
+
+%
+% Uso simples do comando \left(
+%
 ```latex
 $$
 \sum_{i=1}^n i = \left(\sum_{i=1}^{n-1} i\right) + n =
 \frac{(n-1)(n)}{2} + n = \frac{n(n+1)}{2}
 $$
 
-
+%
+% Uso simples do comando environment 
+% 'align' (com o uso do & para alinhar)
+%
 $$
 \begin{align*}
 y  = 1 + &  \left(  \frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3} + \ldots \right.\\
@@ -59,6 +84,9 @@ y  = 1 + &  \left(  \frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3} + \ldots \right.
 \end{align*}
 $$
 
+%
+% Uso de diferentes tipos de tamanho de parenteses 
+%
 $$
 ( \big( \Big( \bigg( \Bigg(
 $$
