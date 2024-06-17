@@ -52,12 +52,18 @@ BTA | table
 TeX commands usually used to write math (unsafe):
 
 ```latex
+%
 % TeX mode
+%
+
 $E^{2}=m.c$
 
 $$E^{2}=m.c$$
 
+%
 %LaTeX mode
+%
+
 \(E^{2}=m.c\)
 
 \[E^{2}=m.c\]
@@ -80,6 +86,7 @@ $$
 % Uso simples do comando environment 
 % 'align' (com o uso do & para alinhar)
 %
+
 $$
 \begin{align*}
 y  = 1 + &  \left(  \frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3} + \ldots \right.\\
@@ -90,6 +97,7 @@ $$
 %
 % Uso de diferentes tipos de tamanho de parenteses 
 %
+
 $$
 ( \big( \Big( \bigg( \Bigg(
 $$
