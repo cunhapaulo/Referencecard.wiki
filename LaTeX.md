@@ -1,5 +1,9 @@
 ## LaTeX Tools
-- [Detexify](https://detexify.kirelabs.org/classify.html) : Find your symbol bydrawing it.
+- [Detexify](https://detexify.kirelabs.org/classify.html): Find your symbol bydrawing it.
+- Booktabs: Creating Tables in LaTeX
+  - [Inserting Tables With The booktabs Package In LaTeX](https://www.youtube.com/watch?v=6BJHPo3TbHs)
+  - [Creating A Professional Table in LaTeX with booktabs](https://jdhao.github.io/2019/08/27/latex_table_with_booktabs/)
+  - [Better LaTeX Tables with Booktabs](https://nhigham.com/2019/11/19/better-latex-tables-with-booktabs/)
 
 ## LaTeX Workshop:
 Link para a origem: [https://github.com/James-Yu/LaTeX-Workshop/wiki/Snippets#Sectioning](LaTeX-Workshop)
