@@ -1,6 +1,6 @@
 # VS Code
 
-## Como substituir texto no VS Code usando regexp:
+### Como substituir texto no VS Code usando regexp:
 
 | Descrição | Pesquisar por   | Substituir por  |
 | --------- | :-------------: | :-------------: |
