@@ -2,9 +2,9 @@
 
 ### Como substituir texto no VS Code usando regexp:
 
-| Descrição | Pesquisar por   | Substituir por  |
-| --------- | :-------------: | :-------------: |
-| Trocar aspas ASCII pelas aspas do LaTeX | "([^"]*)" | ``$1'' |
+| Descrição | Pesquisar por   | Substituir por  | Explicação |
+| --------- | :-------------: | :-------------: | ---------- |
+| Trocar aspas ASCII pelas aspas do LaTeX | "([^"]*)" | ``$1'' | ([^"]*): Captura qualquer sequência de caracteres que não sejam aspas duplas.|
 
 
 # Python
