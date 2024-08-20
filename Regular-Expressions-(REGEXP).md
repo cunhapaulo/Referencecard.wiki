@@ -1,3 +1,12 @@
+# VS Code
+
+## Como substituir texto no VS Code usando regexp:
+
+| Descrição | Pesquisar por   | Substituir por  |
+| --------- | :-------------: | :-------------: |
+| Trocar aspas ASCII pelas aspas do LaTeX | "([^"]*)" | ``$1'' |
+
+
 # Python
 
 ## Interesting sites about REGEXP:
