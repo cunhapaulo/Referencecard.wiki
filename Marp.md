@@ -207,7 +207,10 @@ Name | Description
 
 Stretch text across the line.
 
-`## <!-- fix -->   TEXT TO BE STRETCHED`
+`## <!-- fit -->   TEXT TO BE STRETCHED`
+
+![image](https://github.com/user-attachments/assets/aab0301d-6a74-4ee1-b174-cea4f8abc903)
+
 
 ## Background
 
