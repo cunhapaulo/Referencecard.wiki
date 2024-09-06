@@ -1,30 +1,21 @@
 Welcome to my _Reference Card_ page.
 
-I hope these observations are useful to as many people as possible!!
-Suggestions are most welcome!
 
-## Programming Languages
-
-### Regular Expressions (REGEXP)
-- [Expressões Regulares](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
-
-### Python Programming:
-- [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
-- [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
 
 ### C++ Programming:
 - [C++](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
 
-## Markdown Tools
-
-### MARP (Markdown slides):
-- [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
-
-### Typst:
-- [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
-
 ### CSS (Cascade Style Sheet):
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
+
+### CSS:
+- [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
+
+### Fonts:
+- [Fonts](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts)
+
+### Greek Alphabet:
+- [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
 
 ### LaTeX and company:
 - [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
@@ -32,16 +23,22 @@ Suggestions are most welcome!
 - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 
-## Tools
+### MARP (Markdown slides):
+- [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 
 ### PANDOC:
 - [Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
-### CSS:
-- [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
-### Greek Alphabet:
-- [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
 
+### Python Programming:
+- [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
+- [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
+
+### Regular Expressions (REGEXP)
+- [Expressões Regulares](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
+
+### Typst:
+- [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 
 Hope you enjoy! <br> Paulo Cunha - July, 2022.
 
-Updated in (jan.2024)
+Updated in (september.2024)
