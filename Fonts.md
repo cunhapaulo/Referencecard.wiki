@@ -15,6 +15,6 @@ This section is dedicated to impressive and practical fonts sugestions:
 
 | Font Name |  Source | Observations |  Seen at    | Font Availability |
 | :--------: | :------: | :----------- |:----------: | :---------------: |
-| `Fira mono` | | Font used in VSCode | VSCode | |
+| `Fira Mono` | | Font used in VSCode | VSCode | |
 | `Cascadia Mono` | | Font used in Typst | Typst ||
 
