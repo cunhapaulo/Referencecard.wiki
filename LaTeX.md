@@ -1,3 +1,8 @@
+## Improve Latex Fonts
+```latex
+\usepackage[LGR, T1]{fontenc}
+```
+
 ## LaTeX Tools
 - [Detexify](https://detexify.kirelabs.org/classify.html): Find your symbol bydrawing it.
 - Booktabs: Creating Tables in LaTeX
