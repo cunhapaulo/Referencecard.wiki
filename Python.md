@@ -48,9 +48,7 @@ There are four collection data types in the Python programming language:
 
 
 ## Visualization
-
-![image](https://github.com/user-attachments/assets/6e5e33e8-6f29-4939-901e-afbad6d4c3c3)
-
+![datatypes](https://github.com/user-attachments/assets/a2e7a368-42cb-4030-b770-b75991c51555)
 
 ## 2.1. **Listas** 
    Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
