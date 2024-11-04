@@ -48,7 +48,7 @@ There are four collection data types in the Python programming language:
 
 
 ## Visualization
-![datatypes](https://github.com/user-attachments/assets/a2e7a368-42cb-4030-b770-b75991c51555)
+[![datatypes](https://github.com/user-attachments/assets/a2e7a368-42cb-4030-b770-b75991c51555)](https://pythontutor.com/render.html#code=myList%20%20%3D%20%5B%22Paulo%22,%20%22Roberto%22,%20%22Martins%22,%20%22Cunha%22%5D%0AmyDic%20%20%20%3D%20%7B%22Nome%22%3A%20%22Paulo%20Roberto%20Martins%20Cunha%22,%20%22Birthday%22%3A%20%2208.05.1969%22%7D%0AmyTuple%20%3D%20%28%22Paulo%22,%2055,%203.1415%29%0AmySet%20%20%20%3D%20%7B%22ma%C3%A7%C3%A3%22,%20%22banana%22,%20%22manga%22,%20%22cupua%C3%A7u%22,%20%22ma%C3%A7%C3%A3%22%7D%0A%0AmyTuple2%20%3D%20%28%5B%22Paulo%22,%20%22Roberto%22,%20%22Martins%22,%20%22Cunha%22%5D,%20%0A%20%20%20%20%20%20%20%20%20%20%20%20%7B%22Nome%22%3A%20%22Paulo%20Roberto%20Martins%20Cunha%22,%20%22Birthday%22%3A%20%2208.05.1969%22%7D,%20%0A%20%20%20%20%20%20%20%20%20%20%20%20%28%22Paulo%22,%2055,%203.1415%29,%20%0A%20%20%20%20%20%20%20%20%20%20%20%20%7B%22ma%C3%A7%C3%A3%22,%20%22banana%22,%20%22manga%22,%20%22cupua%C3%A7u%22,%20%22ma%C3%A7%C3%A3%22%7D%29&cumulative=false&curInstr=8&heapPrimitives=nevernest&mode=display&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false)
 
 ## 2.1. **Listas** 
    Em Python, as listas são representadas por colchetes (`[]`). Elas são estruturas de dados **mutáveis**, o que significa que você pode modificar, adicionar ou remover elementos. As listas podem conter uma variedade de tipos de dados, incluindo números, strings e até mesmo outras listas.
