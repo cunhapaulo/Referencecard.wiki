@@ -1,4 +1,46 @@
+## PDF Metadata
+
+```latex
+%------------------------------------------------------------------------------------
+% Inserts informations about the document into de PDF file
+%------------------------------------------------------------------------------------
+%                1       2       3         4
+%  \setPDFdata{TITLE}{AUTHOR}{KEYWORDS}{SUBJECT}
+%------------------------------------------------------------------------------------	
+\newcommand{\setPDFdata}[4]
+{
+	\hypersetup{
+		pdftitle={#1},
+		pdfauthor={#2},
+		pdfsubject={#4},
+		pdfkeywords={#3},
+		bookmarksnumbered,
+		pdfstartview={FitH},
+		colorlinks,
+		citecolor=citeColor, % black,
+		filecolor=black,
+		linkcolor=black,
+		urlcolor=linkColor,
+		breaklinks=true,
+	}
+	
+}
+```
+
+## Numbered lists ajustments
+
+```latex
+%------------------------------------------------------------------------------------
+%-- Definição de parâmetros gerais para listas numeradas.
+%------------------------------------------------------------------------------------
+\newlength{\wideitemsep}
+\setlength{\wideitemsep}{.75\itemsep}
+\addtolength{\wideitemsep}{-4pt}
+\let\olditem\item
+\renewcommand{\item}{\setlength{\itemsep}{\wideitemsep}\olditem}```
+
 ## Improve Latex Fonts
+
 ```latex
 \usepackage[LGR, T1]{fontenc}
 ```
