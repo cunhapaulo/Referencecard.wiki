@@ -51,7 +51,8 @@ font-family: 'Open Sans Condensed', sans-serif;
 
 ## DOIS SLIDES COM LEGENDA
 
-![image](https://github.com/user-attachments/assets/6700b308-5adb-40a0-b8b4-1c8a873045b8)
+![image](https://github.com/user-attachments/assets/5c2930e3-e2c0-48f0-a8ac-1ca56119eaa3)
+
 
 ```markdown
 
