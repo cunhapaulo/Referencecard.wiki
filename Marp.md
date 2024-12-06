@@ -49,6 +49,9 @@ font-family: 'Open Sans Light', sans-serif;
 font-family: 'Open Sans Condensed', sans-serif;                                          
 ```
 
+## DOIS SLIDES COM LEGENDA
+
+
 
 
 ## SLIDES TRANSITIONS
