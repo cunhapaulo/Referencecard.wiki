@@ -51,7 +51,36 @@ font-family: 'Open Sans Condensed', sans-serif;
 
 ## DOIS SLIDES COM LEGENDA
 
+![image](https://github.com/user-attachments/assets/6700b308-5adb-40a0-b8b4-1c8a873045b8)
 
+```markdown
+
+<!-- _footer: "" -->
+
+<center>
+<div class="columns">
+<div>
+
+![h:570 drop-shadow:0,5px,10px,rgba(0,0,0,.4) ](./img/italia_etnica.png) 
+
+<figcaption>
+<b>Figura 1</b>: Grupos étnicos da Itália em 400 a.C.
+</figcaption>
+
+</div>
+<div>
+
+![h:570 drop-shadow:0,5px,10px,rgba(0,0,0,.4)](./img/mapa_italia-1494.webp)
+
+<figcaption>
+<b>Figura 2</b>: Itália em 1494.
+</figcaption>
+
+</div>
+</div>
+
+</center>
+```
 
 
 ## SLIDES TRANSITIONS
