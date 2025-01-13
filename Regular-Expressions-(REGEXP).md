@@ -2,10 +2,9 @@
 
 ### Como substituir texto no VS Code usando regexp:
 
-| Descrição | Pesquisar por   | Substituir por  | Explicação |
-| --------- | :-------------: | :-------------: | ---------- |
-| Trocar aspas ASCII pelas aspas do LaTeX | "([^"]*)" | ``$1'' | ([^"]*): Captura qualquer sequência de caracteres que não sejam aspas duplas.|
-
+| Descrição                               | Pesquisar por | Substituir por | Explicação                                                                     |
+| --------------------------------------- | :-----------: | :------------: | ------------------------------------------------------------------------------ |
+| Trocar aspas ASCII pelas aspas do LaTeX |  "([^"]\*)"   |     ``$1''     | ([^"]\*): Captura qualquer sequência de caracteres que não sejam aspas duplas. |
 
 # Python
 
@@ -62,22 +61,21 @@ if __name__ == "__main__":
 
 ## Modelos de Expressões Regulares
 
-|        Item         |               REGEXP               |                     Exemplo(s)                      |                            Parte(s)                            |
-| :-----------------: | :--------------------------------: | :-------------------------------------------------: | :------------------------------------------------------------: |
-| Endereço de e-mail  | `([\w\-.]+)@([\w\-]+\.\w+\.?\w*)`  |             `paulo.cunha.doc@gmail.com`             |               `(paulo.cunha.doc)`, `(gmail.com)`               |
-|   CEP brasileiro    |   `(\d{2})[.]*(\d{3})-(\d{3}\b)`   |             `66050-520` ou `66.050-520`             |           `(66050)`, `(520)` ou `(66.050)`, `(520)`            |
-| Telefone brasileiro | `([\(\d{2}\)]*) (\d{5})-(\d{4}\b)` |          `(91) 98113-5678` ou `98113-5678`          | `((91))`, `(98113)`, `(5678)` ou `(empty)` `(98113)`, `(5678)` |
-|   Data dd/mm/yyyy   |    `\d{1,2}\/\d{1,2}\/\d{2,4}`     |                    `31/12/2023`                     |                          `31/12/2023`                          |
-|   Data dd/mm/yyyy   | `(\d{1,2})\/(\d{1,2})\/(\d{2,4})`  |                    `31/12/2023`                     |                    `(31)`, `(12)`, `(2023)`                    |
+|        Item         |                          REGEXP                           |                     Exemplo(s)                      |                            Parte(s)                            |
+| :-----------------: | :-------------------------------------------------------: | :-------------------------------------------------: | :------------------------------------------------------------: |
+| Endereço de e-mail  |             `([\w\-.]+)@([\w\-]+\.\w+\.?\w*)`             |             `paulo.cunha.doc@gmail.com`             |               `(paulo.cunha.doc)`, `(gmail.com)`               |
+|   CEP brasileiro    |              `(\d{2})[.]*(\d{3})-(\d{3}\b)`               |             `66050-520` ou `66.050-520`             |           `(66050)`, `(520)` ou `(66.050)`, `(520)`            |
+| Telefone brasileiro |            `([\(\d{2}\)]*) (\d{5})-(\d{4}\b)`             |          `(91) 98113-5678` ou `98113-5678`          | `((91))`, `(98113)`, `(5678)` ou `(empty)` `(98113)`, `(5678)` |
+|   Data dd/mm/yyyy   |                `\d{1,2}\/\d{1,2}\/\d{2,4}`                |                    `31/12/2023`                     |                          `31/12/2023`                          |
+|   Data dd/mm/yyyy   |             `(\d{1,2})\/(\d{1,2})\/(\d{2,4})`             |                    `31/12/2023`                     |                    `(31)`, `(12)`, `(2023)`                    |
 |   Data yyyy-mm-dd   | `(\d{4})-(0[1-9] or 1[0-2])-(0[1-9] or 12[0-9] or 3[01])` |                    `2023-12-31`                     |                    `(2023)`, `(12)`, `(31)`                    |
-| Números Americanos  |  `^-?\d+(,\d+)*(\.\d+(e\d+)?)?$`   | `3.14529`, `-255.34`, `1.9e10`, `123,340.00`, `128` |                                                                |
-|   Funções Python    |       `def\s+(\w+)\((.*)\):`       |   `def transverse_check(directory, pattern="*"):`   |                                                                |
-|  Funções Python 2   |      `def\s+(_*\w*)\((.*)\)`       |                                                     |                                                                |
-|        URIs         |  `^(\w+)://([\w\-\.]+)(:(\d+))?`   |                    figure below                     |                          figure below                          |
-
+| Números Americanos  |              `^-?\d+(,\d+)*(\.\d+(e\d+)?)?$`              | `3.14529`, `-255.34`, `1.9e10`, `123,340.00`, `128` |                                                                |
+|   Funções Python    |                  `def\s+(\w+)\((.*)\):`                   |   `def transverse_check(directory, pattern="*"):`   |                                                                |
+|  Funções Python 2   |                  `def\s+(_*\w*)\((.*)\)`                  |                                                     |                                                                |
+|        URIs         |              `^(\w+)://([\w\-\.]+)(:(\d+))?`              |                    figure below                     |                          figure below                          |
+|  expressões 'str'   |                        '[\w+\s*]+'                        |                       'text'                        |                         '([\w+\s*]+)'                          |
 
 ![URI´s reached by regexp above](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/498f777b-1ce4-411e-9d8e-3516300abdbc)
-
 
 ## Lookarounds
 
