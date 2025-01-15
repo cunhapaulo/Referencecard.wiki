@@ -1,11 +1,13 @@
 ## Counterpart to LATEX:
 
-| LaTeX            | Typst      |
-|:----------------:|:----------:|
-|`\vfill`          | `#v(1fr)`  |
-|`\section*{...}`  | `#heading(numbering: none)[somehting]` |
-|                  | `#let nonumhead = heading.with(numbering: none)` |
+|      LaTeX       |                            Typst                             |
+| :--------------: | :----------------------------------------------------------: |
+|     `\vfill`     |                          `#v(1fr)`                           |
+| `\section*{...}` |            `#heading(numbering: none)[somehting]`            |
+|                  |       `#let nonumhead = heading.with(numbering: none)`       |
 |                  | ` #let nonumhead(..args) = heading(numbering: none, ..args)` |
+| `\onehalfspace`  |             `set par(leading: 1.55em - 0.65em)`              |
+|  `\simplespace`  |                  `#set par(leading: 0.5em)`                  |
 
 ## MEDIDAS
 
@@ -23,10 +25,10 @@ Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/38cd962b-5c6d-482d-b048-f410241a2660)
 
-
 ## FIGURAS
 
 ### Inserir uma figura com legenda
+
 ```typst
 #figure(
   image("finish.jpg", width: 70%),
@@ -69,8 +71,6 @@ Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c566266d-0693-4b26-ab51-7134d0be6008)
 
-
-
 ## CABEÇALHO DE PÁGINA
 
 ```typst
@@ -91,7 +91,7 @@ Resultado:
 #lorem(600)
 ```
 
-Resultado: 
+Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/acf84dba-e10f-49b7-ba1c-199696fb7687)
 
