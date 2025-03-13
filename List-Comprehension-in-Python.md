@@ -1,4 +1,3 @@
-# List Comprehension in Python
 
 ### **Sintaxe Básica**
 ```python
