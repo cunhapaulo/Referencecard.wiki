@@ -3,7 +3,10 @@ My `Marpstyle` Github repository
 - [Marpstyle](https://github.com/cunhapaulo/marpstyle)
 ## Backgound Colors
 
-1. background-color: #f3f1ec; - used in Hume.
+| Element |  Code  |  Use    |
+|:--------| :----: | :------ |
+| background-color: | #f3f1ec; | Used in Hume.  |
+| background-color: | #7389c4; | Used in Orwell.|
 
 ## Fonts
 
