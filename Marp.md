@@ -6,7 +6,7 @@ My `Marpstyle` Github repository
 | Element |  Code  |  Use    |
 |:--------| :----: | :------ |
 | background-color: | #f3f1ec; | Used in Hume.  |
-| background-color: | #7389c4; | Used in Orwell.|
+| background-color: | #7389c4; | Used in Orwell transition.|
 
 ## Fonts
 
