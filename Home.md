@@ -1,6 +1,3 @@
-Welcome to my _Reference Card_ page.
-
-
 # Fonts \& Colors
 - [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts)
 
