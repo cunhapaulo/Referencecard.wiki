@@ -6,12 +6,12 @@ My `Marpstyle` Github repository
 
 ## Backgound Colors
 
-| Element |  Code  |  Use    | Shade |
-|:--------| :----: | :------ |:-----:|
-| background-color: | #f3f1ec; | Used in Hume.  ||
-| background-color: | #7389c4; | Used in Orwell TRANSITION.||
-| background-color: | #8aa1e2; | Used in Orwell CITE.|`blue`|
-| background-color: | #b8c2f9; | Used in Orwell BIBLIO.|`blue`|
+| Element           |   Code   | Use                        | Shade  |
+| :---------------- | :------: | :------------------------- | :----: |
+| background-color: | #f3f1ec; | Used in Hume.              |        |
+| background-color: | #7389c4; | Used in Orwell TRANSITION. | `blue` |
+| background-color: | #8aa1e2; | Used in Orwell CITE.       | `blue` |
+| background-color: | #b8c2f9; | Used in Orwell BIBLIO.     | `blue` |
 
 
 
@@ -218,33 +218,33 @@ Filters can use in the inline image and [the advanced backgrounds](https://marpi
 
 
 
-Markdown | w/ arguments
--- | --
-`![blur]()` | `![blur:3px]()`
-`![brightness]()` | `![brightness:1.3]()`
-`![contrast]()` | `![contrast:120%]()`
-`![drop-shadow]()` | `![drop-shadow:0,5px,10px,rgba(0,0,0,.4)]()`
-`![grayscale]()` | `![grayscale:1]()`
-`![hue-rotate]()` | `![hue-rotate:180deg]()`
-`![invert]()` | `![invert:100%]()`
-`![opacity]()` | `![opacity:.5]()`
-`![saturate]()` | `![saturate:1.2]()`
-`![sepia]()` | `![sepia:1.0]()`
+| Markdown           | w/ arguments                                 |
+| ------------------ | -------------------------------------------- |
+| `![blur]()`        | `![blur:3px]()`                              |
+| `![brightness]()`  | `![brightness:1.3]()`                        |
+| `![contrast]()`    | `![contrast:120%]()`                         |
+| `![drop-shadow]()` | `![drop-shadow:0,5px,10px,rgba(0,0,0,.4)]()` |
+| `![grayscale]()`   | `![grayscale:1]()`                           |
+| `![hue-rotate]()`  | `![hue-rotate:180deg]()`                     |
+| `![invert]()`      | `![invert:100%]()`                           |
+| `![opacity]()`     | `![opacity:.5]()`                            |
+| `![saturate]()`    | `![saturate:1.2]()`                          |
+| `![sepia]()`       | `![sepia:1.0]()`                             |
 
 ## Local Directives
 
-Name | Description
---: | --
-`paginate `| Show page number on the slide if you set true.
-`header `| Specify the content of slide header.
-`footer` | Specify the content of slide footer.
-`class `| Specify HTML class of slide’s <section> element.
-`backgroundColor` | Setting background-color style of slide.
-`backgroundImage` | Setting background-image style of slide.
-`backgroundPosition` | Setting background-position style of slide.
-`backgroundRepeat` | Setting background-repeat style of slide.
-`backgroundSize` | Setting background-size style of slide.
-`color` | Setting color style of slide.
+|                 Name | Description                                      |
+| -------------------: | ------------------------------------------------ |
+|          `paginate ` | Show page number on the slide if you set true.   |
+|            `header ` | Specify the content of slide header.             |
+|             `footer` | Specify the content of slide footer.             |
+|             `class ` | Specify HTML class of slide’s <section> element. |
+|    `backgroundColor` | Setting background-color style of slide.         |
+|    `backgroundImage` | Setting background-image style of slide.         |
+| `backgroundPosition` | Setting background-position style of slide.      |
+|   `backgroundRepeat` | Setting background-repeat style of slide.        |
+|     `backgroundSize` | Setting background-size style of slide.          |
+|              `color` | Setting color style of slide.                    |
 
 
 ## Directives
@@ -263,13 +263,13 @@ Stretch text across the line.
 ```
 
 
-Keyword | Description | Example
---: | -- | :--
-`cover` | Scale image to fill the slide. (Default) | `![bg cover](image.jpg)`
-`contain` | Scale image to fit the slide. | `![bg contain](image.jpg)`
-`fit` | Alias to contain, compatible with Deckset. | `![bg fit](image.jpg)`
-`auto` | Not scale image, and use the original size. | `![bg auto](image.jpg)`
-`x%` | Specify the scaling factor by percentage value. | `![bg 150%](image.jpg)`
+|   Keyword | Description                                     | Example                    |
+| --------: | ----------------------------------------------- | :------------------------- |
+|   `cover` | Scale image to fill the slide. (Default)        | `![bg cover](image.jpg)`   |
+| `contain` | Scale image to fit the slide.                   | `![bg contain](image.jpg)` |
+|     `fit` | Alias to contain, compatible with Deckset.      | `![bg fit](image.jpg)`     |
+|    `auto` | Not scale image, and use the original size.     | `![bg auto](image.jpg)`    |
+|      `x%` | Specify the scaling factor by percentage value. | `![bg 150%](image.jpg)`    |
 
 
 ```markdown
