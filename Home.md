@@ -1,44 +1,51 @@
 Welcome to my _Reference Card_ page.
 
 
-
-### C++ Programming:
-- [C++](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
-
-### CSS (Cascade Style Sheet):
-- [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
-
-### CSS:
-- [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
-
-### Fonts and Colors:
+# 1. Fonts and Colors:
 - [Fonts](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts)
 
-### Greek Alphabet:
-- [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
 
-### LaTeX and company:
+
+# 2. Programming
+
+### 2.1 Regular Expressions (REGEXP)
+- [Expressões Regulares](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
+
+### 2.2 C++ Programming:
+- [C++](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
+
+### 2.3 Python Programming:
+- [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
+- [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
+
+
+
+
+# 3. HTML, CSS
+
+### 3.1 CSS (Cascade Style Sheet):
+- [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
+- [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
+
+# 4. Document Typesetting
+
+### 4.1 MARP (Markdown slides):
+- [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
+
+### 4.2 LaTeX and company:
 - [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
 - [Beamer](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-Beamer-(slides))
 - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 
-### MARP (Markdown slides):
-- [Marp (slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
-
-### PANDOC:
-- [Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
-
-### Python Programming:
-- [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
-- [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
-
-### Regular Expressions (REGEXP)
-- [Expressões Regulares](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
-
-### Typst:
+### 4.3 Typst:
 - [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 
-Hope you enjoy! <br> Paulo Cunha - July, 2022.
+### 4.4 PANDOC:
+- [Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
 
-Updated in (september.2024)
+
+
+
+# 5. Greek Alphabet:
+- [Greek](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
