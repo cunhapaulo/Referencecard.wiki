@@ -11,7 +11,7 @@ Welcome to my _Reference Card_ page.
 ### CSS:
 - [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
 
-### Fonts:
+### Fonts and Colors:
 - [Fonts](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts)
 
 ### Greek Alphabet:
