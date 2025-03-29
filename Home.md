@@ -1,5 +1,5 @@
-# Fonts \& Colors
-- [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki#fonts--colors)
+# Fonts and Colors
+- [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/fonts--colors)
 
 # Document Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
