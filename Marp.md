@@ -10,8 +10,9 @@ My `Marpstyle` Github repository
 |:--------| :----: | :------ |:-----:|
 | background-color: | #f3f1ec; | Used in Hume.  ||
 | background-color: | #7389c4; | Used in Orwell TRANSITION.||
+| background-color: | #8aa1e2; | Used in Orwell CITE.|`blue`|
 | background-color: | #b8c2f9; | Used in Orwell BIBLIO.|`blue`|
-| background-color: | #8aa1e2; | Used in Orwell BIBLIO.|`blue`|
+
 
 
 
