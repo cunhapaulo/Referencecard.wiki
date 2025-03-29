@@ -20,6 +20,9 @@ Welcome to my _Reference Card_ page.
 - Python Programming:
   - [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
   - [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
+  - [Python ‐ Functional Programming 1](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-1)
+  - [Python ‐ Functional Programming 2](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-2)
+  - [Python ‐ List Comprehension](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-List-Comprehension)
 
 
 # CSS  (Cascading Style Sheet)
