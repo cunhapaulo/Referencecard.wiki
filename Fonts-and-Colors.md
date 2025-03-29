@@ -1,5 +1,3 @@
-# Fonts and Colors
-
 ## Backgound Colors
 
 | Element           |   Code   | Use                        | Shade  |
