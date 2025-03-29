@@ -1,125 +1,7 @@
 # Important Notes for Development
 
-My `Marpstyle` Github repository
+## My `Marpstyle` Github repository
 - [Marpstyle](https://github.com/cunhapaulo/marpstyle)
-
-
-## DOIS SLIDES COM LEGENDA
-
-![image](https://github.com/user-attachments/assets/5c2930e3-e2c0-48f0-a8ac-1ca56119eaa3)
-
-
-```markdown
-
-<!-- _footer: "" -->
-
-<center>
-<div class="columns">
-<div>
-
-![h:570 drop-shadow:0,5px,10px,rgba(0,0,0,.4) ](./img/italia_etnica.png) 
-
-<figcaption>
-<b>Figura 1</b>: Grupos étnicos da Itália em 400 a.C.
-</figcaption>
-
-</div>
-<div>
-
-![h:570 drop-shadow:0,5px,10px,rgba(0,0,0,.4)](./img/mapa_italia-1494.webp)
-
-<figcaption>
-<b>Figura 2</b>: Itália em 1494.
-</figcaption>
-
-</div>
-</div>
-
-</center>
-```
-
-
-## SLIDES TRANSITIONS
-
-###  Example presentation with transitions
-
-[Example slide](https://cunhapaulo.github.io/marp/transitions.html)
-
-How to use transitions in slides:
-
-![](https://user-images.githubusercontent.com/3993388/171993952-8c9c896b-27fc-41ba-91dd-8eb1463eda48.gif)
-
-### Template
-`<!-- transition: cover -->`
-
-```markdown
----
-transition: fade
----
-
-# Fade transition
-
----
-
-<!-- transition: cover -->
-
-Changed the kind of transition to `cover`.
-
----
-
-<!-- _transition: none -->
-
-Disabled transition for this slide.
-
----
-
-Got back cover transition.
-```
-
-### Buit-in types of transitions
-
-- `clockwise`
-- `counterclockwise`
-- `cover`
-- `coverflow`
-- `cube`
-- `cylinder`
-- `diamond`
-- `drop`
-- `explode`
-- `fade`
-- `fade-out`
-- `fall`
-- `flip`
-- `glow`
-- `implode`
-- `in-out`
-- `iris-in`
-- `iris-out`
-- `melt`
-- `overlap`
-- `pivot`
-- `pull`
-- `push`
-- `reveal`
-- `rotate`
-- `slide`
-- `star`
-- `swap`
-- `swipe`
-- `swoosh`
-- `wipe`
-- `wiper`
-- `zoom`
-
-
-### Custom transitions
-[How to make custom transitions](https://marp.app/blog/how-to-make-custom-transition)
-
-### All transition effects
-[All Transition effects](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
-
-[Slides showcase](https://marp-cli-page-transitions.glitch.me/)
 
 ## Font Embeding
 Read this page to gain some insight on how to embed fonts in a site ou presentation:
@@ -278,3 +160,120 @@ Hello, world!
 </div>
 
 ```
+
+## DOIS SLIDES COM LEGENDA
+
+![image](https://github.com/user-attachments/assets/5c2930e3-e2c0-48f0-a8ac-1ca56119eaa3)
+
+
+```markdown
+
+<!-- _footer: "" -->
+
+<center>
+<div class="columns">
+<div>
+
+![h:570 drop-shadow:0,5px,10px,rgba(0,0,0,.4) ](./img/italia_etnica.png) 
+
+<figcaption>
+<b>Figura 1</b>: Grupos étnicos da Itália em 400 a.C.
+</figcaption>
+
+</div>
+<div>
+
+![h:570 drop-shadow:0,5px,10px,rgba(0,0,0,.4)](./img/mapa_italia-1494.webp)
+
+<figcaption>
+<b>Figura 2</b>: Itália em 1494.
+</figcaption>
+
+</div>
+</div>
+
+</center>
+```
+
+
+## SLIDES TRANSITIONS
+
+###  Example presentation with transitions
+
+[Example slide](https://cunhapaulo.github.io/marp/transitions.html)
+
+How to use transitions in slides:
+
+![](https://user-images.githubusercontent.com/3993388/171993952-8c9c896b-27fc-41ba-91dd-8eb1463eda48.gif)
+
+### Template
+`<!-- transition: cover -->`
+
+```markdown
+---
+transition: fade
+---
+
+# Fade transition
+
+---
+
+<!-- transition: cover -->
+
+Changed the kind of transition to `cover`.
+
+---
+
+<!-- _transition: none -->
+
+Disabled transition for this slide.
+
+---
+
+Got back cover transition.
+```
+
+### Buit-in types of transitions
+
+- `clockwise`
+- `counterclockwise`
+- `cover`
+- `coverflow`
+- `cube`
+- `cylinder`
+- `diamond`
+- `drop`
+- `explode`
+- `fade`
+- `fade-out`
+- `fall`
+- `flip`
+- `glow`
+- `implode`
+- `in-out`
+- `iris-in`
+- `iris-out`
+- `melt`
+- `overlap`
+- `pivot`
+- `pull`
+- `push`
+- `reveal`
+- `rotate`
+- `slide`
+- `star`
+- `swap`
+- `swipe`
+- `swoosh`
+- `wipe`
+- `wiper`
+- `zoom`
+
+
+### Custom transitions
+[How to make custom transitions](https://marp.app/blog/how-to-make-custom-transition)
+
+### All transition effects
+[All Transition effects](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
+
+[Slides showcase](https://marp-cli-page-transitions.glitch.me/)
