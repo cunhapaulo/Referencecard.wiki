@@ -1,5 +1,17 @@
 ## Counterpart to LATEX:
 
+### Citation:
+
+```typst
+#cite(<Mounk2019>, form: "normal", supplement: "p.57");
+@Mounk2019[p. 47];
+```
+
+| Typst                                                     | Result                                                                                    |
+| --------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `#cite(<Mounk2019>, form: "normal", supplement: "p.57");` | ![image](https://github.com/user-attachments/assets/89275346-1f94-4ccc-9520-b2cb72ba4ab5) |
+| `@Mounk2019[p. 47]`                                       | ![image](https://github.com/user-attachments/assets/2530ef24-21b5-48d3-9506-6281cbfcccd5) |
+
 |      LaTeX       |                            Typst                             |
 | :--------------: | :----------------------------------------------------------: |
 |     `\vfill`     |                          `#v(1fr)`                           |
