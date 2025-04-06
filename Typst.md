@@ -1,3 +1,16 @@
+## Lists with letters
+
+```typst
+
+#set enum(numbering: "a)")
+
++ A vulnerabilidade das instituições democráticas aos ataques digitais, [...]
++ A lógica algorítmica das plataformas, que favorece conteúdos polarizadores, [...]
++ A concentração de poder nas mãos de um número reduzido de corporações tecnológicas globais, [...]
+
+```
+![image](https://github.com/user-attachments/assets/90164fcb-9474-4650-bf83-a59ade61d989)
+
 ## Citation:
 
 ```typst
