@@ -63,5 +63,3 @@ Ademais, a aplicação de padrões de projeto também remete à noção de *form
 - Gamma, E., Helm, R., Johnson, R., & Vlissides, J. (1994). *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley.
 - Alexander, C. (1977). *A Pattern Language: Towns, Buildings, Construction*. Oxford University Press.
 - Freeman, E., Freeman, E., Sierra, K., & Bates, B. (2004). *Head First Design Patterns*. O'Reilly.
-
-Se desejar, posso aprofundar a explicação sobre algum padrão específico ou exemplificar sua implementação em determinada linguagem.
