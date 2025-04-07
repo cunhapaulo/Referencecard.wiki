@@ -1,6 +1,10 @@
 Categories (structural and behavioural purpose)
 ---
 
+## One good reference
+- [Brandon Rhodes evolving guide to design patterns.](https://python-patterns.guide/)
+- [Python programming language](https://www.python.org/)
+
 ### **1. Creational Patterns**  
 They focus on the object instantiation process, abstracting the creation process to make it more flexible and independent of the concrete application of the classes.
 
