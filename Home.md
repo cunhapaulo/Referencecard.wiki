@@ -13,6 +13,7 @@
 
 # Programming
 - [Regular Expressions (REGEXP)](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
+- [Design Patterns (Python)](https://github.com/cunhapaulo/ReferenceCard/wiki/Design-Patterns-%E2%80%90-Introduction)
 - [C++ Programming](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
 - Python Programming:
   - [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
