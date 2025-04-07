@@ -1,5 +1,3 @@
-## Factory
-
 ### 1. Product (Abstract)
 
 ```Python
