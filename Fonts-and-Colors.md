@@ -7,7 +7,7 @@
 | background-color: | #8aa1e2; | Used in Orwell CITE.       | `blue` |
 | background-color: | #b8c2f9; | Used in Orwell BIBLIO.     | `blue` |
 | background-color: | #bbc7e7; | Used in Copernicus slides  | `blue` |
-| background-color: | #d8e2ec; | Used in Schiller site      | `blue` |
+| background-color: | #d8e2ec; | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/)      | `blue` |
 
 
 ## Fonts
