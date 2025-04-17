@@ -3,6 +3,7 @@
 | Element           |   Code   | Use                        | Shade  |
 | :---------------- | :------: | :------------------------- | :----: |
 | background-color: | #f3f1ec; | Used in Hume.              |        |
+| background-color: | #f3f1ec; | Used in Oxford website.    | `gray` |
 | background-color: | #7389c4; | Used in Orwell TRANSITION. | `blue` |
 | background-color: | #8aa1e2; | Used in Orwell CITE.       | `blue` |
 | background-color: | #b8c2f9; | Used in Orwell BIBLIO.     | `blue` |
