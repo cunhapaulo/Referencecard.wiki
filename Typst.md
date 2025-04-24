@@ -1,11 +1,13 @@
 ## Some Important Functions
 
-[Typst Official Reference](https://typst.app/docs/reference/)
+Here you can find the official list of Typst functions: [Typst Official Reference](https://typst.app/docs/reference/)
 
-| Function | Description | Example |
+In Typst functions are called with the sign `#`.
+
+| Function Syntax | Description | Example |
 | :---: | :-------- | :-------- |
 | `#loren(50)` | Generates example text|![image](https://github.com/user-attachments/assets/e3dc4e81-1844-43ec-bff3-53dcba5370c3) |
-| `#link("https://typst.app/")[Typst]` | Link to something | |
+| `#link("https://typst.app/")[Typst]` | Link to something | https://typst.app/ |
 
 
 ## Lists with letters
