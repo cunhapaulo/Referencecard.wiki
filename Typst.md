@@ -1,4 +1,4 @@
-## Some Important Functions
+## Some Interesting Functions
 
 Here you can find the official list of Typst functions: [Typst Official Reference](https://typst.app/docs/reference/)
 
