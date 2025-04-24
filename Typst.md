@@ -1,3 +1,11 @@
+## Equivalent
+
+```typst
+  // The following syntaxes are equivalent
+  #let f = (name) => "Hello, " + name
+  #let f(name) = "Hello, " + name
+```
+
 ## Some Interesting Functions
 
 Here you can find the official list of Typst functions: [Typst Official Reference](https://typst.app/docs/reference/)
