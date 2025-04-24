@@ -6,6 +6,32 @@
   #let f(name) = "Hello, " + name
 ```
 
+# Functions
+
+```typst
+
+#let enfase(objeto, fill: color.yellow) = {
+  set text(style: "normal", weight: 600, fill: black)
+  // rect(emph(objeto), fill: color.linear-rgb(250, 220, 55, 90), stroke: none, radius: (left:5pt, right:5pt))
+
+  highlight(objeto,
+      stroke: fill,
+      radius: (left:5pt, right:5pt), 
+      fill: fill,
+      extent: 3pt
+    )
+}
+
+#show cite: set text(blue)
+// #show heading: set text(blue)
+
+#show "mídias sociais" : enfase("mídias sociais", fill: color.yellow.lighten(50%))
+#show "democracias liberais" : enfase("democracias liberais", fill: color.blue.lighten(80%))
+
+```
+
+
+
 ## Some Interesting Functions
 
 Here you can find the official list of Typst functions: [Typst Official Reference](https://typst.app/docs/reference/)
@@ -14,6 +40,7 @@ In Typst functions are called with the sign `#`.
 
 | Function Syntax | Description | Example |
 | :---: | :-------- | :-------- |
+| `#highlight[important]` | Highlights text with a background color | ![image](https://github.com/user-attachments/assets/b7bd570e-af06-438d-92b0-5ac192331863) |
 | `#loren(50)` | Generates example text|![image](https://github.com/user-attachments/assets/e3dc4e81-1844-43ec-bff3-53dcba5370c3) |
 | `#link("https://typst.app/")[Typst]` | Link to something | https://typst.app/ |
 | `#[This is a content type]` | Creates a `content` type object and takes you out of `code` sections | |
