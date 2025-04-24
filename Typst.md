@@ -6,7 +6,7 @@
   #let f(name) = "Hello, " + name
 ```
 
-# Functions
+## Functions
 
 ```typst
 
