@@ -1,3 +1,11 @@
+## Some Important Functions
+
+| Function | Description | Example |
+| :---: | :-------- | :-------- |
+| `#loren(50)` | Generates example text| |
+
+
+
 ## Lists with letters
 
 ```typst
@@ -33,7 +41,7 @@
 | `\onehalfspace`  |             `set par(leading: 1.55em - 0.65em)`              |
 |  `\simplespace`  |                  `#set par(leading: 0.5em)`                  |
 
-## MEDIDAS
+## Mesures
 
 ```typst
 #let thing(body) = style(styles => {
@@ -49,7 +57,7 @@ Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/38cd962b-5c6d-482d-b048-f410241a2660)
 
-## FIGURAS
+## Figures
 
 ### Inserir uma figura com legenda
 
@@ -65,7 +73,7 @@ Resultado:
 Resultado:
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2c434a5d-a481-4299-a636-1940c0cf3366)
 
-### Uma figura como tabela
+### Uma tabela
 
 ```typst
 #set text(10pt, style: "italic")
@@ -95,7 +103,7 @@ Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c566266d-0693-4b26-ab51-7134d0be6008)
 
-## CABEÇALHO DE PÁGINA
+## Cabeçalho da Página
 
 ```typst
 #set page(
