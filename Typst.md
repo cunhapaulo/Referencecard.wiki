@@ -1,3 +1,7 @@
+## Oficial Tutorial
+- <https://typst.app/docs/tutorial/>
+
+
 ## Equivalent
 
 ```typst
