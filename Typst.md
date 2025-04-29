@@ -100,6 +100,22 @@ Resultado:
 
 ## Figures
 
+```typst
+
+@tiger shows a tiger. Tigers
+are animals.
+
+#figure(
+  image("../tiger.jpg", width: 80%),
+  caption: [A tiger.],
+) <tiger>
+
+```
+### Resultado:
+
+![image](https://github.com/user-attachments/assets/67b55d33-be75-4c59-a1b9-9bf1a2c87996)
+
+
 ### Inserir uma figura com legenda
 
 ```typst
