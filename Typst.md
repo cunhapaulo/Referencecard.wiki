@@ -50,6 +50,7 @@ In Typst functions are called with the sign `#`.
 | `#loren(50)` | Generates example text|![image](https://github.com/user-attachments/assets/e3dc4e81-1844-43ec-bff3-53dcba5370c3) |
 | `#link("https://typst.app/")[Typst]` | Link to something | https://typst.app/ |
 | `#[This is a content type]` | Creates a `content` type object and takes you out of `code` sections | |
+| `#outline()` | Generates a table of contents (like LaTeX) | |
 | `#set ...` | Defines a rule for some other functions | `#set page(width: 15cm, margin: (left: 4cm, right: 4cm))` <br> `#set par(justify: true)` |
 
 
