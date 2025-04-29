@@ -127,6 +127,10 @@ are animals.
 )
 ```
 
+### Resultado:
+
+![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2c434a5d-a481-4299-a636-1940c0cf3366)
+
 ### Inserir um texto como figura
 
 ```typst
@@ -143,12 +147,6 @@ They told me to write a letter to you. Here it is:
 ### Resultado:
 
 ![image](https://github.com/user-attachments/assets/cd46ccd1-d996-4de2-869a-128b834c1196)
-
-
-
-### Resultado:
-
-![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2c434a5d-a481-4299-a636-1940c0cf3366)
 
 ## Tabela
 
