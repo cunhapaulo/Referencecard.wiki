@@ -1,5 +1,7 @@
 ## Oficial Tutorial
-- <https://typst.app/docs/tutorial/>
+- [Documentação Oficial](https://typst.app/docs)
+- [Tutorial Oficial](https://typst.app/docs/tutorial/)
+- [Reference](https://typst.app/docs/reference/)
 
 
 ## Equivalent
