@@ -94,7 +94,7 @@ In Typst functions are called with the sign `#`.
 #thing[Welcome]
 ```
 
-Resultado:
+### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/38cd962b-5c6d-482d-b048-f410241a2660)
 
@@ -127,7 +127,27 @@ are animals.
 )
 ```
 
-Resultado:
+### Inserir um texto como figura
+
+```typst
+
+They told me to write a letter to you. Here it is:
+
+#figure(
+  text(size: 5em)[I],
+  caption: [I'm cool, right?],
+) 
+
+```
+
+### Resultado:
+
+![image](https://github.com/user-attachments/assets/cd46ccd1-d996-4de2-869a-128b834c1196)
+
+
+
+### Resultado:
+
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2c434a5d-a481-4299-a636-1940c0cf3366)
 
 ## Tabela
@@ -156,7 +176,7 @@ Resultado:
 )
 ```
 
-Resultado:
+### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c566266d-0693-4b26-ab51-7134d0be6008)
 
@@ -180,7 +200,7 @@ Resultado:
 #lorem(600)
 ```
 
-Resultado:
+### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/acf84dba-e10f-49b7-ba1c-199696fb7687)
 
@@ -202,7 +222,7 @@ Resultado:
 )
 ```
 
-Resultado:
+### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/0eab1b27-5bd2-4182-a990-cc77f57b2376)
 
