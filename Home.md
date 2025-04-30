@@ -8,8 +8,8 @@
   - [Beamer](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-Beamer-(slides))
   - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
   - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
-- [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
+- [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 
 # Programming
 - [Regular Expressions (REGEXP)](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
