@@ -3,13 +3,13 @@
 
 # Document Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
-- LaTeX and company:
-  - [LaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
+- [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
+- [LaTeX + etc.](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
   - [Beamer](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-Beamer-(slides))
   - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
   - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
-- [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
+
 
 # Programming
 - [Regular Expressions (REGEXP)](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
