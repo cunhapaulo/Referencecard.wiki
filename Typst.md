@@ -36,7 +36,14 @@
 
 ```
 
+## Basic Page Styling
 
+| Command | Description |
+|:------ |-------------|
+| `#set page(paper: "a4, width: 15cm, margin: (left: 4cm, right: 4cm))` | Defines page characteristics. |
+| `#set heading(numbering: "1.1")` | Defines section enumeration style. |
+| `#set par(first-line-indent: 1.5cm, justify: true)` | Defines paragraph characteristics. |
+| `#outline()` | Generates a table of contents (like LaTeX) |
 
 ## Some Interesting Functions
 
@@ -45,12 +52,11 @@ Here you can find the official list of Typst functions: [Typst Official Referenc
 In Typst functions are called with the sign `#`.
 
 | Function Syntax | Description | Example |
-| :---: | :-------- | :-------- |
+| :--- | :-------- | :-------- |
 | `#highlight[important]` | Highlights text with a background color | ![image](https://github.com/user-attachments/assets/b7bd570e-af06-438d-92b0-5ac192331863) |
 | `#loren(50)` | Generates example text|![image](https://github.com/user-attachments/assets/e3dc4e81-1844-43ec-bff3-53dcba5370c3) |
 | `#link("https://typst.app/")[Typst]` | Link to something | https://typst.app/ |
 | `#[This is a content type]` | Creates a `content` type object and takes you out of `code` sections | |
-| `#outline()` | Generates a table of contents (like LaTeX) | |
 | `#set ...` | Defines a rule for some other functions | `#set page(width: 15cm, margin: (left: 4cm, right: 4cm))` <br> `#set par(justify: true)` |
 
 
