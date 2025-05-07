@@ -1,6 +1,7 @@
 
 # Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
+- [QUARTO (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Quarto)
 - [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 - [LaTeX + etc.](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
   - [Beamer](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-Beamer-(slides))
