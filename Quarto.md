@@ -19,5 +19,9 @@ Este é um exemplo de caixa de Nota em um documento gerado pelo Quatro.
 ```
 
 #### Exemplos:
-![image](https://github.com/user-attachments/assets/5fce7ad4-225f-4b92-9226-cc1b60fbfbff)
+
+| HTML |  PDF | 
+| :--: | :--: |
+| ![image](https://github.com/user-attachments/assets/b788b33f-541a-4fb8-9890-09683ca12c51) | ![image](https://github.com/user-attachments/assets/9b73b3d2-af59-4208-a4bf-516220f59e2d) |
+
 
