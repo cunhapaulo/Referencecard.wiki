@@ -1,7 +1,7 @@
 # Fonts and Colors
 - [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
 
-# Document Typesetting
+# Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [Typst (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 - [LaTeX + etc.](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
