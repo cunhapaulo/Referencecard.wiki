@@ -26,6 +26,8 @@ Este é um exemplo de caixa de Nota em um documento gerado pelo Quatro.
 
 ### Colunas
 
+### Exemplo 1:
+
 ```markdown
 ## setting the scene
 
@@ -54,3 +56,26 @@ Teach R as the authentic tool
 | ![image](https://github.com/user-attachments/assets/74156bfb-be58-4f80-a6da-e4d66fc4b4a0)|
 |---- |
 
+### Exemplo 2
+
+```markdown
+## tidyverse
+
+::: columns
+::: {.column width="80%"}
+-   meta R package that loads eight core packages when invoked and also bundles numerous other packages upon installation
+-   tidyverse packages share a design philosophy, common grammar, and data structures
+:::
+
+::: {.column width="20%"}
+![](images/tidyverse.png){fig-align="center"}
+:::
+:::
+
+![](images/data-science.png){fig-align="center"}
+```
+
+#### Resultado:
+
+| ![image](https://github.com/user-attachments/assets/0b29b7b6-ef31-4663-ae94-fe8caf24dfb9) |
+| ---- |
