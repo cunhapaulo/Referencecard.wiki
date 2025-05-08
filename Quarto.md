@@ -50,5 +50,7 @@ Teach R as the authentic tool
 ```
 
 #### Resultado:
-![image](https://github.com/user-attachments/assets/74156bfb-be58-4f80-a6da-e4d66fc4b4a0)
+
+| ![image](https://github.com/user-attachments/assets/74156bfb-be58-4f80-a6da-e4d66fc4b4a0)|
+|---- |
 
