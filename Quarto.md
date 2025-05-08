@@ -26,7 +26,8 @@ Este é um exemplo de caixa de Nota em um documento gerado pelo Quatro.
 
 ### Colunas
 
-### Exemplo 1:
+#### Exemplo 1:
+[Link para o código](https://github.com/mine-cetinkaya-rundel/tidyperspective/blob/main/talks/dagstat-2022.qmd)
 
 ```markdown
 ## setting the scene
@@ -52,11 +53,12 @@ Teach R as the authentic tool
 ```
 
 #### Resultado:
+[Link para os slides](https://mine-cetinkaya-rundel.github.io/tidyperspective/talks/dagstat-2022.html#/setting-the-scene)
 
 | ![image](https://github.com/user-attachments/assets/74156bfb-be58-4f80-a6da-e4d66fc4b4a0)|
 |---- |
 
-### Exemplo 2
+#### Exemplo 2
 
 ```markdown
 ## tidyverse
@@ -76,6 +78,7 @@ Teach R as the authentic tool
 ```
 
 #### Resultado:
+[Link para os slides](https://mine-cetinkaya-rundel.github.io/tidyperspective/talks/dagstat-2022.html#/tidyverse)
 
 | ![image](https://github.com/user-attachments/assets/0b29b7b6-ef31-4663-ae94-fe8caf24dfb9) |
 | ---- |
