@@ -59,6 +59,7 @@ Teach R as the authentic tool
 |---- |
 
 #### Exemplo 2
+[Link para o código](https://github.com/mine-cetinkaya-rundel/tidyperspective/blob/main/talks/dagstat-2022.qmd)
 
 ```markdown
 ## tidyverse
