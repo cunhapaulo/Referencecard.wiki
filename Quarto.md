@@ -58,7 +58,7 @@ Teach R as the authentic tool
 | ![image](https://github.com/user-attachments/assets/74156bfb-be58-4f80-a6da-e4d66fc4b4a0)|
 |---- |
 
-#### Exemplo 2
+#### Exemplo 2:
 [Link para o código](https://github.com/mine-cetinkaya-rundel/tidyperspective/blob/main/talks/dagstat-2022.qmd)
 
 ```markdown
@@ -83,3 +83,101 @@ Teach R as the authentic tool
 
 | ![image](https://github.com/user-attachments/assets/0b29b7b6-ef31-4663-ae94-fe8caf24dfb9) |
 | ---- |
+
+## Um Exemplo de arquivo `_quarto.yml` 
+
+```markdown
+
+project:
+  type: manuscript
+  output-dir: docs
+
+
+manuscript:
+  article: index.qmd
+
+
+execute:
+  freeze: true
+
+title       : "Filosofia Prática e Ceticismo Moral: Sobre Kant e Hume"
+subtitle    : "Mestrado em Filosofia - Projeto de Pesquisa de Mestrado"
+author      : "Paulo Roberto Martins Cunha"
+email       : "paulo.cunha@tjpa.jus.br"
+affiliation : "Tribunal de Justiça do Estado do Pará"
+# date        : 05.08.2025
+date        : last-modified
+date-format : long
+lang        : "pt-Br"
+subject     : "Filosofia Moral"
+keywords    : ["Kant", "Hume", "Filosofia Prática", "Ceticismo Moral"]
+
+footnotes-pretty  : true
+footer-left       : Projeto de Pesquisa
+header-right      : "Filosofia Prática e Ceticismo Moral: Sobre Kant e Hume"
+header-left       : "Mestrado em Filosofia"
+first-SECTION     : 1
+first-chapter     : 1
+number-sections   : true
+
+
+format:
+
+  eisvogel-pdf:
+    book              : true
+    titlepage         : true
+    toc               : true
+    number-sections   : true
+    block-heading     : false
+    toc-own-page      : true
+    link-citations    : true
+    colorlinks        : true
+    classoption       : twoside
+    caption-justification   : centering
+    cap-location      : bottom
+    fig-cap-location  : bottom
+    fig-align         : center
+    
+    # citeproc        : true
+    biblio-style      : author-year, ieee
+    csl               : "./abnt-ufrgs.csl"
+    bibliography      : "./references.bib"
+    # bibliography      : "C:/Users/paulo.cunha/OneDrive/__MARKDOWN/bibtex/library.bib"
+
+  
+  html:
+    
+    theme: 
+      # light : cosmo
+      light : zephyr
+      # light : cerulean
+      dark  : superhero
+      # dark  : darkly
+    
+    # citeproc        : true
+    biblio-style      : author-year, ieee
+    csl               : "./abnt-ufrgs.csl"
+    bibliography      : "./references.bib"
+    # bibliography      : "C:/Users/paulo.cunha/OneDrive/__MARKDOWN/bibtex/library.bib"
+
+    other-links:
+      - text: Das Bonner Kant-Korpus 
+        icon: archive
+        href: https://korpora.org/kant/
+
+      - text: Biblioteca Digital Perseus
+        icon: archive
+        href: https://www.perseus.tufts.edu/hopper/
+
+      - text: Friedrich Schillers Archiv
+        icon: book
+        href: https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/
+
+      - text: Plataforma Sucupira
+        icon: bookmark-star
+        href: https://sucupira-legado.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf 
+
+  docx: default
+
+
+```
