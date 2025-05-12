@@ -4,7 +4,8 @@
 
 | Element           |   Code   | Use                        | Shade  |
 | :---------------- | :------: | :------------------------- | :----: |
-| background-color: | #C9DAF8; | Aemelia - Canivalslides.   | `blue` |
+| background-color: | #ffb600; | Penguin Books              | `khaki`| 
+| background-color: | #C9DAF8; | Aemelia - Canivalslides.   | `blue` | 
 | background-color: | #A4C2F4; | Aemelia - Canivalslides.   | `blue` |
 | background-color: | #9FC5E8; | Aemelia - Canivalslides.   | `blue` | 
 | background-color: | #CFE2F3; | Aemelia - Canivalslides.   | `light blue` | 
