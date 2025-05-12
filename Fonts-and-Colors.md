@@ -4,6 +4,10 @@
 
 | Element           |   Code   | Use                        | Shade  |
 | :---------------- | :------: | :------------------------- | :----: |
+| background-color: | #C9DAF8; | Aemelia - Canivalslides.   | `blue` |
+| background-color: | #A4C2F4; | Aemelia - Canivalslides.   | `blue` |
+| background-color: | #9FC5E8; | Aemelia - Canivalslides.   | `blue` | 
+| background-color: | #CFE2F3; | Aemelia - Canivalslides.   | `light blue` | 
 | background-color: | #f3f1ec; | Used in Hume.              |        |
 | background-color: | #f3f1ec; | Used in Oxford website.    | `gray` |
 | background-color: | #7389c4; | Used in Orwell TRANSITION. | `blue` |
