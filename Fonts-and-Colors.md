@@ -88,3 +88,27 @@ font-family: 'Open Sans Condensed', sans-serif;
 |   `Fira Mono`   |        | Font used in VSCode | VSCode  |                   |
 | `Cascadia Mono` |        | Font used in Typst  |  Typst  |                   |
 
+### LaTeX Fonts
+
+```latex
+
+%-- [FONT SELECTION:] ----------------------------------------------------------------
+\usepackage[default]{sourcesanspro}
+%  \usepackage{amsmath}             %-- Times New Roman
+%  \usepackage{tgpagella}           %-- 
+%  \usepackage{palatino}            %-- Fonte cursiva de ótima aparência
+%  \usepackage{libertine}           %--
+%-------------------------------------------------------------------------------------
+%--  Best:
+%--        libertine, mathpazo, kpfonts, palatino,
+%--         mathptmx (from Times Roman)
+%--
+%--  Others:
+%--       stix, arial, tgpagella, newcent, bookman, 
+%--       fourier, fouriernc, avantgarde, chancery, 
+%--       helvet, ncs, times, beraserif, tgschola, 
+%--       cmbright, utopia
+%-- 
+%-------------------------------------------------------------------------------------
+
+```
