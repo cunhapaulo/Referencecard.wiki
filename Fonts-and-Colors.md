@@ -100,6 +100,7 @@ font-family: 'Open Sans Condensed', sans-serif;
 \usepackage{libertine}           %--
 %-------------------------------------------------------------------------------------
 %--  Best:
+%--        lmodern - Knuths original font
 %--        libertine, mathpazo, kpfonts, palatino,
 %--         mathptmx (from Times Roman)
 %--
