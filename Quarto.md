@@ -17,7 +17,8 @@ Inserir figuras com legenda e com tamanho bem definido.
 | `callout-important` | Importante (atenção) |
 | `callout-caution` | Cuidado (atenção) |
 | `callout-warning` | Aviso |
-Inserir uma caixa de Nota.
+
+#### Inserir uma caixa de Nota.
 
 ```markdown
 ::: {.callout-note}
