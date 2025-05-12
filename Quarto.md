@@ -10,6 +10,13 @@ Inserir figuras com legenda e com tamanho bem definido.
 
 ### Boxes
 
+| Tipo | Descrição |
+| :--- | :---- |
+| `callout-note`  |  Nota |
+| `callout-tip`   |  Dica |
+| `callout-important` | Importante (atenção) |
+| `callout-caution` | Cuidado (atenção) |
+| `callout-warning` | Aviso |
 Inserir uma caixa de Nota.
 
 ```markdown
