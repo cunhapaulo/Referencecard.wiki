@@ -1,6 +1,4 @@
-## Dicas
-
-### Figuras
+## Figuras
 
 Inserir figuras com legenda e com tamanho bem definido.
 
@@ -8,7 +6,7 @@ Inserir figuras com legenda e com tamanho bem definido.
 ![Exemplo de legenda para a  figura](./_assests/cover.jpg){height=200}
 ```
 
-### Boxes
+## Boxes
 
 | Tipo | Descrição |
 | :--- | :---- |
@@ -18,7 +16,7 @@ Inserir figuras com legenda e com tamanho bem definido.
 | `callout-caution` | Cuidado (atenção) |
 | `callout-warning` | Aviso |
 
-#### Inserir uma caixa de Nota.
+### Inserir uma `caixa de nota`:
 
 ```markdown
 ::: {.callout-note}
@@ -26,15 +24,16 @@ Este é um exemplo de caixa de Nota em um documento gerado pelo Quatro.
 :::
 ```
 
-#### Exemplos:
+### Exemplos:
 
 | HTML |  PDF | 
 | :--: | :--: |
 | ![image](https://github.com/user-attachments/assets/b788b33f-541a-4fb8-9890-09683ca12c51) | ![image](https://github.com/user-attachments/assets/9b73b3d2-af59-4208-a4bf-516220f59e2d) |
 
-### Colunas
 
-#### Exemplo 1:
+## Colunas
+
+### Exemplo 1:
 [Link para o código](https://github.com/mine-cetinkaya-rundel/tidyperspective/blob/main/talks/dagstat-2022.qmd)
 
 ```markdown
@@ -60,13 +59,13 @@ Teach R as the authentic tool
 
 ```
 
-#### Resultado:
+### Resultado:
 [Link para os slides](https://mine-cetinkaya-rundel.github.io/tidyperspective/talks/dagstat-2022.html#/setting-the-scene)
 
 | ![image](https://github.com/user-attachments/assets/74156bfb-be58-4f80-a6da-e4d66fc4b4a0)|
 |---- |
 
-#### Exemplo 2:
+### Exemplo 2:
 [Link para o código](https://github.com/mine-cetinkaya-rundel/tidyperspective/blob/main/talks/dagstat-2022.qmd)
 
 ```markdown
@@ -186,6 +185,5 @@ format:
         href: https://sucupira-legado.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf 
 
   docx: default
-
 
 ```
