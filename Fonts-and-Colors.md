@@ -2,23 +2,21 @@
 
 ### MARP Backgound Colors:
 
- <div style="width: 50px; height: 50px; background-color: #ffb600;"></div>
-
 | Use                                                                                                                               |     Shade     |    Code    | Color                                                                     |
 | :-------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :--------: | :------------------------------------------------------------------------ |
-| Penguin Books                                                                                                                     | `--khaki-800` | `#ffb600;` | <div style="width: 50px; height: 50px; background-color: #ffb600;"></div> |
-| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#C9DAF8;` | <div style="width: 50px; height: 50px; background-color: #C9DAF8;"></div> |
-| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#A4C2F4;` | <div style="width: 50px; height: 50px; background-color: #A4C2F4;"></div> |
-| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#9FC5E8;` | <div style="width: 50px; height: 50px; background-color: #9FC5E8;"></div> |
-| Aemelia - Canivalslides.                                                                                                          | `light blue`  | `#CFE2F3;` | <div style="width: 50px; height: 50px; background-color: #CFE2F3;"></div> |
-| Used in Hume.                                                                                                                     |               | `#f3f1ec;` | <div style="width: 50px; height: 50px; background-color: #f3f1ec;"></div> |
-| Used in Oxford website.                                                                                                           |    `gray`     | `#f3f1ec;` | <div style="width: 50px; height: 50px; background-color: #f3f1ec;"></div> |
-| Used in Orwell TRANSITION.                                                                                                        |    `blue`     | `#7389c4;` | <div style="width: 50px; height: 50px; background-color: #7389c4;"></div> |
-| Used in Orwell CITE.                                                                                                              |    `blue`     | `#8aa1e2;` | <div style="width: 50px; height: 50px; background-color: #8aa1e2;"></div> |
-| Used in Orwell BIBLIO.                                                                                                            |    `blue`     | `#b8c2f9;` | <div style="width: 50px; height: 50px; background-color: #b8c2f9;"></div> |
-| Used in Copernicus slides                                                                                                         |    `blue`     | `#bbc7e7;` | <div style="width: 50px; height: 50px; background-color: #bbc7e7;"></div> |
-| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 50px; background-color: #d8e2ec;"></div> |
-| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 50px; background-color: #ebf0fc;"></div> |
+| Penguin Books                                                                                                                     | `--khaki-800` | `#ffb600;` | <div style="width: 50px; height: 25px; background-color: #ffb600;"></div> |
+| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#C9DAF8;` | <div style="width: 50px; height: 25px; background-color: #C9DAF8;"></div> |
+| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#A4C2F4;` | <div style="width: 50px; height: 25px; background-color: #A4C2F4;"></div> |
+| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#9FC5E8;` | <div style="width: 50px; height: 25px; background-color: #9FC5E8;"></div> |
+| Aemelia - Canivalslides.                                                                                                          | `light blue`  | `#CFE2F3;` | <div style="width: 50px; height: 25px; background-color: #CFE2F3;"></div> |
+| Used in Hume.                                                                                                                     |               | `#f3f1ec;` | <div style="width: 50px; height: 25px; background-color: #f3f1ec;"></div> |
+| Used in Oxford website.                                                                                                           |    `gray`     | `#f3f1ec;` | <div style="width: 50px; height: 25px; background-color: #f3f1ec;"></div> |
+| Used in Orwell TRANSITION.                                                                                                        |    `blue`     | `#7389c4;` | <div style="width: 50px; height: 25px; background-color: #7389c4;"></div> |
+| Used in Orwell CITE.                                                                                                              |    `blue`     | `#8aa1e2;` | <div style="width: 50px; height: 25px; background-color: #8aa1e2;"></div> |
+| Used in Orwell BIBLIO.                                                                                                            |    `blue`     | `#b8c2f9;` | <div style="width: 50px; height: 25px; background-color: #b8c2f9;"></div> |
+| Used in Copernicus slides                                                                                                         |    `blue`     | `#bbc7e7;` | <div style="width: 50px; height: 25px; background-color: #bbc7e7;"></div> |
+| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 25px; background-color: #d8e2ec;"></div> |
+| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
 
 
 ## Fonts
