@@ -94,10 +94,10 @@ font-family: 'Open Sans Condensed', sans-serif;
 
 %-- [FONT SELECTION:] ----------------------------------------------------------------
 \usepackage[default]{sourcesanspro}
-%  \usepackage{amsmath}             %-- Times New Roman
-%  \usepackage{tgpagella}           %-- 
-%  \usepackage{palatino}            %-- Fonte cursiva de ótima aparência
-%  \usepackage{libertine}           %--
+\usepackage{amsmath}             %-- Times New Roman
+\usepackage{tgpagella}           %-- 
+\usepackage{palatino}            %-- Fonte cursiva de ótima aparência
+\usepackage{libertine}           %--
 %-------------------------------------------------------------------------------------
 %--  Best:
 %--        libertine, mathpazo, kpfonts, palatino,
