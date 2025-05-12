@@ -85,13 +85,14 @@ Teach R as the authentic tool
 ![](images/data-science.png){fig-align="center"}
 ```
 
-#### Resultado:
+### Resultado:
+
 [Link para os slides](https://mine-cetinkaya-rundel.github.io/tidyperspective/talks/dagstat-2022.html#/tidyverse)
 
 | ![image](https://github.com/user-attachments/assets/0b29b7b6-ef31-4663-ae94-fe8caf24dfb9) |
 | ---- |
 
-## Um Exemplo de arquivo `_quarto.yml` 
+### Um Exemplo de arquivo `_quarto.yml` 
 
 ```markdown
 
