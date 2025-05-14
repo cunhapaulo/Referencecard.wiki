@@ -1,12 +1,22 @@
-# Important Notes for Development
-
 ## My `Marpstyle` Github repository
 - [Marpstyle](https://github.com/cunhapaulo/marpstyle)
 
 ## Font Embeding
 Read this page to gain some insight on how to embed fonts in a site ou presentation:
+- [Embed Fonts](https://www.cdnfonts.com/oak-sans.font)
 
-[Embed Fonts](https://www.cdnfonts.com/oak-sans.font)
+Another example:
+
+```css
+@font-face {
+    font-family: 'Fira Sans';
+    font-style: normal;
+    font-weight: 300;
+    src: local('Fira Sans'), url('https://fonts.cdnfonts.com/s/15889/FiraSans-Light.woff') format('woff');
+}
+
+
+``` 
 
 ## Special example in GitHub.
 
