@@ -2,6 +2,26 @@
 
 - [W3 Color Study](https://www.w3schools.com/colors/default.asp)
 
+# Uma tag de formatação nova
+
+```html
+
+<style>
+  .texto-italico-amarelo {
+    font-style: italic;
+    color: yellow;
+  }
+</style>
+
+<p>Este texto não está estilizado. 
+   <span class="texto-italico-amarelo">
+      Este texto está em itálico e amarelo
+   </span> e este texto novamente não está estilizado.
+</p>
+
+```
+
+
 # Fonts provider in internet
 
 https://www.cdnfonts.com/oak-sans.font
