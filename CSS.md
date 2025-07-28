@@ -21,6 +21,39 @@
 
 ```
 
+## Outra forma, criando seletores:
+
+```html
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Exemplo de alteração de atributos da tag i</title>
+<style>
+  i {
+    font-style: normal; /* Remove o itálico */
+    color: green;      /* Define a cor do texto como verde */
+  }
+
+  i.destaque {
+    font-weight: bold; /* Deixa o texto em negrito */
+  }
+</style>
+</head>
+<body>
+
+  <p>Este é um texto normal.</p>
+  <i>Este texto está em itálico (padrão).</i>
+  <p>Este é outro texto normal.</p>
+  <i class="destaque">Este texto em itálico está em negrito.</i>
+  <p>Este é outro texto normal.</p>
+  <i>Este texto em itálico é verde.</i>
+
+</body>
+</html>
+
+```
+
 
 # Fonts provider in internet
 
