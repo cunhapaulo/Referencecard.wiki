@@ -18,7 +18,8 @@
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 25px; background-color: #d8e2ec;"></div> |
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
 
-![image](https://github.com/user-attachments/assets/3ff606e1-99d5-4caf-99d5-4ec03fb75b85)
+<img width="231" height="714" alt="image" src="https://github.com/user-attachments/assets/9694c062-9f49-4ae5-ab8e-8c54412581c7" />
+
 
 ## Fonts
 
