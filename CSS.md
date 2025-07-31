@@ -1,34 +1,63 @@
-# Colors in CSS
+# Cascading Style Sheets 
+
+## Colors
 
 - [W3 Color Study](https://www.w3schools.com/colors/default.asp)
 
-# Uma tag de formatação nova
+##  Programação em CSS
+
+### Alternativas para tag de imagem:
+
+- Código:
+
+```CSS
+
+img[alt~="center"] {
+    display: block;
+    margin: 0 auto;
+}
+
+```
+
+- Exemplo de uso:
+
+```md
+
+![center](https://www.... name.jpg)
+
+```
+
+### Nova tag de formatação de trecho `<span>`:
+
+- Código:
 
 ```html
-
 <style>
   .texto-italico-amarelo {
     font-style: italic;
     color: yellow;
   }
 </style>
+```
 
+- Exemplo de uso:
+
+```html
 <p>Este texto não está estilizado. 
+
    <span class="texto-italico-amarelo">
       Este texto está em itálico e amarelo
    </span> e este texto novamente não está estilizado.
-</p>
 
+</p>
 ```
 
-## Outra forma, criando seletores:
+### Outra forma, criando seletores:
 
-```html
+- Código:
 
-<!DOCTYPE html>
-<html>
-<head>
-<title>Exemplo de alteração de atributos da tag i</title>
+```css
+
 <style>
   i {
     font-style: normal; /* Remove o itálico */
@@ -39,27 +68,29 @@
     font-weight: bold; /* Deixa o texto em negrito */
   }
 </style>
-</head>
-<body>
+
+```
+- Exemplo de uso:
+
+```html
 
   <p>Este é um texto normal.</p>
   <i>Este texto está em itálico (padrão).</i>
   <p>Este é outro texto normal.</p>
+
   <i class="destaque">Este texto em itálico está em negrito.</i>
+
   <p>Este é outro texto normal.</p>
   <i>Este texto em itálico é verde.</i>
-
-</body>
-</html>
 
 ```
 
 
-# Fonts provider in internet
+## Fonts provider in internet
 
 https://www.cdnfonts.com/oak-sans.font
 
-## How-to embed fonts in a CSS file
+### How-to embed fonts in a CSS file
 
 1. Start by defining the `@font-face` rule and give it a name. Inside the rule, specify the `font-family` property with the desired name for your font.
 
