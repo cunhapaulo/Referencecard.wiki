@@ -1,5 +1,3 @@
-# Cascading Style Sheets 
-
 ## Colors
 
 - [W3 Color Study](https://www.w3schools.com/colors/default.asp)
