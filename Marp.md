@@ -1,5 +1,6 @@
 ## MARP Reference Homepage
 - [Marp Reference](https://marpit.marp.app/markdown)
+- [MarpX Reference](https://cunhapaulo.github.io/marpx/examples/howto.html#1)
 
 ## My `Marp` Themes and Styles at Github
 - [Marpstyle](https://github.com/cunhapaulo/marpstyle)
