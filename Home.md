@@ -1,5 +1,5 @@
 # Configs
-[VSCode](https://github.com/cunhapaulo/ReferenceCard/)
+[VSCode](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
 
 # Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
