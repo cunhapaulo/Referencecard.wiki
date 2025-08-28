@@ -116,12 +116,17 @@ Stretch text across the line.
 ```markdown
 ---
 
-<!-- _backgroundImage: "linear-gradient(to bottom, #000010, #00b8f3)" -->
+<!-- _backgroundImage: "linear-gradient(to right, #000010, #023dbbff)" -->
 
-### <!--fit--> :ok_hand:
+# <!-- fit --> Thank You!
 
 ---
 ```
+
+Resultado:
+
+<img width="960" height="527" alt="image" src="https://github.com/user-attachments/assets/793a33b9-cbc7-43fe-83b3-70a3fc229770" />
+
 
 ## Divisor de Slides
 
