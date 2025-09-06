@@ -1,4 +1,6 @@
 ## MARP Reference Homepage
+
+- [Emoji in Marp](https://github.com/markdown-it/markdown-it-emoji/blob/2.0.0/lib/data/full.json)
 - [Marp Reference](https://marpit.marp.app/markdown)
 - [MarpX Reference](https://cunhapaulo.github.io/marpx/examples/howto.html#1)
 
