@@ -7,51 +7,25 @@
   - [Regex Classes 101](https://regexlearn.com/learn/regex101)
 
 
-## Symbols
+## Symbols and Classes of Characters
 
-|   Symbol   | Use                               |
-| :--------: | :-------------------------------- |
-|    `.`     | any                               |
-|    `?`     | optional (0 or 1)                 |
-|    `^`     | not                               |
-| `[a-zA-Z]` | range of character                |
-|    `{}`    | repetition                        |
-|   `{n}`    | n-occurences                      |
-|  `{m,n}`   | from m to n occurences            |
-|  `{m,n}?`  | from m to n occurences, the least |
-|    `\`     | Escape character                  |
-|    `^`     | begin of string                   |
-|    `$`     | end of string                     |
-|    `()`    | capture group                     |
-|    `*`     | 0 or more                         |
-|    `+`     | 1 or more                         |
+|   Symbol   | Use                               |   item   | Description                                                                                                                              |
+| :--------: | :-------------------------------- | :------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
+|    `.`     | any                               |   `\b`   | matches empty string at word boundary (between \w and \W)                                                                                |
+|    `?`     | optional (0 or 1)                 |   `\d`   | **(digit)** Any numeric digit from 0 to 9.                                                                                               |
+|    `^`     | not                               |   `\s`   | **(whitespace: `[ \t\n\r\f\v]`)** - any space, tab, or newline character. (Think of this as matching “space” characters.)                |
+| `[a-zA-Z]` | range of character                |   `\w`   | **(alphanumeric: [0-9a-zA-Z_])** - any letter, numeric digit, or the underscore character. Think of this as matching “word” characters.) |
+|    `{}`    | repetition                        |   `\A`   | **(start of string)**                                                                                                                    |
+|   `{n}`    | n-occurences                      |   `\B`   | matches empty string NOT at word boundary                                                                                                |
+|  `{m,n}`   | from m to n occurences            |   `\D`   | **(non-digit)** - any character that is NOT a numeric digit from 0 to 9.                                                                 |
+|  `{m,n}?`  | from m to n occurences, the least |   `\S`   | **(non-whitespace)** - any character that is NOT a space, tab, or newline.                                                               |
+|    `\`     | Escape character                  |   `\W`   | **(non-alphanumeric)** - any character that is NOT a letter, numeric digit, or the underscore character.                                 |
+|    `^`     | begin of string                   |   `\Z`   | **(end of string)**                                                                                                                      |
+|    `$`     | end of string                     | `\g<id>` | matches a previously defined group                                                                                                       |
+|    `()`    | capture group                     |          |                                                                                                                                          |
+|    `*`     | 0 or more                         |          |                                                                                                                                          |
+|    `+`     | 1 or more                         |          |                                                                                                                                          |
 
-## Classes of Characters
-
-| Shorthand character class | Represents                                                                                            |
-| :-----------------------: | :---------------------------------------------------------------------------------------------------- |
-|           `\d`            | Any numeric digit from 0 to 9.                                                                        |
-|           `\D`            | Any character that is NOT a numeric digit from 0 to 9.                                                |
-|           `\w`            | Any letter, numeric digit, or the underscore character. Think of this as matching “word” characters.) |
-|           `\W`            | Any character that is NOT a letter, numeric digit, or the underscore character.                       |
-|           `\s`            | Any space, tab, or newline character. (Think of this as matching “space” characters.)                 |
-|           `\S`            | Any character that is NOT a space, tab, or newline.                                                   |
-
-## Special Sequences
-
-|   item   | Description                                               |
-| :------: | --------------------------------------------------------- |
-|   `\A`   | start of string                                           |
-|   `\b`   | matches empty string at word boundary (between \w and \W) |
-|   `\B`   | matches empty string NOT at word boundary                 |
-|   `\d`   | digit                                                     |
-|   `\D`   | non-digit                                                 |
-|   `\s`   | whitespace: `[ \t\n\r\f\v]`                               |
-|   `\S`   | non-whitespace                                            |
-|   `\w`   | alphanumeric: [0-9a-zA-Z_]                                |
-|   `\W`   | non-alphanumeric                                          |
-|   `\Z`   | end of string                                             |
-| `\g<id>` | matches a previously defined group                        |
 
 ## Lookarounds
 
