@@ -2,10 +2,10 @@
 
 ### Como substituir texto no VS Code usando regexp:
 
-| Descrição                                                                                |                    Pesquisar por                    | Substituir por | Explicação                                                                     |
-| ---------------------------------------------------------------------------------------- | :-------------------------------------------------: | :------------: | ------------------------------------------------------------------------------ |
-| Trocar aspas ASCII pelas aspas do LaTeX                                                  |                    `"([^"]\*)"`                     |   ` ``$1'' `   | ([^"]\*): Captura sequência de caracteres menos aspas duplas. |
-| Substituir <br> `1. Paulo Cunha (1969 - 2099)` <br> por <br> `1. Cunha, Paulo (1969 - 2099)` | `(\d+\.\s+)(\w+)\s+(\w+)\s+(\(\d{4}\s+-\s+\d{4}\))` |  `$1$3, $2 $4` |                                                                                |
+| Descrição                                                                                    |                    Pesquisar por                    | Substituir por | 
+| -------------------------------------------------------------------------------------------- | :-------------------------------------------------: | :------------: | 
+| Trocar aspas ASCII pelas aspas do LaTeX                                                      |                    `"([^"]\*)"`                     |   ` ``$1'' `   | 
+| Substituir <br> `1. N1 N2 (1969 - 2099)` <br> por <br> `1. N2, N1 (1969 - 2099)` | `(\d+\.\s+)(\w+)\s+(\w+)\s+(\(\d{4}\s+-\s+\d{4}\))` | `$1$3, $2 $4`  | 
 
 
 # Python
