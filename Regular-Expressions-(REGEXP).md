@@ -65,7 +65,9 @@
 |  expressões 'str'   |                        '[\w+\s*]+'                        |                       'text'                        |                         '([\w+\s*]+)'                          |
 
 ![URI´s reached by regexp above](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/498f777b-1ce4-411e-9d8e-3516300abdbc)
-<figcaption><b>Fig. 1</b> - Representação do item `^(\w+)://([\w\-\.]+)(:(\d+))?` na tabela acima.<figcaption>
+<center>
+<figcaption><b>Fig. 1</b> - Representação do item <code>^(\w+)://([\w\-\.]+)(:(\d+))?</code> na tabela acima.<figcaption>
+</center>
 
 
 ## Código Python para usar regexp:
