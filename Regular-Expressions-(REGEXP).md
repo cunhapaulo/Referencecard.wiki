@@ -9,7 +9,7 @@
 
 ## Symbols and Classes of Characters
 
-|   Symbol   | Use                               |   item   | Description                                                                                                                              |
+|   Symbol   | Use                               |   Symbol | Use                                                                                                                                   |
 | :--------: | :-------------------------------- | :------: | :--------------------------------------------------------------------------------------------------------------------------------------- |
 |    `.`     | any                               |   `\b`   | matches empty string at word boundary (between \w and \W)                                                                                |
 |    `?`     | optional (0 or 1)                 |   `\d`   | **(digit)** Any numeric digit from 0 to 9.                                                                                               |
