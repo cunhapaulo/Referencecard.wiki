@@ -58,8 +58,10 @@
 |  American Numbers  |              `^-?\d+(,\d+)*(\.\d+(e\d+)?)?$`              | `3.14529`, `-255.34`, `1.9e10`, `123,340.00`, `128` |                                                                |
 |  Python functions  |                  `def\s+(\w+)\((.*)\):`                   |   `def transverse_check(directory, pattern="*"):`   |                                                                |
 | Python functions 2 |                  `def\s+(_*\w*)\((.*)\)`                  |                                                     |                                                                |
-|        URIs        |              `^(\w+)://([\w\-\.]+)(:(\d+))?`              |                    figure below                     |                          figure below                          |
 | Expressions 'str'  |                        '[\w+\s*]+'                        |                       'text'                        |                         '([\w+\s*]+)'                          |
+|        URIs        |              `^(\w+)://([\w\-\.]+)(:(\d+))?`              |                    figure below                     |                          figure below                          |
+
+### URIs and URLs
 
 ![URI´s reached by regexp above](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/498f777b-1ce4-411e-9d8e-3516300abdbc)
 <center>
