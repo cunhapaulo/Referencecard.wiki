@@ -1,4 +1,10 @@
-# VS Code
+
+## Special sites on REGEXP:
+
+- [Site para testar `RegExp` para Phyton](https://pythex.org/)
+- [Regexone](https://regexone.com/)
+- [Regex Classes](https://regexlearn.com/)
+  - [Regex Classes 101](https://regexlearn.com/learn/regex101)
 
 
 ## Symbols
@@ -58,6 +64,8 @@
 
 
 
+## VS Code
+
 ### Como substituir texto no VS Code usando regexp:
 
 | Descrição                                                                                    |                    Pesquisar por                    | Substituir por | 
@@ -65,7 +73,8 @@
 | Trocar aspas ASCII pelas aspas do LaTeX                                                      |                    `"([^"]\*)"`                     |   ` ``$1'' `   | 
 | Substituir <br> `1. N1 N2 (1969 - 2099)` <br> por <br> `1. N2, N1 (1969 - 2099)` | `(\d+\.\s+)(\w+)\s+(\w+)\s+(\(\d{4}\s+-\s+\d{4}\))` | `$1$3, $2 $4`  | 
 
-## Modelos de Expressões Regulares
+## Exemplos de uso prático
+
 
 |        Item         |                          REGEXP                           |                     Exemplo(s)                      |                            Parte(s)                            |
 | :-----------------: | :-------------------------------------------------------: | :-------------------------------------------------: | :------------------------------------------------------------: |
@@ -84,15 +93,6 @@
 ![URI´s reached by regexp above](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/498f777b-1ce4-411e-9d8e-3516300abdbc)
 <figcaption><b>Fig. 1</b> - Representação do item `^(\w+)://([\w\-\.]+)(:(\d+))?` na tabela acima.<figcaption>
 
-
-# Python
-
-## Interesting sites about REGEXP:
-
-- [Site para testar `RegExp` para Phyton](https://pythex.org/)
-- [Regexone](https://regexone.com/)
-- [Regex Classes](https://regexlearn.com/)
-  - [Regex Classes 101](https://regexlearn.com/learn/regex101)
 
 ## Código Python para usar regexp:
 
@@ -137,3 +137,4 @@ if __name__ == "__main__":
 > CEP found: ('66.040-100', '66', '040', '100')
 > CEP found: ('66050-520', '66', '050', '520')
 ```
+
