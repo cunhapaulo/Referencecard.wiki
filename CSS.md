@@ -1,3 +1,31 @@
+## Imagem de fundo pela TAG
+
+```CSS
+
+section.chapter {
+  position: relative;
+  z-index: 1;
+  color: var(--marpx-theme-chapter-h1-font-color); /* Garante que o texto tenha cor */
+  background-color: #111622;
+
+}
+
+section.chapter::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://cunhapaulo.github.io/assets/pattern05.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.1; /* Aplica transparência apenas ao fundo */
+  z-index: -1; /* Coloca o fundo atrás do texto */
+}
+
+```
 ## Colors
 
 - [W3 Color Study](https://www.w3schools.com/colors/default.asp)
