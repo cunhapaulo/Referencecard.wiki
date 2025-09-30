@@ -4,6 +4,8 @@
 - [Tutorial Oficial](https://typst.app/docs/tutorial/)
 - [Reference](https://typst.app/docs/reference/)
 
+### Presentation in Typst
+- [Touying (excelente)](https://github.com/touying-typ/touying]
 
 ## Equivalent
 
