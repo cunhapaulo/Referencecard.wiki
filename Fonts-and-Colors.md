@@ -10,6 +10,7 @@
    - [Fonts for Websites](https://practicaltypography.com/websites.html)
 4. [About Jan Tschichicholt in Wikipedia](https://en.wikipedia.org/wiki/Jan_Tschichold)
 5. [The Elements of Typographic Style Applied to the Web](https://webtypography.net)
+6. [Google Fonts](https://m3.material.io/styles/typography/overview)
 
 
 
