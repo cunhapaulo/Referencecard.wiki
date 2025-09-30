@@ -7,7 +7,9 @@
 ### Presentation in Typst
 - [Touying (excelente)](https://github.com/touying-typ/touying]
 
-## Equivalent
+## Coding
+
+### Equivalent
 
 ```typst
   // The following syntaxes are equivalent
@@ -15,7 +17,7 @@
   #let f(name) = "Hello, " + name
 ```
 
-## Functions
+### Functions
 
 ```typst
 
@@ -39,7 +41,7 @@
 
 ```
 
-## Basic Page Styling
+### Basic Page Styling
 
 | Command | Description |
 |:------ |-------------|
@@ -49,7 +51,7 @@
 | `#set list(indent: 1em)`| |
 | `#set enum(indent: 1em)`| |
 
-## Some Interesting Functions
+### Some Interesting Functions
 
 Here you can find the official list of Typst functions: [Typst Official Reference](https://typst.app/docs/reference/)
 
