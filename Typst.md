@@ -67,7 +67,7 @@ In Typst functions are called with the sign `#`.
 | `#set ...` | Defines a rule for some other functions | `#set page(width: 15cm, margin: (left: 4cm, right: 4cm))` <br> `#set par(justify: true)` |
 
 
-## Lists with letters
+### Listas e letras
 
 ```typst
 
@@ -80,7 +80,7 @@ In Typst functions are called with the sign `#`.
 ```
 ![image](https://github.com/user-attachments/assets/90164fcb-9474-4650-bf83-a59ade61d989)
 
-## Citation:
+### Citação
 
 ```typst
 #cite(<Mounk2019>, form: "normal", supplement: "p.57");
@@ -102,7 +102,8 @@ In Typst functions are called with the sign `#`.
 | `\onehalfspace`  |             `set par(leading: 1.55em - 0.65em)`              |
 |  `\simplespace`  |                  `#set par(leading: 0.5em)`                  |
 
-## Mesures
+
+### Medidas
 
 ```typst
 #let thing(body) = style(styles => {
@@ -114,11 +115,11 @@ In Typst functions are called with the sign `#`.
 #thing[Welcome]
 ```
 
-### Resultado:
+#### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/38cd962b-5c6d-482d-b048-f410241a2660)
 
-## Figures
+### Figuras
 
 ```typst
 
@@ -131,7 +132,7 @@ are animals.
 ) <tiger>
 
 ```
-### Resultado:
+#### Resultado:
 
 ![image](https://github.com/user-attachments/assets/67b55d33-be75-4c59-a1b9-9bf1a2c87996)
 
@@ -147,7 +148,7 @@ are animals.
 )
 ```
 
-### Resultado:
+#### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/2c434a5d-a481-4299-a636-1940c0cf3366)
 
@@ -164,11 +165,11 @@ They told me to write a letter to you. Here it is:
 
 ```
 
-### Resultado:
+#### Resultado:
 
 ![image](https://github.com/user-attachments/assets/cd46ccd1-d996-4de2-869a-128b834c1196)
 
-## Tabela
+### Tabela
 
 ```typst
 #set text(10pt, style: "italic")
@@ -194,11 +195,11 @@ They told me to write a letter to you. Here it is:
 )
 ```
 
-### Resultado:
+#### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/c566266d-0693-4b26-ab51-7134d0be6008)
 
-## Cabeçalho da Página
+### Cabeçalho da Página
 
 ```typst
 #set page(
@@ -218,11 +219,11 @@ They told me to write a letter to you. Here it is:
 #lorem(600)
 ```
 
-### Resultado:
+#### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/acf84dba-e10f-49b7-ba1c-199696fb7687)
 
-## DUAS COLUNAS
+### DUAS COLUNAS
 
 ```typst
 #grid(
@@ -240,11 +241,11 @@ They told me to write a letter to you. Here it is:
 )
 ```
 
-### Resultado:
+#### Resultado:
 
 ![image](https://github.com/cunhapaulo/ReferenceCard/assets/28146759/0eab1b27-5bd2-4182-a990-cc77f57b2376)
 
-## Multiplas Colunas
+### Multiplas Colunas
 
 ```typst
   #show: rest => columns(2, rest)
