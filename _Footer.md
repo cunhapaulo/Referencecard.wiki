@@ -1,1 +1,1 @@
-[Retornar à página principal](https://github.com/cunhapaulo/ReferenceCard/wiki)
+[Retornar à página principal do Design Patterns in Python](https://github.com/cunhapaulo/Referencecard/wiki/Design-Patterns)
