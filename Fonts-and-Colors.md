@@ -1,33 +1,27 @@
-## Colors
+# Fonts & Typography
 
-### MARP Backgound Colors:
 
-| Use                                                                                                                               |     Shade     |    Code    | Color                                                                     |
-| :-------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :--------: | :------------------------------------------------------------------------ |
-| Penguin Books                                                                                                                     | `--khaki-800` | `#ffb600;` | <div style="width: 50px; height: 25px; background-color: #ffb600;"></div> |
-| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#C9DAF8;` | <div style="width: 50px; height: 25px; background-color: #C9DAF8;"></div> |
-| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#A4C2F4;` | <div style="width: 50px; height: 25px; background-color: #A4C2F4;"></div> |
-| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#9FC5E8;` | <div style="width: 50px; height: 25px; background-color: #9FC5E8;"></div> |
-| Aemelia - Canivalslides.                                                                                                          | `light blue`  | `#CFE2F3;` | <div style="width: 50px; height: 25px; background-color: #CFE2F3;"></div> |
-| Used in Hume.                                                                                                                     |               | `#f3f1ec;` | <div style="width: 50px; height: 25px; background-color: #f3f1ec;"></div> |
-| Used in Oxford website.                                                                                                           |    `gray`     | `#f3f1ec;` | <div style="width: 50px; height: 25px; background-color: #f3f1ec;"></div> |
-| Used in Orwell TRANSITION.                                                                                                        |    `blue`     | `#7389c4;` | <div style="width: 50px; height: 25px; background-color: #7389c4;"></div> |
-| Used in Orwell CITE.                                                                                                              |    `blue`     | `#8aa1e2;` | <div style="width: 50px; height: 25px; background-color: #8aa1e2;"></div> |
-| Used in Orwell BIBLIO.                                                                                                            |    `blue`     | `#b8c2f9;` | <div style="width: 50px; height: 25px; background-color: #b8c2f9;"></div> |
-| Used in Copernicus slides                                                                                                         |    `blue`     | `#bbc7e7;` | <div style="width: 50px; height: 25px; background-color: #bbc7e7;"></div> |
-| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 25px; background-color: #d8e2ec;"></div> |
-| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
+### Best Sites about typography:
 
-<img width="487" height="402" alt="image" src="https://github.com/user-attachments/assets/defb29d7-a7bc-4387-ba98-7830d8a66382" />
+1. [Book Design](https://en.wikipedia.org/wiki/Book_design)
+2. [A modern Beamer theme](https://bloerg.net/posts/a-modern-beamer-theme/)
+3. [Typography in 10 minutes](https://practicaltypography.com/)
+   - [Fonts Recomendations](https://practicaltypography.com/font-recommendations.html) 
+   - [Fonts for Websites](https://practicaltypography.com/websites.html)
+4. [About Jan Tschichicholt in Wikipedia](https://en.wikipedia.org/wiki/Jan_Tschichold)
+5. [The Elements of Typographic Style Applied to the Web](https://webtypography.net)
 
-## Fonts
 
-### LaTeX fonts:
 
-|          Font           | Description   | Usage                                                                                     |
-| :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
-| `\usepackage{mathpazo}` | Palatino font | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700) |
+### Fonts used in presentations:
 
+|     Font Name      |                                                   Seen at                                                    |                                                                   Font Availability                                                                   |                    Onlne Availability                     |
+| :----------------: | :----------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------: |
+| `adobe-caslon-pro` | [Foreign Affais Magazine](https://www.foreignaffairs.com/united-states/perils-isolationism-condoleezza-rice) |     [Google Fonts](https://fonts.google.com/specimen/Libre+Caslon+Text?preview.text=The%20quick%20brown%20fox%20jumps%20over%20the%20lazy%20dog)      | [CDFonts](https://www.cdnfonts.com/adobe-caslon-pro.font) |
+|   `gentium plus`   |                                  [ESV.org](https://www.esv.org/Matthew+1/)                                   | [Google Fonts](https://fonts.google.com/specimen/Gentium+Plus?preview.text=The%20quick%20brown%20fox%20jumps%20over%20the%20lazy%20dog&query=Gentium) |                                                           |
+|     `sentinel`     |                                  [ESV.org](https://www.esv.org/Matthew+1/)                                   |                                                                      Downloaded                                                                       |                                                           |
+|    `Fira Sans`     |                   [A modern Beamer theme](https://bloerg.net/posts/a-modern-beamer-theme/)                   |                                                                                                                                                       |                                                           |
+|  `Sabon typeface`  |                        [Jan Tschichold](https://en.wikipedia.org/wiki/Jan_Tschichold)                        |                                                                                                                                                       |                                                           |
 
 ### TrueType Fonts:
 
@@ -38,12 +32,6 @@
 | `Fira Sans`     | Nice font                     | [CDN Fonts](https://www.cdnfonts.com/fira-sans.font)     |
 | `Open Sans`     |                               | [CDN Fonts](https://www.cdnfonts.com/open-sans.font)     |
 | `PT Sans`       | Used in Hume                  | [CDN Fonts](https://www.cdnfonts.com/pt-sans-2.font)     |
-
-|     Font Name      |         Source          | Observations         |                                               Seen at                                                |                                                                   Font Availability                                                                   |                    Onlne Availability                     |
-| :----------------: | :---------------------: | :------------------- | :--------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------: |
-| `adobe-caslon-pro` | Foreign Affais Magazine | Body text font-serif | [Foreign Affairs](https://www.foreignaffairs.com/united-states/perils-isolationism-condoleezza-rice) |     [Google Fonts](https://fonts.google.com/specimen/Libre+Caslon+Text?preview.text=The%20quick%20brown%20fox%20jumps%20over%20the%20lazy%20dog)      | [CDFonts](https://www.cdnfonts.com/adobe-caslon-pro.font) |
-|   `gentium plus`   |           ESV           | Body text font-serif |                              [ESV.org](https://www.esv.org/Matthew+1/)                               | [Google Fonts](https://fonts.google.com/specimen/Gentium+Plus?preview.text=The%20quick%20brown%20fox%20jumps%20over%20the%20lazy%20dog&query=Gentium) |                                                           |
-|     `sentinel`     |           ESV           | Body text font-serif |                              [ESV.org](https://www.esv.org/Matthew+1/)                               |                                                                      Downloaded                                                                       |                                                           |
 
 
 ### PT Sans
@@ -80,7 +68,6 @@ font-family: 'Open Sans Light', sans-serif;
 font-family: 'Open Sans Condensed', sans-serif;                                          
 ```
 
-
 ### Code editing monospaced fonts:
 
 |    Font Name    | Source | Observations        | Seen at | Font Availability |
@@ -88,7 +75,7 @@ font-family: 'Open Sans Condensed', sans-serif;
 |   `Fira Mono`   |        | Font used in VSCode | VSCode  |                   |
 | `Cascadia Mono` |        | Font used in Typst  |  Typst  |                   |
 
-### LaTeX Fonts
+### LaTeX fonts
 
 ```latex
 
@@ -113,3 +100,34 @@ font-family: 'Open Sans Condensed', sans-serif;
 %-------------------------------------------------------------------------------------
 
 ```
+
+# Colors
+
+### MARP Backgound Colors:
+
+| Use                                                                                                                               |     Shade     |    Code    | Color                                                                     |
+| :-------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :--------: | :------------------------------------------------------------------------ |
+| Penguin Books                                                                                                                     | `--khaki-800` | `#ffb600;` | <div style="width: 50px; height: 25px; background-color: #ffb600;"></div> |
+| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#C9DAF8;` | <div style="width: 50px; height: 25px; background-color: #C9DAF8;"></div> |
+| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#A4C2F4;` | <div style="width: 50px; height: 25px; background-color: #A4C2F4;"></div> |
+| Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#9FC5E8;` | <div style="width: 50px; height: 25px; background-color: #9FC5E8;"></div> |
+| Aemelia - Canivalslides.                                                                                                          | `light blue`  | `#CFE2F3;` | <div style="width: 50px; height: 25px; background-color: #CFE2F3;"></div> |
+| Used in Hume.                                                                                                                     |               | `#f3f1ec;` | <div style="width: 50px; height: 25px; background-color: #f3f1ec;"></div> |
+| Used in Oxford website.                                                                                                           |    `gray`     | `#f3f1ec;` | <div style="width: 50px; height: 25px; background-color: #f3f1ec;"></div> |
+| Used in Orwell TRANSITION.                                                                                                        |    `blue`     | `#7389c4;` | <div style="width: 50px; height: 25px; background-color: #7389c4;"></div> |
+| Used in Orwell CITE.                                                                                                              |    `blue`     | `#8aa1e2;` | <div style="width: 50px; height: 25px; background-color: #8aa1e2;"></div> |
+| Used in Orwell BIBLIO.                                                                                                            |    `blue`     | `#b8c2f9;` | <div style="width: 50px; height: 25px; background-color: #b8c2f9;"></div> |
+| Used in Copernicus slides                                                                                                         |    `blue`     | `#bbc7e7;` | <div style="width: 50px; height: 25px; background-color: #bbc7e7;"></div> |
+| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 25px; background-color: #d8e2ec;"></div> |
+| Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
+
+<img width="487" height="402" alt="image" src="https://github.com/user-attachments/assets/defb29d7-a7bc-4387-ba98-7830d8a66382" />
+
+## Fonts
+
+### LaTeX fonts:
+
+|          Font           | Description   | Usage                                                                                     |
+| :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
+| `\usepackage{mathpazo}` | Palatino font | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700) |
+
