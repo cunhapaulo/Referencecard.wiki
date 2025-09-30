@@ -11,6 +11,8 @@
   - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
 
+# Typography and Colors
+- [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
 
 # Programming
 - [Regular Expressions (REGEXP)](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
@@ -22,10 +24,6 @@
   - [Python ‐ Functional Programming 1](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-1)
   - [Python ‐ Functional Programming 2](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-2)
   - [Python ‐ List Comprehension](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-List-Comprehension)
-
-# Fonts and Colors
-- [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
-
 
 # CSS  (Cascading Style Sheet)
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
