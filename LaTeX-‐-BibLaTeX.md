@@ -1,3 +1,11 @@
+## Referência 
+- [biblate-abnt 3.4](https://github.com/cunhapaulo/biblatex-abnt/blob/dev/doc/biblatex-abnt.pdf)
+- [ESPM - Normas para Apresentação de Trabalhos Acadêmicos](https://normas-abnt.espm.br/index.php?title=Normas_para_Apresenta%C3%A7%C3%A3o_de_Trabalhos_Acad%C3%AAmicos)
+- [Programação Popular](https://www.youtube.com/watch?v=QILVex4VMz8) - Bom tutorial sobre o uso do BibLaTeX com ABNT.
+  - [GitHub](https://github.com/progpopular/programacaopopular)
+- [Primeiro Doc em LaTeX](https://www.youtube.com/watch?v=YbFxi6Z_J4A)
+
+
 # Como Usar
 O pacote de citação `biblatex`é uma alternativa ao `bibtex` com algumas vantagens.
 Para complitar o arquivo de referência usa-se o programa `biber`.
@@ -242,6 +250,3 @@ year = {2013},
 - NEGRÃO, E. V.; VIOTTI, E. A emergência da sintaxe do português brasileiro: absolutas, alçamento do possuidor e passivas. In: ENCONTRO NACIONAL DO
 GT DE TEORIA DA GRAMÁTICA DA ANPOLL, 28., 2013, Florianópolis. **Caderno de Resumos**. Campinas: ANPOLL, 2013.
 
-## Referência 
-- [biblate-abnt 3.4](https://github.com/cunhapaulo/biblatex-abnt/blob/dev/doc/biblatex-abnt.pdf)
-- [ESPM - Normas para Apresentação de Trabalhos Acadêmicos](https://normas-abnt.espm.br/index.php?title=Normas_para_Apresenta%C3%A7%C3%A3o_de_Trabalhos_Acad%C3%AAmicos)
