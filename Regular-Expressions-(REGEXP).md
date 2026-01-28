@@ -4,6 +4,7 @@
 ### Testar RegExps
 - [Site to test `RegExp` for Phyton](https://pythex.org/)
 - [regex101](https://regex101.com/)
+- [Design & Dev Newsletter](https://design.dev/#tools)
 
 ### Aprendizado
 - [Regexone](https://regexone.com/)
