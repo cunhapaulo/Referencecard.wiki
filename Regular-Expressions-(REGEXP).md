@@ -2,7 +2,7 @@
 ## Special sites on REGEXP:
 
 ### Testar RegExps
-- [Site to test `RegExp` for Phyton](https://pythex.org/)
+- [`RegExp` for _Phyton_](https://pythex.org/)
 - [regex101](https://regex101.com/)
 - [Design & Dev Newsletter](https://design.dev/#tools)
 
