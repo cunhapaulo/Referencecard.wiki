@@ -2,9 +2,9 @@
 ## Special sites on REGEXP:
 
 ### Testar RegExps
-- [`RegExp` for _Phyton_](https://pythex.org/)
-- [regex101](https://regex101.com/)
-- [Design & Dev Newsletter](https://design.dev/#tools)
+- [**RegExp** for `_Phyton_`](https://pythex.org/)
+- [**Regex101**](https://regex101.com/)
+- [**Design & Dev* Newsletter](https://design.dev/#tools)
 
 ### Aprendizado
 - [Regexone](https://regexone.com/)
