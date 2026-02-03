@@ -1,5 +1,10 @@
 # Greek Alphabet (Alfabeto Grego)
 
+```latex
+newcommand{\grego}[1]{\textgreek{#1}\xspace} %-- Comando para texto em grego
+```
+\grego{abcdefghijklmnopqrstuvwxyz - ABCDEFGHIJKLMNOPQRSTUVWXYZ}
+<img width="861" height="57" alt="image" src="https://github.com/user-attachments/assets/bfa06e94-eb84-4c34-b233-4b28a07157e1" />
 
 | Caracter             | Nome       | Caracter             | Nome       |
 |:--------------------:|:----------:|:--------------------:|:----------:|
