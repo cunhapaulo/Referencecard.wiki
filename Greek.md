@@ -4,7 +4,8 @@
 newcommand{\grego}[1]{\textgreek{#1}\xspace} %-- Comando para texto em grego
 ```
 \grego{abcdefghijklmnopqrstuvwxyz - ABCDEFGHIJKLMNOPQRSTUVWXYZ}
-<img width="861" height="57" alt="image" src="https://github.com/user-attachments/assets/bfa06e94-eb84-4c34-b233-4b28a07157e1" />
+<img width="861" height="49" alt="image" src="https://github.com/user-attachments/assets/17003a77-6b99-4f26-ad2a-fd0bc3e0bc17" />
+
 
 | Caracter             | Nome       | Caracter             | Nome       |
 |:--------------------:|:----------:|:--------------------:|:----------:|
