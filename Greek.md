@@ -3,8 +3,8 @@
 ```latex
 newcommand{\grego}[1]{\textgreek{#1}\xspace} %-- Comando para texto em grego
 ```
-\grego{abcdefghijklmnopqrstuvwxyz - ABCDEFGHIJKLMNOPQRSTUVWXYZ}
-<img width="861" height="49" alt="image" src="https://github.com/user-attachments/assets/17003a77-6b99-4f26-ad2a-fd0bc3e0bc17" />
+<img width="861" height="88" alt="image" src="https://github.com/user-attachments/assets/ba31e06f-d44e-4d8c-a590-7514aaa8cb37" />
+
 
 
 | Caracter             | Nome       | Caracter             | Nome       |
