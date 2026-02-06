@@ -109,6 +109,7 @@ font-family: 'Open Sans Condensed', sans-serif;
 | Use                                                                                                                               |     Shade     |    Code    | Color                                                                     |
 | :-------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :--------: | :------------------------------------------------------------------------ |
 | Penguin Books                                                                                                                     | `--khaki-800` | `#ffb600;` | <div style="width: 50px; height: 25px; background-color: #ffb600;"></div> |
+| NEPE Brasil                                                                                                                       |    `blue`     | `#8CA3D1;` | <div style="width: 50px; height: 25px; background-color: #8CA3D1;"></div> |
 | Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#C9DAF8;` | <div style="width: 50px; height: 25px; background-color: #C9DAF8;"></div> |
 | Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#A4C2F4;` | <div style="width: 50px; height: 25px; background-color: #A4C2F4;"></div> |
 | Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#9FC5E8;` | <div style="width: 50px; height: 25px; background-color: #9FC5E8;"></div> |
@@ -122,7 +123,8 @@ font-family: 'Open Sans Condensed', sans-serif;
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 25px; background-color: #d8e2ec;"></div> |
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
 
-<img width="487" height="402" alt="image" src="https://github.com/user-attachments/assets/defb29d7-a7bc-4387-ba98-7830d8a66382" />
+<img width="524" height="557" alt="image" src="https://github.com/user-attachments/assets/39dd5c6e-a9e3-45b1-9339-932a8499b1c2" />
+
 
 ## Fonts
 
