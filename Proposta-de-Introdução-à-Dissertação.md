@@ -1,7 +1,3 @@
-Perfeito — apresento abaixo uma **Introdução completa**, já redigida no registro próprio de uma dissertação de mestrado em Filosofia, com progressão conceitual clara, delimitação rigorosa do problema, formulação da hipótese, justificativa teórica, metodologia e estrutura do trabalho.
-
----
-
 # Introdução
 
 A modernidade filosófica inaugura uma transformação profunda no estatuto da razão e, correlativamente, na compreensão da normatividade moral. Nesse contexto, o ceticismo deixa de figurar apenas como atitude prática ou exercício espiritual, tal como ocorria no pirronismo antigo sistematizado por Sexto Empírico, e passa a constituir um problema teórico central, inscrito no interior do próprio projeto fundacional do conhecimento. A partir desse deslocamento, a dúvida já não opera primordialmente como expediente terapêutico, mas como exigência metodológica vinculada à busca de fundamentos absolutamente seguros. Esse movimento, que atravessa o racionalismo e o empirismo, culmina em uma forma especificamente moderna de ceticismo, cujos efeitos se estendem ao domínio prático, colocando em questão a possibilidade de uma normatividade moral racionalmente fundada.
