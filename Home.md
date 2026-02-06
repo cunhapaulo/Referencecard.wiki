@@ -1,9 +1,8 @@
 ## Dissertações e Teses
-
-
+- [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
 
 ## Configs
-[VSCode](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
+- [VSCode](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
 
 ## Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
