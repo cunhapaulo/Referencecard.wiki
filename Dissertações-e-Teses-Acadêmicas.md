@@ -38,9 +38,9 @@ A introdução não é um “prefácio narrativo”. Ela deve cumprir funções 
 1. Delimitar o **problema de pesquisa**
 2. Formular a **questão central**
 3. Apresentar a **hipótese**
-4. Justificar a relevância filosófica
-5. Indicar o método
-6. Descrever a estrutura dos capítulos
+4. Justificar a **relevância filosófica**
+5. Indicar o **método**
+6. Descrever a **estrutura dos capítulos**
 
 Em filosofia, a introdução já deve deixar claro:
 
