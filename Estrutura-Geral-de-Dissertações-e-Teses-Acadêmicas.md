@@ -22,10 +22,10 @@ Incluem:
 
 Do ponto de vista filosófico, o elemento mais importante aqui é o **resumo**, pois nele o pesquisador já deve explicitar:
 
-* o problema central,
-* a hipótese ou tese,
-* o método,
-* e o resultado principal.
+1. o problema central,
+2. a hipótese ou tese,
+3. o método,
+4. e o resultado principal.
 
 O resumo é, em miniatura, o mapa racional da dissertação.
 
