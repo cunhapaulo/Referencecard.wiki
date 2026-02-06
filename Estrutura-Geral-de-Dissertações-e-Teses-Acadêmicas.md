@@ -52,9 +52,9 @@ Sem isso, o texto corre o risco de se tornar meramente expositivo.
 
 ## 4. Desenvolvimento: os capítulos (núcleo argumentativo)
 
-Normalmente organizamos o desenvolvimento em **dois ou três capítulos**, cada qual com uma função específica.
+Normalmente o desenvolvimento é organizado em **dois ou três capítulos**, cada qual com uma função específica.
 
-Um modelo muito utilizado — e particularmente adequado ao seu tema — é:
+Um modelo muito utilizado é:
 
 ### Capítulo I – Reconstrução do problema
 
