@@ -4,15 +4,15 @@ Aqui estão as frases e expressões mais utilizadas, divididas pela forma de ins
 ## 1. Chamada no Início ou Meio da Frase (Autor no corpo do texto)
    Neste modelo, apenas a primeira letra do sobrenome é maiúscula.
    
-   - *Segundo* **[Sobrenome] (ano)...**
-   - *De acordo com* **[Sobrenome] (ano)...**
-   - *Conforme* **[Sobrenome] (ano)...**
-   - *Para* **[Sobrenome] (ano)...**
-   - *Consoante* **[Sobrenome] (ano)...**
-   - *Como aponta* **[Sobrenome] (ano)...**
-   - *Na visão de* **[Sobrenome] (ano)...**
-   - *Nas palavras de* **[Sobrenome] (ano)...**
-   - *Com base nos estudos de* **[Sobrenome] (ano)...**
+   - **Segundo** *[Sobrenome] (ano)...*
+   - **De acordo com** *[Sobrenome] (ano)...*
+   - **Conforme** *[Sobrenome] (ano)...*
+   - **Para** *[Sobrenome] (ano)...*
+   - **Consoante** *[Sobrenome] (ano)...*
+   - **Como aponta** *[Sobrenome] (ano)...*
+   - **Na visão de** *[Sobrenome] (ano)...*
+   - **Nas palavras de** *[Sobrenome] (ano)...*
+   - **Com base nos estudos de** *[Sobrenome] (ano)...*
 ## 2. Chamada ao Final da Frase (Autor entre parênteses)
    O sobrenome deve estar todo em maiúsculas dentro dos parênteses.
 
@@ -22,15 +22,15 @@ Aqui estão as frases e expressões mais utilizadas, divididas pela forma de ins
 
 ## 3. Verbos de Declaração/Ação para Introduzir
    
-   - *afirma que* **[sobrenome] (ano)...**
-   - *aponta que* **[sobrenome] (ano)...**
-   - *conceitua* **[sobrenome] (ano)...**
-   - *argumenta* **[sobrenome] (ano)...**
-   - *destaca* **[sobrenome] (ano)...**
-   - *analisa* **[sobrenome] (ano)...**
-   - *demonstra* **[sobrenome] (ano)...**
-   - *discute* **[sobrenome] (ano)...**
-   - *sugere* **[sobrenome] (ano)...**
+   - **afirma que** *[sobrenome] (ano)...*
+   - **aponta que** *[sobrenome] (ano)...*
+   - **conceitua** *[sobrenome] (ano)...*
+   - **argumenta** *[sobrenome] (ano)...*
+   - **destaca** *[sobrenome] (ano)...*
+   - **analisa** *[sobrenome] (ano)...*
+   - **demonstra** *[sobrenome] (ano)...*
+   - **discute** *[sobrenome] (ano)...*
+   - **sugere** *[sobrenome] (ano)...*
    
 ## Exemplos Práticos (ABNT 2023)
    - Exemplo 1 (Autor no início): Segundo Silva (2023), a educação a distância no Brasil demanda novas metodologias pedagógicas.
