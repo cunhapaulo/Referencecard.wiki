@@ -102,8 +102,9 @@
       \end{figure}
       
 \end{SplitFrame}
-
 ```
+### Result:
+<img width="842" height="478" alt="image" src="https://github.com/user-attachments/assets/60596d8b-8e70-4290-ba00-b44d2f6bcdf9" />
 
 ```latex
 %------------------------------------------------------------------------------------
