@@ -1,5 +1,110 @@
 ## PDF Metadata
 
+
+## LaTeX Software Tools:
+- [Detexify](https://detexify.kirelabs.org/classify.html): Find your symbol bydrawing it.
+- Booktabs: Creating Tables in LaTeX
+  - [Inserting Tables With The booktabs Package In LaTeX](https://www.youtube.com/watch?v=6BJHPo3TbHs)
+  - [Creating A Professional Table in LaTeX with booktabs](https://jdhao.github.io/2019/08/27/latex_table_with_booktabs/)
+  - [Better LaTeX Tables with Booktabs](https://nhigham.com/2019/11/19/better-latex-tables-with-booktabs/)
+
+## Ferramentas LaTeX
+
+### 1. Slides with two columns:
+
+```latex
+\RequirePackage{environ} % <--- REQUIRED FIX for the "File ended" error
+
+% -- Column environement -----------------------------------------[NEW]
+
+% --- 3a. Full Page Content Frame ---
+% This is the standard \begin{frame} behavior in Beamer. 
+% No special command needed, just use \begin{frame}.
+
+% --- 3b. Two Column with Orange Line ---
+% We use \NewEnviron to capture the body before the frame starts.
+\NewEnviron{SplitFrame}[1]{%
+    \begin{frame}{#1}
+        \begin{columns}[T]
+            % Open the left column
+            \begin{column}{0.47\textwidth}
+                \BODY   % Insert the content (including \nextcolumn)
+            \end{column}% Close the right column (opened by \nextcolumn)
+        \end{columns}
+    \end{frame}
+}
+
+% The logic here is: 
+% 1. SplitFrame starts the first column.
+% 2. \nextcolumn closes the first, draws the line, and opens the second.
+% 3. SplitFrame closes the second column (via \end{column} implicitly).
+\newcommand{\nextcolumn}{%
+        \end{column}
+        \begin{column}{0.05\textwidth}
+            \centering
+            \tikz\draw[UUmidgray, line width=0.5pt] (0,0) -- (0,0.7\textheight);
+        \end{column}
+        \begin{column}{0.47\textwidth}%
+}
+```
+
+### Exemplo de uso:
+
+```latex
+% ----------------------------------------------------------------------------
+
+\begin{SplitFrame}{Comparison Analysis}
+
+    \textbf{Left Side}
+    \vskip 3pt
+    
+      Pair figures with text using \texttt{columns}:
+      \begin{itemize}
+        \item Left column carries the narrative
+        \item Right column holds the figure
+        \item Caption is numbered automatically
+      \end{itemize}
+
+      \vskip 8pt
+      Use \texttt{[T]} on \texttt{columns} to top-align both sides,
+      and \texttt{\textbackslash centering} inside the figure.
+    
+\nextcolumn % This command inserts the orange line and switches columns
+    
+    \textbf{Right Side}
+    \vskip 3pt
+    
+    Here is the text on the right side. The orange line separates these two columns perfectly.
+
+      \begin{figure}
+        \centering
+        \begin{tikzpicture}[scale=0.82]
+         % bars
+          \foreach \x/\h/\col in {
+            0.4/1.2/UUblue,
+            1.1/2.4/UUblue,
+            1.8/1.8/UUblue,
+            2.5/2.9/UUyellow,
+            3.2/2.1/UUyellow,
+            3.9/3.0/UUyellow}{
+            \fill[\col!80] (\x,0) rectangle (\x+0.55,\h);
+          }
+          % axes
+          \draw[UUdarkgray, thin] (0,0) -- (4.5,0) node[right,font=\tiny\sffamily]{$x$};
+          \draw[UUdarkgray, thin] (0,0) -- (0,3.2) node[above,font=\tiny\sffamily]{$y$};
+          % legend
+          \fill[UUblue!80]  (0.3,3.05) rectangle (0.65,3.25);
+          \node[right,font=\tiny\sffamily] at (0.7,3.15) {Group A};
+          \fill[UUyellow!80] (2.0,3.05) rectangle (2.35,3.25);
+          \node[right,font=\tiny\sffamily] at (2.4,3.15) {Group B};
+        \end{tikzpicture}
+        \caption{Sample bar chart with UU colours.}
+      \end{figure}
+      
+\end{SplitFrame}
+
+```
+
 ```latex
 %------------------------------------------------------------------------------------
 % Inserts informations about the document into de PDF file
@@ -25,6 +130,7 @@
 	}
 	
 }
+
 ```
 
 ## Numbered lists ajustments
@@ -37,7 +143,9 @@
 \setlength{\wideitemsep}{.75\itemsep}
 \addtolength{\wideitemsep}{-4pt}
 \let\olditem\item
-\renewcommand{\item}{\setlength{\itemsep}{\wideitemsep}\olditem}```
+\renewcommand{\item}{\setlength{\itemsep}{\wideitemsep}\olditem}
+
+```
 
 ## Improve Latex Fonts
 
@@ -45,12 +153,6 @@
 \usepackage[LGR, T1]{fontenc}
 ```
 
-## LaTeX Tools
-- [Detexify](https://detexify.kirelabs.org/classify.html): Find your symbol bydrawing it.
-- Booktabs: Creating Tables in LaTeX
-  - [Inserting Tables With The booktabs Package In LaTeX](https://www.youtube.com/watch?v=6BJHPo3TbHs)
-  - [Creating A Professional Table in LaTeX with booktabs](https://jdhao.github.io/2019/08/27/latex_table_with_booktabs/)
-  - [Better LaTeX Tables with Booktabs](https://nhigham.com/2019/11/19/better-latex-tables-with-booktabs/)
 
 ## LaTeX Workshop:
 Link para a origem: [https://github.com/James-Yu/LaTeX-Workshop/wiki/Snippets#Sectioning](LaTeX-Workshop)
