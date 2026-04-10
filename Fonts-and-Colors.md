@@ -132,5 +132,3 @@ font-family: 'Open Sans Condensed', sans-serif;
 | Used in Copernicus slides                                                                                                         |    `blue`     | `#bbc7e7;` | <div style="width: 50px; height: 25px; background-color: #bbc7e7;"></div> |
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 25px; background-color: #d8e2ec;"></div> |
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
-
-<img width="524" height="557" alt="image" src="https://github.com/user-attachments/assets/39dd5c6e-a9e3-45b1-9339-932a8499b1c2" />
