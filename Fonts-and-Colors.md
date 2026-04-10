@@ -44,6 +44,13 @@
 | `Cascadia Mono` |        | Font used in Typst  |  Typst  |                   |
 
 
+### LaTeX fonts:
+
+|          Font           | Description   | Usage                                                                                     |
+| :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
+| `\usepackage{mathpazo}` | Palatino font | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700) |
+
+
 ### PT Sans
 
 @import:
@@ -109,6 +116,7 @@ font-family: 'Open Sans Condensed', sans-serif;
 
 | Use                                                                                                                               |     Shade     |    Code    | Color                                                                     |
 | :-------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :--------: | :------------------------------------------------------------------------ |
+| Utrecht University Slides                                                                                                 |  `Yellow` | `#FFCD00;` | <div style="width: 50px; height: 25px; background-color: #FFCD00;"></div> |
 | Penguin Books                                                                                                                     | `--khaki-800` | `#ffb600;` | <div style="width: 50px; height: 25px; background-color: #ffb600;"></div> |
 | NEPE Brasil                                                                                                                       |    `blue`     | `#8CA3D1;` | <div style="width: 50px; height: 25px; background-color: #8CA3D1;"></div> |
 | Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#C9DAF8;` | <div style="width: 50px; height: 25px; background-color: #C9DAF8;"></div> |
@@ -126,13 +134,3 @@ font-family: 'Open Sans Condensed', sans-serif;
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
 
 <img width="524" height="557" alt="image" src="https://github.com/user-attachments/assets/39dd5c6e-a9e3-45b1-9339-932a8499b1c2" />
-
-
-## Fonts
-
-### LaTeX fonts:
-
-|          Font           | Description   | Usage                                                                                     |
-| :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
-| `\usepackage{mathpazo}` | Palatino font | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700) |
-
