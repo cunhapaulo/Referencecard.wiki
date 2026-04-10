@@ -35,6 +35,14 @@
 | `PT Sans`       | Used in Hume                  | [CDN Fonts](https://www.cdnfonts.com/pt-sans-2.font)     |
 
 
+### Code editing monospaced fonts:
+
+|    Font Name    | Source | Observations        | Seen at | Font Availability |
+| :-------------: | :----: | :------------------ | :-----: | :---------------: |
+|   `Fira Mono`   |        | Font used in VSCode | VSCode  |                   |
+| `Cascadia Mono` |        | Font used in Typst  |  Typst  |                   |
+
+
 ### PT Sans
 
 @import:
@@ -68,14 +76,6 @@ font-family: 'Open Sans', sans-serif;
 font-family: 'Open Sans Light', sans-serif;
 font-family: 'Open Sans Condensed', sans-serif;                                          
 ```
-
-### Code editing monospaced fonts:
-
-|    Font Name    | Source | Observations        | Seen at | Font Availability |
-| :-------------: | :----: | :------------------ | :-----: | :---------------: |
-|   `Fira Mono`   |        | Font used in VSCode | VSCode  |                   |
-| `Cascadia Mono` |        | Font used in Typst  |  Typst  |                   |
-
 ### LaTeX fonts
 
 ```latex
