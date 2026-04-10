@@ -13,7 +13,6 @@
 6. [Google Fonts](https://m3.material.io/styles/typography/overview)
 
 
-
 ### Fonts used in presentations:
 
 |     Font Name      | Seen at                                                                                                      |                                                                   Font Availability                                                                   |                      Onlne Availability                       |
@@ -132,3 +131,5 @@ font-family: 'Open Sans Condensed', sans-serif;
 | Used in Copernicus slides                                                                                                         |    `blue`     | `#bbc7e7;` | <div style="width: 50px; height: 25px; background-color: #bbc7e7;"></div> |
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#d8e2ec;` | <div style="width: 50px; height: 25px; background-color: #d8e2ec;"></div> |
 | Used in [Schiller site](https://www.friedrich-schiller-archiv.de/inhaltsangaben/inhaltsangaben-zusammenfassung-kabale-und-liebe/) |    `blue`     | `#ebf0fc;` | <div style="width: 50px; height: 25px; background-color: #ebf0fc;"></div> |
+
+<img width="559" height="680" alt="image" src="https://github.com/user-attachments/assets/dd1669c2-c4b7-4775-a662-06461e094307" />
