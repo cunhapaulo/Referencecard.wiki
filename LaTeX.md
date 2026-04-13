@@ -12,6 +12,50 @@
 
 ### 1. Slides with two columns:
 
+#### 1.1 New commands for `columns` and `column`
+```latex
+%-------------------------------------------------------------------
+%! COLUMNS MACROS
+%-------------------------------------------------------------------
+\renewcommand{\(}{\begin{columns}}
+\renewcommand{\)}{\end{columns}}
+
+\newcommand{\<}[1]{\begin{column}{#1}}
+\renewcommand{\>}{\end{column}}
+
+```
+
+**Uses**:
+
+```latex
+\(
+    \<{Título 1}
+      Text in column #1
+    \>
+
+    \<{título 2}
+      Text in column #2
+    \>
+\)
+```
+
+**Instead of**:
+
+```latex
+\begin{columns}
+    \begin{column}{Título 1}
+      Text in column #1
+    \end{column}
+
+    \begin{column}{Título 2}
+      Text in column #2      
+    \end{column}
+\end{columns}
+```
+
+#### 1.2 New `environment` for columns (using package `environ`)
+
+- Pay special attention to the command `\BODY`
 ```latex
 \RequirePackage{environ} % <--- REQUIRED FIX for the "File ended" error
 
@@ -48,7 +92,7 @@
 }
 ```
 
-### Exemplo de uso:
+**Exemplo de uso**:
 
 ```latex
 % ----------------------------------------------------------------------------
