@@ -255,47 +255,24 @@ Disabled transition for this slide.
 Got back cover transition.
 ```
 
-### Buit-in types of transitions
-
-- `clockwise`
-- `counterclockwise`
-- `cover`
-- `coverflow`
-- `cube`
-- `cylinder`
-- `diamond`
-- `drop`
-- `explode`
-- `fade`
-- `fade-out`
-- `fall`
-- `flip`
-- `glow`
-- `implode`
-- `in-out`
-- `iris-in`
-- `iris-out`
-- `melt`
-- `overlap`
-- `pivot`
-- `pull`
-- `push`
-- `reveal`
-- `rotate`
-- `slide`
-- `star`
-- `swap`
-- `swipe`
-- `swoosh`
-- `wipe`
-- `wiper`
-- `zoom`
-
-
-### Custom transitions
-[How to make custom transitions](https://marp.app/blog/how-to-make-custom-transition)
-
 ### All transition effects
 [All Transition effects](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
+|             |                    |            |             |
+| ----------- | ------------------ | ---------- | ----------- |
+| `clockwise` | `counterclockwise` | `cover`    | `coverflow` |
+| `cube`      | `cylinder`         | `diamond`  | `drop`      |
+| `explode`   | `fade`             | `fade-out` | `fall`      |
+| `flip`      | `glow`             | `implode`  | `in-out`    |
+| `iris-in`   | `iris-out`         | `melt`     | `overlap`   |
+| `pivot`     | `pull`             | `push`     | `reveal`    |
+| `rotate`    | `slide`            | `star`     | `swap`      |
+| `swipe`     | `swoosh`           | `wipe`     | `wiper`     |
+| `zoom`      |
+
+
+### Buit-in types of transitions
+
+[How to make custom transitions](https://marp.app/blog/how-to-make-custom-transition)
+
 
 [Slides showcase](https://marp-cli-page-transitions.glitch.me/)
