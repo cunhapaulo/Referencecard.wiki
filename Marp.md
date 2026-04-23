@@ -257,6 +257,8 @@ Got back cover transition.
 
 ### Buit-in types of transitions
 
+[Source in Marp website (with animation):](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
+
 - `clockwise`
 - `counterclockwise`
 - `cover`
