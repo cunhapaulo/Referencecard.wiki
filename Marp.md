@@ -256,7 +256,8 @@ Got back cover transition.
 ```
 
 ### All transition effects
-[All Transition effects](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
+
+[All Transition effects in Marp website](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
 |             |                    |            |             |
 | ----------- | ------------------ | ---------- | ----------- |
 | `clockwise` | `counterclockwise` | `cover`    | `coverflow` |
@@ -271,6 +272,8 @@ Got back cover transition.
 
 
 ### Buit-in types of transitions
+
+[Source in Marp website (with animation):](https://github.com/marp-team/marp-cli/blob/main/docs/bespoke-transitions/README.md#built-in-transitions)
 
 [How to make custom transitions](https://marp.app/blog/how-to-make-custom-transition)
 
