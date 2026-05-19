@@ -1,5 +1,7 @@
 ## 0. Estrutura Geral
 
+- [Página da ESPM para trabalhos acadêmicos](https://normas-abnt.espm.br/index.php?title=Normas_para_Apresenta%C3%A7%C3%A3o_de_Trabalhos_Acad%C3%AAmicos)
+
 <img width="729" height="593" alt="image" src="https://github.com/user-attachments/assets/458ead0f-4c71-4347-893e-b058be9c3d35" />
 
 
