@@ -7,8 +7,8 @@
 - [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
 
 ## Dissertações e Teses
-- [Citação Indireta](https://github.com/cunhapaulo/Referencecard/wiki/Citacao-Indireta)
 - [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Estrutura-Geral-de-Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
+- [Citação Indireta](https://github.com/cunhapaulo/Referencecard/wiki/Citacao-Indireta)
 - [Estrutura Planejada](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Estrutura-para-a-Disserta%C3%A7%C3%A3o)
 - [Proposta de Introdução](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Introdu%C3%A7%C3%A3o-%C3%A0-Disserta%C3%A7%C3%A3o)
 
