@@ -1,3 +1,8 @@
+## 0. Estrutura Geral
+
+<img width="729" height="593" alt="image" src="https://github.com/user-attachments/assets/458ead0f-4c71-4347-893e-b058be9c3d35" />
+
+
 ## 1. Arquitetura geral da dissertação
 
 Uma dissertação de mestrado divide-se, de modo clássico, em três grandes blocos:
