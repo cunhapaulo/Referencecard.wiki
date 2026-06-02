@@ -1,5 +1,7 @@
+### VSCode
+- [Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
 
-### Typography, Colors \&  CSS
+## Typography, Colors \&  CSS
 - BEST APP: [colorize.design](https://colorize.design/) - Generate color palettes from any website.
 - BEST DESIGNERS: [Dribbble.com](https://dribbble.com/) - Work from the most talented and designers.
 - [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
@@ -39,3 +41,15 @@
   - [Python ‐ Functional Programming 1](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-1)
   - [Python ‐ Functional Programming 2](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-2)
   - [Python ‐ List Comprehension](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-List-Comprehension)
+
+## Software & Configs
+
+### Python:
+
+#### Black (formatter)
+> - pip install black
+> - black meu_arquivo.py
+
+#### Ruff (formatter)
+> - pip install ruff
+> - ruff format meu_arquivo.py
