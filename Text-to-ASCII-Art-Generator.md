@@ -13,8 +13,16 @@ Text: `read_metadata_from_file()`
 ## Graffiti
 <img width="737" height="114" alt="image" src="https://github.com/user-attachments/assets/3c82dbbc-d249-434b-aadd-65ce3c31a959" />
 
+## Isometric3
+<img width="1104" height="169" alt="image" src="https://github.com/user-attachments/assets/426d5765-a6c1-4726-91d8-0d3ab2e25595" />
 
+## Slant Relief
+<img width="1583" height="148" alt="image" src="https://github.com/user-attachments/assets/25492fb5-2342-485d-ab42-38f595a6e7d4" />
 
+## Small
+<img width="476" height="86" alt="image" src="https://github.com/user-attachments/assets/de4967af-7080-4d59-9f8a-0eb265794749" />
+
+## 
 
                                                                                                                                                     
                                                                                                                                                      
