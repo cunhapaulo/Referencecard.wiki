@@ -37,7 +37,7 @@ Text: `read_metadata_from_file()`
 ## Coders Mini
 <img width="615" height="105" alt="image" src="https://github.com/user-attachments/assets/00822aa6-908d-4bba-b5a3-b0b211cab4a4" />
 
-## Rebel
+## Rebel & DOS Rebel
 <img width="1011" height="139" alt="image" src="https://github.com/user-attachments/assets/cab05d32-8e8a-4d7a-b155-074abeeba4bb" />
 
 ## Banner
@@ -64,9 +64,16 @@ Text: `read_metadata_from_file()`
 ## Contrast
 <img width="879" height="111" alt="image" src="https://github.com/user-attachments/assets/f8f584e0-16ef-41c1-877f-8c94e36fe9f4" />
 
+## Font Font
+<img width="1765" height="152" alt="image" src="https://github.com/user-attachments/assets/264a8b4a-19a1-444e-90bb-c3be1753ceae" />
 
+## Georgia11
+<img width="862" height="159" alt="image" src="https://github.com/user-attachments/assets/eff59a70-6767-4f1f-b590-476528514421" />
 
+## JS Stick Letters
+<img width="442" height="53" alt="image" src="https://github.com/user-attachments/assets/7b5d7ead-63ff-4c4f-8520-50a7dd972a34" />
 
+## Larry 3D
+<img width="831" height="142" alt="image" src="https://github.com/user-attachments/assets/31ee507e-f446-4a14-92b5-0024f7aadd38" />
 
-                                                                                                                                                    
-                                                                                                                                                     
+## 
