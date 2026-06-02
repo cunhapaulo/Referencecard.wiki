@@ -5,6 +5,7 @@
 - [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
 - [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
+- [ASCII Comments](https://github.com/cunhapaulo/Referencecard/wiki/Text-to-ASCII-Art-Generator)
 
 ## Dissertações e Teses
 - [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Estrutura-Geral-de-Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
