@@ -1,5 +1,4 @@
-### VSCode
-- [Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
+
 
 ## Typography, Colors \&  CSS
 - BEST APP: [colorize.design](https://colorize.design/) - Generate color palettes from any website.
@@ -43,6 +42,9 @@
   - [Python ‐ List Comprehension](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-List-Comprehension)
 
 ## Software & Configs
+
+### VSCode
+- [Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
 
 ### Python:
 
