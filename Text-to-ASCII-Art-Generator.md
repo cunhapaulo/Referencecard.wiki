@@ -35,7 +35,26 @@ Text: `read_metadata_from_file()`
 <img width="821" height="99" alt="image" src="https://github.com/user-attachments/assets/15bad0b3-fab8-4a9e-b61e-8b729e31f789" />
 
 ## Coders Mini
-<img width="821" height="99" alt="image" src="https://github.com/user-attachments/assets/16cc00e5-dc53-4ffe-b2f7-fd2a1ab0e775" />
+<img width="615" height="105" alt="image" src="https://github.com/user-attachments/assets/00822aa6-908d-4bba-b5a3-b0b211cab4a4" />
+
+## Rebel
+<img width="1011" height="139" alt="image" src="https://github.com/user-attachments/assets/cab05d32-8e8a-4d7a-b155-074abeeba4bb" />
+
+## Banner
+<img width="705" height="131" alt="image" src="https://github.com/user-attachments/assets/a7638fde-432c-46f8-84a3-0a1b4cc0a97e" />
+
+## Banner3
+<img width="938" height="124" alt="image" src="https://github.com/user-attachments/assets/7a716478-6961-4233-b295-073724bb2920" />
+
+## Banner3-D
+<img width="1038" height="130" alt="image" src="https://github.com/user-attachments/assets/9d9168a8-92b3-4331-a35a-23fa27802ede" />
+
+## Banner4
+<img width="945" height="119" alt="image" src="https://github.com/user-attachments/assets/5435f691-67dc-4a86-855a-d678d6911dc3" />
+
+## Bright
+<img width="886" height="120" alt="image" src="https://github.com/user-attachments/assets/92585f99-9cb9-45dc-8a05-37fb9543cf03" />
+
 
 
 
