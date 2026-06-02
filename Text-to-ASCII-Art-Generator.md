@@ -55,6 +55,15 @@ Text: `read_metadata_from_file()`
 ## Bright
 <img width="886" height="120" alt="image" src="https://github.com/user-attachments/assets/92585f99-9cb9-45dc-8a05-37fb9543cf03" />
 
+## Colossal
+<img width="923" height="153" alt="image" src="https://github.com/user-attachments/assets/d6f15716-41d1-400e-aa9b-8d49986a270a" />
+
+## Computer
+<img width="602" height="123" alt="image" src="https://github.com/user-attachments/assets/ad73e8d3-0b69-44b7-be3f-625addd29826" />
+
+## Contrast
+<img width="879" height="111" alt="image" src="https://github.com/user-attachments/assets/f8f584e0-16ef-41c1-877f-8c94e36fe9f4" />
+
 
 
 
