@@ -22,7 +22,23 @@ Text: `read_metadata_from_file()`
 ## Small
 <img width="476" height="86" alt="image" src="https://github.com/user-attachments/assets/de4967af-7080-4d59-9f8a-0eb265794749" />
 
-## 
+## Standard
+<img width="546" height="99" alt="image" src="https://github.com/user-attachments/assets/2999f796-4881-4665-b6dc-100acfdcd7b9" />
+
+## Sub-Zero
+<img width="867" height="99" alt="image" src="https://github.com/user-attachments/assets/3da454cf-9c00-4548-a9ed-bb88b4267d0d" />
+
+## ANSI Compact
+<img width="604" height="99" alt="image" src="https://github.com/user-attachments/assets/5a863c6a-9f34-4987-9f83-5511d2c16603" />
+
+## ANSI Regular
+<img width="821" height="99" alt="image" src="https://github.com/user-attachments/assets/15bad0b3-fab8-4a9e-b61e-8b729e31f789" />
+
+## Coders Mini
+<img width="821" height="99" alt="image" src="https://github.com/user-attachments/assets/16cc00e5-dc53-4ffe-b2f7-fd2a1ab0e775" />
+
+
+
 
                                                                                                                                                     
                                                                                                                                                      
