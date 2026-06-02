@@ -3,5 +3,16 @@
 Text: `read_metadata_from_file()`
 
 ## Big Money-nw
-                                                                                                                                                     
+<img width="1015" height="159" alt="image" src="https://github.com/user-attachments/assets/0fb35ffa-d97d-43e5-a673-86e5b85ec7db" />
+
+## Big
+<img width="544" height="140" alt="image" src="https://github.com/user-attachments/assets/9e1a51df-09bc-4733-8b3c-09c29e753e0b" />
+
+## Graffiti
+<img width="737" height="114" alt="image" src="https://github.com/user-attachments/assets/3c82dbbc-d249-434b-aadd-65ce3c31a959" />
+
+
+
+
+                                                                                                                                                    
                                                                                                                                                      
