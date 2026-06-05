@@ -8,6 +8,15 @@
 - [Marpstyle](https://github.com/cunhapaulo/marpstyle)
 - [MarpX](https://github.com/cunhapaulo/MarpX)
 
+## Local Style
+```Markdown
+<style scoped>
+  .multicolumn {
+  position: relative;
+  z-index: 9999;
+}
+</style>
+```
 ## Font Embeding
 Read this page to gain some insight on how to embed fonts in a site ou presentation:
 - [Embed Fonts](https://www.cdnfonts.com/oak-sans.font)
