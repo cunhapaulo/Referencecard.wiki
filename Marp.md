@@ -9,7 +9,7 @@
 - [MarpX](https://github.com/cunhapaulo/MarpX)
 
 ## Local Style
-```Markdown
+```Marp
 <style scoped>
   .multicolumn {
   position: relative;
