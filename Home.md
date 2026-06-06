@@ -45,7 +45,7 @@
 
 ### VSCode
 - [Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
-- [Color Styles]()
+- [Color Styles](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-Color-Styles)
 
 ### Python:
 
