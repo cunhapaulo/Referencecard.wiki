@@ -14,9 +14,6 @@
 - [Estrutura Planejada](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Estrutura-para-a-Disserta%C3%A7%C3%A3o)
 - [Proposta de Introdução](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Introdu%C3%A7%C3%A3o-%C3%A0-Disserta%C3%A7%C3%A3o)
 
-## Configs
-- [VSCode](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
-
 ## Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [QUARTO (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Quarto)
