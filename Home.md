@@ -1,4 +1,19 @@
 
+## Tools
+Web tools fot typesetting
+### Table Generator
+- [Table Generator](https://www.tablesgenerator.com/html_tables)
+
+### Python:
+
+#### Black (formatter)
+> - pip install black
+> - black meu_arquivo.py
+
+#### Ruff (formatter)
+> - pip install ruff
+> - ruff format meu_arquivo.py
+
 
 ## Typography, Colors \&  CSS
 - BEST APP: [colorize.design](https://colorize.design/) - Generate color palettes from any website.
@@ -44,13 +59,3 @@
 - [My Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
 - [Config Tips](https://www.youtube.com/playlist?list=PLXDouhCU5r6q10ef9yXxzY4GwVpAQMvsZ)
 - [Color Styles](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-Color-Styles)
-
-### Python:
-
-#### Black (formatter)
-> - pip install black
-> - black meu_arquivo.py
-
-#### Ruff (formatter)
-> - pip install ruff
-> - ruff format meu_arquivo.py
