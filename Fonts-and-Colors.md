@@ -48,6 +48,7 @@
 |          Font           | Description   | Usage                                                                                     |
 | :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
 | `\usepackage{mathpazo}` | Palatino font | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700) |
+| `\usepackage[default]{sourcesanspro}` | Helvetica font | |
 
 
 ### PT Sans
