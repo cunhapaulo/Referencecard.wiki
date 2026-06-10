@@ -48,7 +48,7 @@
 |          Font           | Description   | Usage                                                                                     |
 | :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
 | `\usepackage{mathpazo}` | Palatino font | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700) |
-| `\usepackage[default]{sourcesanspro}` | Helvetica font | |
+| `\usepackage[default]{sourcesanspro}` | Helvetica font | <img width="352" height="59" alt="image" src="https://github.com/user-attachments/assets/1ed7a1ea-5fca-4c4c-9a61-a224ebac21dd" /> |
 
 
 ### PT Sans
