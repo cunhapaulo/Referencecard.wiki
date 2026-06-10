@@ -20,7 +20,6 @@ Web tools fot typesetting
 - BEST DESIGNERS: [Dribbble.com](https://dribbble.com/) - Work from the most talented and designers.
 - [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
-- [CSS](https://github.com/cunhapaulo/ReferenceCard/blob/main/slides.css)
 - [ASCII Comments](https://github.com/cunhapaulo/Referencecard/wiki/Text-to-ASCII-Art-Generator)
 
 ## Dissertações e Teses
