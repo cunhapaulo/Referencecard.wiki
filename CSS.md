@@ -1,9 +1,6 @@
 # LATEX in CSS
 
-
 ```CSS
-
-
 <style scoped>
 
 /* Container for the logo */
