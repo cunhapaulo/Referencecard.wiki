@@ -112,6 +112,19 @@ font-family: 'Open Sans Condensed', sans-serif;
 
 # Colors
 
+
+### Front Colors in Dark Background
+
+| Use                                               |  Shade   | Code                         | Color                                                                                        |
+| :------------------------------------------------ | :------: | ---------------------------- | :------------------------------------------------------------------------------------------- |
+|                                                   | `Green`  | `oklch(0.92 0.2653 125)`     | <div style="width: 50px; height: 20px; background-color: oklch(0.92 0.2653 125);"></div>     |
+|                                                   | `Violet` | `oklch(0.8327 0.0764 298.3)` | <div style="width: 50px; height: 20px; background-color: oklch(0.8327 0.0764 298.3);"></div> |
+|                                                   |  `Gray`  | `oklch(0.43 0 0 )`           | <div style="width: 50px; height: 20px; background-color: oklch(0.43 0 0 );"></div>           |
+|                                                   |  `Blue`  | `oklch(0.74 0.16 232.661)`   | <div style="width: 50px; height: 20px; background-color: oklch(0.74 0.16 232.661);"></div>   |
+| [link](https://oklch.com/#0.848,0.1962,84.63,100) | `Orange` | `oklch(0.848 0.1962 84.62)`  | <div style="width: 50px; height: 20px; background-color: oklch(0.848 0.1962 84.62);"></div>  |
+|                                                   |  `Red`   | `oklch(0.65 0.1985 24.22)`   | <div style="width: 50px; height: 20px; background-color: oklch(0.65 0.1985 24.22);"></div>   |
+
+
 ### MARP Backgound Colors:
 
 | Use                                                                                                                               |     Shade     |    Code    | Color                                                                     |
