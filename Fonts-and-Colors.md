@@ -123,7 +123,7 @@ font-family: 'Open Sans Condensed', sans-serif;
 |                                                   |  `Blue`  | `oklch(0.74 0.16 232.661)`   | <div style="width: 50px; height: 20px; background-color: oklch(0.74 0.16 232.661);"></div>   |
 | [link](https://oklch.com/#0.848,0.1962,84.63,100) | `Orange` | `oklch(0.848 0.1962 84.62)`  | <div style="width: 50px; height: 20px; background-color: oklch(0.848 0.1962 84.62);"></div>  |
 |                                                   |  `Red`   | `oklch(0.65 0.1985 24.22)`   | <div style="width: 50px; height: 20px; background-color: oklch(0.65 0.1985 24.22);"></div>   |
-
+|                                                   |  `yellow`   | `#FFC91A`   | <div style="width: 50px; height: 20px; background-color: #FFC91A;"></div>   |
 
 ### MARP Backgound Colors:
 
