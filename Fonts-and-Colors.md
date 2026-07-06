@@ -1,7 +1,7 @@
 # Fonts & Typography
 
 
-### Best Sites about typography:
+## Best Sites about typography:
 
 1. [Book Design](https://en.wikipedia.org/wiki/Book_design)
 2. [A modern Beamer theme](https://bloerg.net/posts/a-modern-beamer-theme/)
@@ -13,7 +13,7 @@
 6. [Google Fonts](https://m3.material.io/styles/typography/overview)
 
 
-### Fonts used in presentations:
+## Fonts used in presentations:
 
 |     Font Name      | Seen at                                                                                                      |                                                                   Font Availability                                                                   |                      Onlne Availability                       |
 | :----------------: | ------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------: |
@@ -24,7 +24,7 @@
 |    `Fira Sans`     | [A modern Beamer theme](https://bloerg.net/posts/a-modern-beamer-theme/)                                     |                                                                                                                                                       |                                                               |
 |  `Sabon typeface`  | [Jan Tschichold](https://en.wikipedia.org/wiki/Jan_Tschichold)                                               |                                                                                                                                                       |                                                               |
 
-### TrueType Fonts:
+## Other Fonts:
 
 | Font            | Obs                           | Link                                                     |
 | :-------------- | :---------------------------- | :------------------------------------------------------- |
@@ -33,9 +33,9 @@
 | `Fira Sans`     | Nice font                     | [CDN Fonts](https://www.cdnfonts.com/fira-sans.font)     |
 | `Open Sans`     |                               | [CDN Fonts](https://www.cdnfonts.com/open-sans.font)     |
 | `PT Sans`       | Used in Hume                  | [CDN Fonts](https://www.cdnfonts.com/pt-sans-2.font)     |
+| `Source Sans Pro`       | Used in Universität Zürich| [Zürich](https://www.uzh.ch/de/researchinnovation/ethics/integrity.html)     |
 
-
-### Code editing monospaced fonts:
+## Code editing monospaced fonts:
 
 |    Font Name    | Source | Observations        | Seen at | Font Availability |
 | :-------------: | :----: | :------------------ | :-----: | :---------------: |
@@ -43,7 +43,7 @@
 | `Cascadia Mono` |        | Font used in Typst  |  Typst  |                   |
 
 
-### LaTeX fonts:
+## LaTeX fonts:
 
 |          Font           | Description   | Usage                                                                                     |
 | :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
