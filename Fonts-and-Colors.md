@@ -113,7 +113,7 @@ font-family: 'Open Sans Condensed', sans-serif;
 # Colors
 
 
-### Front Colors in Dark Background
+## Front Colors in Dark Background
 
 | Use                                               |  Shade   | Code                         | Color                                                                                        |
 | :------------------------------------------------ | :------: | ---------------------------- | :------------------------------------------------------------------------------------------- |
@@ -124,6 +124,14 @@ font-family: 'Open Sans Condensed', sans-serif;
 | [link](https://oklch.com/#0.848,0.1962,84.63,100) | `Orange` | `oklch(0.848 0.1962 84.62)`  | <div style="width: 50px; height: 20px; background-color: oklch(0.848 0.1962 84.62);"></div>  |
 |                                                   |  `Red`   | `oklch(0.65 0.1985 24.22)`   | <div style="width: 50px; height: 20px; background-color: oklch(0.65 0.1985 24.22);"></div>   |
 |                                                   |  `yellow`   | `#FFC91A`   | <div style="width: 50px; height: 20px; background-color: #FFC91A;"></div>   |
+
+
+## Link Colors
+
+| Use                                               |  Shade   | Code                         | Color                                                                                        |
+| :------------------------------------------------ | :------: | ---------------------------- | :------------------------------------------------------------------------------------------- |
+| [Universität Zürich])(https://www.uzh.ch)  | `blue`  | `#0028A5`     | <div style="width: 50px; height: 20px; background-color: #0028A5;"></div>     |
+
 
 ### MARP Backgound Colors:
 
