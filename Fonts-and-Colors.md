@@ -41,7 +41,7 @@
 | :--------------: | :----: | :------------------ | :-----: | :---------------: |
 |   `Fira Mono`    |        | Font used in VSCode | VSCode  |                   |
 | `Cascadia Mono`  |        | Font used in Typst  |  Typst  |                   |
-| `'Jetbrains Mono`|        | Font used in VSCode |         |                   |
+| `Jetbrains Mono`|        | Font used in VSCode |         |                   |
 
 
 ## LaTeX fonts:
