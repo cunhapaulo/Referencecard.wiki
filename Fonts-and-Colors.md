@@ -37,10 +37,11 @@
 
 ## Code editing monospaced fonts:
 
-|    Font Name    | Source | Observations        | Seen at | Font Availability |
-| :-------------: | :----: | :------------------ | :-----: | :---------------: |
-|   `Fira Mono`   |        | Font used in VSCode | VSCode  |                   |
-| `Cascadia Mono` |        | Font used in Typst  |  Typst  |                   |
+|    Font Name     | Source | Observations        | Seen at | Font Availability |
+| :--------------: | :----: | :------------------ | :-----: | :---------------: |
+|   `Fira Mono`    |        | Font used in VSCode | VSCode  |                   |
+| `Cascadia Mono`  |        | Font used in Typst  |  Typst  |                   |
+| `'Jetbrains Mono`|        | Font used in VSCode |         |                   |
 
 
 ## LaTeX fonts:
