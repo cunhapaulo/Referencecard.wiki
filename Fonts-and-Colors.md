@@ -26,14 +26,14 @@
 
 ## Other Fonts:
 
-| Font            | Obs                           | Link                                                     |
-| :-------------- | :---------------------------- | :------------------------------------------------------- |
-| `Cascadia Mono` | Monospaced font used in IDE´s | [CDN Fonts](https://www.cdnfonts.com/cascadia-code.font) |
-| `Fira Mono`     | Monospaced font used in IDE´s | [CDN Fonts](https://www.cdnfonts.com/fira-mono.font)     |
-| `Fira Sans`     | Nice font                     | [CDN Fonts](https://www.cdnfonts.com/fira-sans.font)     |
-| `Open Sans`     |                               | [CDN Fonts](https://www.cdnfonts.com/open-sans.font)     |
-| `PT Sans`       | Used in Hume                  | [CDN Fonts](https://www.cdnfonts.com/pt-sans-2.font)     |
-| `Source Sans Pro`       | Used in Universität Zürich| [Zürich](https://www.uzh.ch/de/researchinnovation/ethics/integrity.html)     |
+| Font              | Obs                           | Link                                                                     |
+| :---------------- | :---------------------------- | :----------------------------------------------------------------------- |
+| `Cascadia Mono`   | Monospaced font used in IDE´s | [CDN Fonts](https://www.cdnfonts.com/cascadia-code.font)                 |
+| `Fira Mono`       | Monospaced font used in IDE´s | [CDN Fonts](https://www.cdnfonts.com/fira-mono.font)                     |
+| `Fira Sans`       | Nice font                     | [CDN Fonts](https://www.cdnfonts.com/fira-sans.font)                     |
+| `Open Sans`       |                               | [CDN Fonts](https://www.cdnfonts.com/open-sans.font)                     |
+| `PT Sans`         | Used in Hume                  | [CDN Fonts](https://www.cdnfonts.com/pt-sans-2.font)                     |
+| `Source Sans Pro` | Used in Universität Zürich    | [Zürich](https://www.uzh.ch/de/researchinnovation/ethics/integrity.html) |
 
 ## Code editing monospaced fonts:
 
@@ -41,14 +41,14 @@
 | :--------------: | :----: | :------------------ | :-----: | :---------------: |
 |   `Fira Mono`    |        | Font used in VSCode | VSCode  |                   |
 | `Cascadia Mono`  |        | Font used in Typst  |  Typst  |                   |
-| `Jetbrains Mono`|        | Font used in VSCode |         |                   |
+| `Jetbrains Mono` |        | Font used in VSCode |         |                   |
 
 
 ## LaTeX fonts:
 
-|          Font           | Description   | Usage                                                                                     |
-| :---------------------: | :------------ | :---------------------------------------------------------------------------------------- |
-| `\usepackage{mathpazo}` | Palatino font | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700) |
+|                 Font                  | Description    | Usage                                                                                                                             |
+| :-----------------------------------: | :------------- | :-------------------------------------------------------------------------------------------------------------------------------- |
+|        `\usepackage{mathpazo}`        | Palatino font  | ![image](https://github.com/user-attachments/assets/83a29ecf-e5e9-46a1-a842-a19edbd33700)                                         |
 | `\usepackage[default]{sourcesanspro}` | Helvetica font | <img width="352" height="59" alt="image" src="https://github.com/user-attachments/assets/1ed7a1ea-5fca-4c4c-9a61-a224ebac21dd" /> |
 
 
@@ -124,21 +124,22 @@ font-family: 'Open Sans Condensed', sans-serif;
 |                                                   |  `Blue`  | `oklch(0.74 0.16 232.661)`   | <div style="width: 50px; height: 20px; background-color: oklch(0.74 0.16 232.661);"></div>   |
 | [link](https://oklch.com/#0.848,0.1962,84.63,100) | `Orange` | `oklch(0.848 0.1962 84.62)`  | <div style="width: 50px; height: 20px; background-color: oklch(0.848 0.1962 84.62);"></div>  |
 |                                                   |  `Red`   | `oklch(0.65 0.1985 24.22)`   | <div style="width: 50px; height: 20px; background-color: oklch(0.65 0.1985 24.22);"></div>   |
-|                                                   |  `yellow`   | `#FFC91A`   | <div style="width: 50px; height: 20px; background-color: #FFC91A;"></div>   |
+|                                                   | `yellow` | `#FFC91A`                    | <div style="width: 50px; height: 20px; background-color: #FFC91A;"></div>                    |
 
 
 ## Link Colors
 
-| Use                                               |  Shade   | Code                         | Color                                                                                        |
-| :------------------------------------------------ | :------: | ---------------------------- | :------------------------------------------------------------------------------------------- |
-| [Universität Zürich])(https://www.uzh.ch)  | `blue`  | `#0028A5`     | <div style="width: 50px; height: 20px; background-color: #0028A5;"></div>     |
+| Use                                       | Shade  | Code      | Color                                                                     |
+| :---------------------------------------- | :----: | --------- | :------------------------------------------------------------------------ |
+| [Universität Zürich])(https://www.uzh.ch) | `blue` | `#0028A5` | <div style="width: 50px; height: 20px; background-color: #0028A5;"></div> |
 
 
 ### MARP Backgound Colors:
 
 | Use                                                                                                                               |     Shade     |    Code    | Color                                                                     |
 | :-------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :--------: | :------------------------------------------------------------------------ |
-| Utrecht University Slides                                                                                                 |  `Yellow` | `#FFCD00;` | <div style="width: 50px; height: 25px; background-color: #FFCD00;"></div> |
+| PostIt                                                                                                                            |   `Yellow`    | `#d8ff00;` | <div style="width: 50px; height: 25px; background-color: #d8ff00;"></div> |
+| Utrecht University Slides                                                                                                         |   `Yellow`    | `#FFCD00;` | <div style="width: 50px; height: 25px; background-color: #FFCD00;"></div> |
 | Penguin Books                                                                                                                     | `--khaki-800` | `#ffb600;` | <div style="width: 50px; height: 25px; background-color: #ffb600;"></div> |
 | NEPE Brasil                                                                                                                       |    `blue`     | `#8CA3D1;` | <div style="width: 50px; height: 25px; background-color: #8CA3D1;"></div> |
 | Aemelia - Canivalslides.                                                                                                          |    `blue`     | `#C9DAF8;` | <div style="width: 50px; height: 25px; background-color: #C9DAF8;"></div> |
