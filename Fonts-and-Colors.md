@@ -42,7 +42,7 @@
 |   `Fira Mono`    |        | Font used in VSCode | VSCode  |                   |
 | `Cascadia Mono`  |        | Font used in Typst  |  Typst  |                   |
 | `Jetbrains Mono` |        | Font used in VSCode |         |                   |
-| `Julia Mono`     |        | Font used in VSCode |         |                   |
+| `Julia Mono`     |        | Font used in VSCode | GitHub  |                   |
 
 ## LaTeX fonts:
 
