@@ -1,3 +1,5 @@
+## Modify settings in VSCode `settings.json` file.
+
 ```json
     "bibtex-tidy.options": {
         "omit": ["abstract","annote","file","howpublished","issn","isbn","mendeley-groups","mendeley-tags","keywords"],
