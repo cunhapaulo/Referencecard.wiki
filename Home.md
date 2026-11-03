@@ -40,7 +40,7 @@ Web tools fot typesetting
   - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
   - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
-- [BIBTEX-TIDY (BibTex formatting)](https://github.com/cunhapaulo/Referencecard/wiki/Latex%E2%80%90Tidy)
+- [BIBTEX-TIDY (BibTex formatting)](https://github.com/cunhapaulo/Referencecard/wiki/BibTex%E2%80%90Tidy)
 
 ### Greek Alphabet
 - [Greek Alphabet](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
