@@ -32,12 +32,15 @@ Web tools fot typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [QUARTO (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Quarto)
 - [TYPST (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
+
+## LaTeX
 - [LATEX+ etc.](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
   - [LATEX in CSS](https://github.com/cunhapaulo/Referencecard/wiki/LATEX-in-CSS)
   - [Beamer](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-Beamer-(slides))
   - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
   - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
+- [BIBTEX-TIDY (BibTex formatting)](https://github.com/cunhapaulo/Referencecard/wiki/Latex%E2%80%90Tidy)
 
 ### Greek Alphabet
 - [Greek Alphabet](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
