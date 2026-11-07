@@ -14,6 +14,11 @@ Web tools fot typesetting
 > - pip install ruff
 > - ruff format meu_arquivo.py
 
+## Dissertações e Teses
+- [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Estrutura-Geral-de-Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
+- [Citação Indireta](https://github.com/cunhapaulo/Referencecard/wiki/Citacao-Indireta)
+- [Estrutura Planejada](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Estrutura-para-a-Disserta%C3%A7%C3%A3o)
+- [Proposta de Introdução](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Introdu%C3%A7%C3%A3o-%C3%A0-Disserta%C3%A7%C3%A3o)
 
 ## Typography, Colors \&  CSS
 - BEST APP: [colorize.design](https://colorize.design/) - Generate color palettes from any website.
@@ -21,12 +26,6 @@ Web tools fot typesetting
 - [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
 - [ASCII Comments](https://github.com/cunhapaulo/Referencecard/wiki/Text-to-ASCII-Art-Generator)
-
-## Dissertações e Teses
-- [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Estrutura-Geral-de-Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
-- [Citação Indireta](https://github.com/cunhapaulo/Referencecard/wiki/Citacao-Indireta)
-- [Estrutura Planejada](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Estrutura-para-a-Disserta%C3%A7%C3%A3o)
-- [Proposta de Introdução](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Introdu%C3%A7%C3%A3o-%C3%A0-Disserta%C3%A7%C3%A3o)
 
 ## Typesetting
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
@@ -40,7 +39,8 @@ Web tools fot typesetting
   - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
   - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
-- [BIBTEX-TIDY (BibTex formatting)](https://github.com/cunhapaulo/Referencecard/wiki/BibTex%E2%80%90Tidy)
+- [BIBTEX-TIDY (BibTex formatter)](https://github.com/cunhapaulo/Referencecard/wiki/BibTex%E2%80%90Tidy)
+- [TEX-FMT (LaTeX code formatter)](https://github.com/cunhapaulo/Referencecard/wiki/TeX%E2%80%90FMT)
 
 ### Greek Alphabet
 - [Greek Alphabet](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
