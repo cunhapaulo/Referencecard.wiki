@@ -1,8 +1,9 @@
 ### Location: 
+`C:\Users\paulo.cunha\AppData\Local\Programs\MiKTeX\miktex\bin\x64\tex-fmt.exe`
 
-`C:\Users\paulo.cunha\AppData\Roaming\tex-fmt`
+### Config file:
 
-### Config:
+- Location: `C:\Users\paulo.cunha\AppData\Roaming\tex-fmt`
 
 ```
 # tex-fmt.toml 
