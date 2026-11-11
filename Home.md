@@ -1,19 +1,3 @@
-
-## Tools
-Web tools fot typesetting
-### Table Generator
-- [Table Generator](https://www.tablesgenerator.com/html_tables)
-
-### Python:
-
-#### Black (formatter)
-> - pip install black
-> - black meu_arquivo.py
-
-#### Ruff (formatter)
-> - pip install ruff
-> - ruff format meu_arquivo.py
-
 ## Dissertações e Teses
 - [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Estrutura-Geral-de-Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
 - [Citação Indireta](https://github.com/cunhapaulo/Referencecard/wiki/Citacao-Indireta)
@@ -41,6 +25,7 @@ Web tools fot typesetting
 ### Tools
 - [BIBTEX-TIDY (BibTex formatter)](https://github.com/cunhapaulo/Referencecard/wiki/BibTex%E2%80%90Tidy)
 - [TEX-FMT (LaTeX code formatter)](https://github.com/cunhapaulo/Referencecard/wiki/TeX%E2%80%90FMT)
+- [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile#placeholders)
 
 ## Pandoc
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
@@ -67,3 +52,19 @@ Web tools fot typesetting
 - [My Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
 - [Config Tips](https://www.youtube.com/playlist?list=PLXDouhCU5r6q10ef9yXxzY4GwVpAQMvsZ)
 - [Color Styles](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-Color-Styles)
+
+
+## Tools
+
+### Table Generator
+- [Table Generator](https://www.tablesgenerator.com/html_tables)
+
+### Python:
+
+#### Black (formatter)
+> - pip install black
+> - black meu_arquivo.py
+
+#### Ruff (formatter)
+> - pip install ruff
+> - ruff format meu_arquivo.py
