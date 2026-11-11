@@ -1,10 +1,6 @@
 ## Cheatcheet
 
-<img width="828" height="566" alt="image" src="https://github.com/user-attachments/assets/22008e6c-0cf5-4fc1-ad1a-7c58a1b1321b" />
-
-## Helper
-
-# Markdown Cheat Sheet
+### Markdown Cheat Sheet
 
 Edit anything here and watch the **right-hand pane** update.
 
@@ -101,3 +97,7 @@ Hidden content
 ### Result:
 
 <img width="497" height="677" alt="image" src="https://github.com/user-attachments/assets/6551b573-0f71-48c9-932f-71421b2e60a3" />
+
+## Help
+
+<img width="828" height="566" alt="image" src="https://github.com/user-attachments/assets/22008e6c-0cf5-4fc1-ad1a-7c58a1b1321b" />
