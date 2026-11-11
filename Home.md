@@ -32,17 +32,22 @@ Web tools fot typesetting
 - [QUARTO (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Quarto)
 - [TYPST (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 
-## LaTeX
+## LaTeX e TeX
 - [LATEX+ etc.](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
   - [LATEX in CSS](https://github.com/cunhapaulo/Referencecard/wiki/LATEX-in-CSS)
   - [Beamer](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-Beamer-(slides))
   - [BibLaTeX](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX-%E2%80%90-BibLaTeX)
   - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
-- [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
+### Tools
 - [BIBTEX-TIDY (BibTex formatter)](https://github.com/cunhapaulo/Referencecard/wiki/BibTex%E2%80%90Tidy)
 - [TEX-FMT (LaTeX code formatter)](https://github.com/cunhapaulo/Referencecard/wiki/TeX%E2%80%90FMT)
 
-### Greek Alphabet
+## Pandoc
+- [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
+- [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
+
+
+## Greek Alphabet
 - [Greek Alphabet](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
 
 ## Programming
@@ -58,7 +63,7 @@ Web tools fot typesetting
 
 ## Software & Configs
 
-### VSCode
+## VSCode
 - [My Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
 - [Config Tips](https://www.youtube.com/playlist?list=PLXDouhCU5r6q10ef9yXxzY4GwVpAQMvsZ)
 - [Color Styles](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-Color-Styles)
