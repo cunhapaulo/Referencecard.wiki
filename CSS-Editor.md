@@ -1,0 +1,191 @@
+## Um modelo de CSS para o editor Markdown do VSCode
+
+```CSS
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+.markdown-preview.markdown-preview {
+  // modify your style here
+  // eg: background-color: blue;
+  // font-family: "Modern";
+
+  // font-family: Arial, "Dejavu Sans";
+
+  // h1 {
+  //   font-size: 1.5em;
+  // }
+
+  // h2 {
+  //   font-size: 1.2em;
+  // }
+
+  @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+
+  /* Tipografia padrão do sistema usada pelo GitHub */
+
+  font-family:
+    "Roboto Serif", "Open Sans", "Dejavu Sans", "Noto Sans", Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  font-size: 14px;
+  line-height: 1.5;
+  color: #1f2328;
+  background-color: #ffffff;
+  word-wrap: break-word;
+  max-width: 790px;
+  margin: 0 auto;
+  padding: 32px;
+  margin-top: 24px;
+  margin-bottom: 10px;
+
+  /* Títulos (H1 a H6) */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 600;
+    line-height: 1.25;
+    font-family: "Dejavu Sans";
+  }
+
+  /* Linha divisória abaixo de H1 e H2 */
+  h1 {
+    font-size: 1.8em;
+    padding-bottom: 0.2em;
+    border-bottom: 1px solid #d1d9e0;
+  }
+
+  h2 {
+    font-size: 1.4em;
+    padding-bottom: 0.3em;
+    // border-bottom: 1px solid #d1d9e0;
+  }
+
+  h3 {
+    font-size: 1.25em;
+  }
+
+  h4 {
+    font-size: 1em;
+  }
+
+  /* Parágrafos e espaçamentos */
+  p {
+    margin-top: 0;
+    margin-bottom: 15px;
+  }
+
+  em {
+    color: rgb(4, 8, 216);
+  }
+
+  /* Links */
+  a {
+    color: #0969da;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  /* Listas */
+  ul,
+  ol {
+    margin-top: 0;
+    margin-bottom: 16px;
+    padding-left: 2em;
+  }
+
+  li + li {
+    margin-top: 0.25em;
+  }
+
+  /* Citações (Blockquotes) */
+  blockquote {
+    /* top | right | bottom | left */
+    padding: 0.25em 1.5em 0.25pt 3em;
+    color: #59636e;
+    border-left: 0em solid #3e62c4;
+    background-color: #fcfcfc;
+    font-size: 1.18em;
+    font-family: "Times New Roman", Times, serif;
+    font-style: normal;
+    line-height: 1.16em;
+  }
+
+  blockquote strong {
+    font-weight: 600;
+    color: #414f61;
+  }
+
+  /* Código em linha (Inline code) */
+  code {
+    padding: 0.2em 0.4em;
+    margin: 0;
+    font-size: 85%;
+    white-space: break-spaces;
+    background-color: rgba(175, 184, 193, 0.2);
+    border-radius: 6px;
+    font-family:
+      ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+      "Liberation Mono", monospace;
+  }
+
+  /* Blocos de código (Pre + Code) */
+  pre {
+    padding: 16px;
+    overflow: auto;
+    font-size: 85%;
+    line-height: 1.45;
+    color: #1f2328;
+    background-color: #f6f8fa;
+    border-radius: 6px;
+    margin-top: 0;
+    margin-bottom: 16px;
+  }
+
+  pre code {
+    padding: 0;
+    margin: 0;
+    font-size: 100%;
+    background-color: transparent;
+    border: 0;
+  }
+
+  /* Tabelas */
+  table {
+    border-spacing: 0;
+    border-collapse: collapse;
+    width: max-content;
+    max-width: 100%;
+    overflow: auto;
+    margin-bottom: 16px;
+  }
+
+  table th,
+  table td {
+    padding: 6px 13px;
+    border: 1px solid #d1d9e0;
+  }
+
+  table th {
+    font-weight: 600;
+    background-color: #f6f8fa;
+  }
+
+  table tr:nth-child(2n) {
+    background-color: #f6f8fa;
+  }
+
+  /* Linha horizontal (HR) */
+  hr {
+    height: 0.25em;
+    padding: 0;
+    margin: 24px 0;
+    background-color: #d1d9e0;
+    border: 0;
+  }
+}
+```
