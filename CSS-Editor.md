@@ -19,13 +19,13 @@
   //   font-size: 1.2em;
   // }
 
-  @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+  @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap");
 
   /* Tipografia padrão do sistema usada pelo GitHub */
 
   font-family:
-    "Roboto Serif", "Open Sans", "Dejavu Sans", "Noto Sans", Helvetica, Arial, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji";
+    "Roboto Serif", "Open Sans", "Dejavu Sans", "Noto Sans", Helvetica, Arial,
+    sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   font-size: 14px;
   line-height: 1.5;
   color: #1f2328;
@@ -34,8 +34,9 @@
   max-width: 790px;
   margin: 0 auto;
   padding: 32px;
-  margin-top: 24px;
-  margin-bottom: 10px;
+  // margin-top: 24px;
+  // margin-bottom: 15px;
+  // margin-right: 24px;
 
   /* Títulos (H1 a H6) */
   h1,
@@ -46,24 +47,27 @@
   h6 {
     font-weight: 600;
     line-height: 1.25;
-    font-family: "Dejavu Sans";
+    // font-family: "Dejavu Sans";
+    margin-bottom: 10px;
   }
 
   /* Linha divisória abaixo de H1 e H2 */
   h1 {
-    font-size: 1.8em;
+    font-size: 1.6em;
     padding-bottom: 0.2em;
     border-bottom: 1px solid #d1d9e0;
   }
 
   h2 {
-    font-size: 1.4em;
+    font-size: 1.3em;
     padding-bottom: 0.3em;
+    color:#293442;
     // border-bottom: 1px solid #d1d9e0;
   }
-
+  
   h3 {
-    font-size: 1.25em;
+    color:#222222;
+    font-size: 1.2em;
   }
 
   h4 {
@@ -73,7 +77,9 @@
   /* Parágrafos e espaçamentos */
   p {
     margin-top: 0;
+    margin-left: 0px;
     margin-bottom: 15px;
+    line-height: 18px;
   }
 
   em {
@@ -106,13 +112,13 @@
   blockquote {
     /* top | right | bottom | left */
     padding: 0.25em 1.5em 0.25pt 3em;
-    color: #59636e;
+    color: #1c1c1d;
     border-left: 0em solid #3e62c4;
     background-color: #fcfcfc;
-    font-size: 1.18em;
+    font-size: 1.2em;
+    line-height: 1.1em;
     font-family: "Times New Roman", Times, serif;
     font-style: normal;
-    line-height: 1.16em;
   }
 
   blockquote strong {
