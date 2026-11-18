@@ -1,5 +1,7 @@
 ## Um modelo de CSS para o editor Markdown do VSCode
 
+### Pacote VSCode: 
+
 ```CSS
 /* Please visit the URL below for more information: */
 /*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
