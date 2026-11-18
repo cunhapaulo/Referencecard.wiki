@@ -1,9 +1,9 @@
-## 1. Configurar o VSCode para usar `ctrl+shift+B`:
+## 1. Configurar o VSCode para usar `ctrl+shift+B`
 
 Para executar esse comando no VS Code usando o atalho <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, você precisa configurar uma tarefa padrão de compilação (Default Build Task) no arquivo tasks.json.
 Abaixo está o passo a passo completo para configurar e tornar o comando dinâmico para qualquer arquivo Markdown que você estiver editando.
 
-Passo a passo para configurar o `tasks.json`
+Passo a passo para configurar o arquivo **tasks.json**
 
 1. Abra a Paleta de Comandos: Pressione `Ctrl+Shift+P` no VS Code.
 2. Crie o arquivo de tarefas: Digite `Tasks: Configure Default Build Task` e pressione Enter.
@@ -23,13 +23,17 @@ Passo a passo para configurar o `tasks.json`
                 "${file}",
                 "-o",
                 "${fileDirname}/${fileBasenameNoExtension}.pdf",
-                "--pdf-engine=xelatex",
-                "-V",
-                "papersize=a4",
-                "-V",
-                "fontsize=11pt",
-                "-V",
-                "geometry:margin=2.8cm"
+                "--pdf-engine=pdflatex",
+                // "-V",
+                // "documentclass=article",
+                // "-V",
+                // "papersize=a4",
+                // "-V",
+                // "fontsize=11pt",
+                // "-V",
+                // "geometry:margin=3.0cm",
+                // "-V",
+                // "lang=pt-BR",
             ],
             "group": {
                 "kind": "build",
@@ -46,11 +50,7 @@ Passo a passo para configurar o `tasks.json`
 - **Execução dinâmica**: As variáveis `${file}` e `${fileBasenameNoExtension}` substituem o nome fixo `reuniao01.md`. Assim, o atalho funciona para qualquer arquivo aberto na aba ativa do editor.
 - **Atalho direto**: A propriedade `"isDefault": true` dentro de `"group"` garante que o <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd> dispare a conversão imediatamente sem abrir menus de seleção.
 
-## 2. Configurar o arquivo Markdown `*.md`:
-
-
-
-## 3. Opções para uso no `PANDOC`:
+## 2. Opções para uso no comando de linha do `PANDOC`
 
 | Opção / Variável           | Exemplo de Uso               | Descrição                                                                                                                         |
 |----------------------------|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
@@ -71,3 +71,14 @@ Passo a passo para configurar o `tasks.json`
 | -V lang                    | -V lang=pt-BR                | Ajusta o idioma para hifenização e traduz termos automáticos (como "Capítulo" e "Sumário").                                       |
 | -V linestretch             | -V linestretch=1.5           | Controla o espaçamento entre linhas (ex: 1.5 para espaçamento 1,5).                                                               |
 | -V colorlinks              | -V colorlinks=true           | Colore os links e referências internas em vez de colocar caixas retangulares ao redor deles.                                      |
+
+## 3. Modelo de cabeçalho JSON para arquivo (Markdown \> LaTeX \> PDF)
+
+```Markdown
+---
+documentclass: article
+papersize: a4
+fontsize: 11pt
+geometry: margin=3.25cm
+lang: pt-BR
+---
