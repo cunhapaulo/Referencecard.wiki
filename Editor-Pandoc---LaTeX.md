@@ -1,5 +1,12 @@
 ## 1. Configurar o VSCode para usar `ctrl+shift+B`
 
+## Pacotes usados:
+
+1. Markdown Previewer
+2. PDF Previewer [(Link)](https://marketplace.visualstudio.com/items?itemName=mathematic.vscode-pdf)
+
+## Comando de compilação (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>)
+
 Para executar esse comando no VS Code usando o atalho <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, você precisa configurar uma tarefa padrão de compilação (Default Build Task) no arquivo tasks.json.
 Abaixo está o passo a passo completo para configurar e tornar o comando dinâmico para qualquer arquivo Markdown que você estiver editando.
 
