@@ -23,7 +23,7 @@
 
   /* Tipografia padrão do sistema usada pelo GitHub */
 
-  font-family:
+  font-family: 
     "Roboto Serif", "Open Sans", "Dejavu Sans", "Noto Sans", Helvetica, Arial,
     sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   font-size: 14px;
@@ -61,12 +61,12 @@
   h2 {
     font-size: 1.3em;
     padding-bottom: 0.3em;
-    color:#293442;
+    color: #293442;
     // border-bottom: 1px solid #d1d9e0;
   }
-  
+
   h3 {
-    color:#222222;
+    color: #222222;
     font-size: 1.2em;
   }
 
@@ -79,11 +79,13 @@
     margin-top: 0;
     margin-left: 0px;
     margin-bottom: 15px;
-    line-height: 18px;
+    line-height: 17.15px;
+    letter-spacing: -0.02em;
+    font-size: 0.98em;
   }
 
   em {
-    color: rgb(4, 8, 216);
+    color: rgb(97, 97, 97);
   }
 
   /* Links */
@@ -111,14 +113,14 @@
   /* Citações (Blockquotes) */
   blockquote {
     /* top | right | bottom | left */
-    padding: 0.25em 1.5em 0.25pt 3em;
     color: #1c1c1d;
     border-left: 0em solid #3e62c4;
     background-color: #fcfcfc;
-    font-size: 1.2em;
-    line-height: 1.1em;
-    font-family: "Times New Roman", Times, serif;
     font-style: normal;
+    font-size: 1.2em;
+    font-family: serif, times;
+    padding: 0.25em 1.5em 0.25pt 3em;
+    margin-bottom: -5px !important;
   }
 
   blockquote strong {
