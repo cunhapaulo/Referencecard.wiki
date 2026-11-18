@@ -81,15 +81,23 @@ Passo a passo para configurar o arquivo **tasks.json**
 
 ## 3. Modelo de cabeçalho JSON para arquivo (Markdown \> LaTeX \> PDF)
 
+Este arquivo JSON contém as configurações tanto para LaTeX quanto para HTML.
+
 ```Markdown
 ---
 documentclass: article
 papersize: a4
-fontsize: 11pt
-geometry: margin=3.25cm
+fontsize: 12pt
+geometry: margin=3.0cm
 lang: pt-BR
+margin-top: 2cm
+margin-left: 2cm
+margin-right: 2cm
 ---
 ```
+### Comando de linha: 
+- `pandoc reuniao01.md -s -o reuniao01.pdf` ou 
+- `pandoc reuniao01.md -s -o reuniao01.html`
 
 ### Modelos de Tabela em Markdown
 
