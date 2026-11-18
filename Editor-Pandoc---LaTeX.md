@@ -98,7 +98,9 @@ lang: pt-BR
   | Lula da Silva | 98.000-666 | São Bernardo | $ 1.900.000,00 |
   Table: Legenda da tabela.
   ```
-- **MODELO 2**
+
+- **Modelo 2**
+
 ```markdown
 -------------------------------------------------------------
  Centered   Default       **Right** Left
@@ -121,8 +123,8 @@ Table: Here's a multiline table without headers.
 
 ```
 
-.   
-- **MODELO 3**
+- **Modelo 3**  
+
 ```markdown
 +---------------+---------------+--------------------+
 | Fruit         | Price         | Advantages         |
@@ -136,8 +138,9 @@ Table: Here's a multiline table without headers.
 +---------------+---------------+--------------------+
 Table: Sample grid table.  
 ``` 
-.
-- **MODELO 4**
+
+- **Modelo 4**
+
 ```latex
 \begin{table}[ht]
 \caption{Performance After Post Filtering} % title name of the table 
