@@ -12,7 +12,11 @@
 - [ASCII Comments](https://github.com/cunhapaulo/Referencecard/wiki/Text-to-ASCII-Art-Generator)
 
 ## CSS para um editor Markdown
-- [CSS para Markdown em VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
+
+Como construir um editor no VSCode usando Markdown, Pandoc e LaTeX
+
+- [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
+- [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
 
 ## Typesetting
 - [MARKDOWN](https://github.com/cunhapaulo/Referencecard/wiki/Markdown)
