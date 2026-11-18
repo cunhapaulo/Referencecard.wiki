@@ -82,3 +82,86 @@ fontsize: 11pt
 geometry: margin=3.25cm
 lang: pt-BR
 ---
+```
+
+### Modelos de Tabela em Markdown
+
+- **Referência**: [Documentação do PANDOC - TABLES](https://pandoc.org/MANUAL.html#tables)
+
+#### **Tabela simples**
+
+  ```markdown
+  | Name          |    CEP     | Address      |         Salary |
+  | :------------ | :--------: | :----------- | -------------: |
+  | John Kennedy  | 66.050-520 | Washington   |     $ 1.200,00 |
+  | Angela Merkel | 66.050-500 | Berlin, 370  |     $ 3.500,00 |
+  | Lula da Silva | 98.000-666 | São Bernardo | $ 1.900.000,00 |
+  Table: Legenda da tabela.
+  ```
+- **MODELO 2**
+```markdown
+-------------------------------------------------------------
+ Centered   Default       **Right** Left
+  Header    Aligned     **Aligned** Aligned
+----------- ------- --------------- -------------------------
+   First    row                12.0 Example of a row that
+                                    spans multiple lines.
+
+  Second    row                 5.0 Here's another one. Note
+                                    the blank line between
+                                    rows.
+
+   Third    row                 4.0 Material to think about:
+
+                                    - Item 2
+
+                                    - Item 3              
+-------------------------------------------------------------
+Table: Here's a multiline table without headers.
+
+```
+
+.   
+- **MODELO 3**
+```markdown
++---------------+---------------+--------------------+
+| Fruit         | Price         | Advantages         |
++===============+===============+====================+
+| Bananas       | $1.34         | a. built-in wrapper|
+|               |               | b. bright color    |
++---------------+---------------+--------------------+
+| Oranges       | $2.10         | a. cures scurvy    |
+|               |               |       - Brazil     |
+|               |               | b. origin:         |
++---------------+---------------+--------------------+
+Table: Sample grid table.  
+``` 
+.
+- **MODELO 4**
+```latex
+\begin{table}[ht]
+\caption{Performance After Post Filtering} % title name of the table 
+\centering  % centering table
+
+\begin{tabular}{l c c rrrrrrr}    % creating 10 columns
+    \hline\hline    % inserting double-line
+    Audio                    & Audibility          & Decision & \multicolumn{7}{c}{Sum of Extracted Bits}
+    \\ [0.5ex] \hline    % inserts single-line
+
+    % Entering 1st row 
+    & & soft & 1 & $-1$ & 1 & 1 & $-1$ & $-1$ & 1 \\[-1ex]
+    \raisebox{1.5ex}{Police} & \raisebox{1.5ex}{5} & hard & 2 & $-4$ & 4 & 4 & $-2$ & $-4$ & 4 \\[1ex]
+
+    % Entering 2nd row 
+    & & soft & 1 & $-1$ & 1 & 1 & $-1$ & $-1$ & 1 \\[-1ex] \raisebox{1.5ex}{Beethoven} & \raisebox{1.5ex}{5}& hard &8 & $-8$ & 2 & 8 & $-8$ & $-8$ & 6 \\[1ex]
+
+    % Entering 3rd row 
+    & & soft & 1 & $-1$ & 1 & 1 & $-1$ & $-1$ & 1 \\[-1ex] \raisebox{1.5ex}{Metallica} & \raisebox{1.5ex}{5}& hard &4 & $-8$ & 8 & 4 & $-8$ & $-8$ & 8 \\[1ex]
+
+    % [1ex] adds vertical space 
+    \hline % inserts single-line
+\end{tabular}
+\label{tab:PPer}
+\end{table}
+
+```
