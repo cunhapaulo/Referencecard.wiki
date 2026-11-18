@@ -11,7 +11,7 @@
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
 - [ASCII Comments](https://github.com/cunhapaulo/Referencecard/wiki/Text-to-ASCII-Art-Generator)
 
-## CSS para um editor Markdown
+## Editor Pandoc \> Markdown \> \LaTeX \> PDF (VSCode)
 
 Como construir um editor no VSCode usando Markdown, Pandoc e LaTeX
 
