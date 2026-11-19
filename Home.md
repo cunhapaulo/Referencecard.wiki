@@ -26,7 +26,7 @@
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 
-## `VSCode` + `Pandoc` + `Markdown` \> `LaTeX` \> `HTML` \> `PDF`
+### `VSCode` + `Pandoc` + `Markdown` \> `LaTeX` \> `HTML` \> `PDF`
 Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HTML via LaTeX
 - [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
 - [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
