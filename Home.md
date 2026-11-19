@@ -1,9 +1,3 @@
-## Dissertações e Teses
-- [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Estrutura-Geral-de-Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
-- [Citação Indireta](https://github.com/cunhapaulo/Referencecard/wiki/Citacao-Indireta)
-- [Estrutura Planejada](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Estrutura-para-a-Disserta%C3%A7%C3%A3o)
-- [Proposta de Introdução](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Introdu%C3%A7%C3%A3o-%C3%A0-Disserta%C3%A7%C3%A3o)
-
 ## Typography, Colors \&  CSS
 - BEST APP: [colorize.design](https://colorize.design/) - Generate color palettes from any website.
 - BEST DESIGNERS: [Dribbble.com](https://dribbble.com/) - Work from the most talented and designers.
@@ -31,12 +25,12 @@
 ## Pandoc
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
-### VSCode + Pandoc para editar e converter Markdown \> \LaTeX \> HTML \> PDF (VSCode)
+
+## `VSCode` + `Pandoc` + `Markdown` \> `LaTeX` \> `HTML` \> `PDF`
 Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HTML via LaTeX
 - [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
 - [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
 - [Comandos Pandoc para conversão](https://github.com/cunhapaulo/Referencecard/wiki/Comandos-Pandoc)
-
 
 ## Greek Alphabet
 - [Greek Alphabet](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
@@ -45,14 +39,19 @@ Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HT
 - [Regular Expressions (REGEXP)](https://github.com/cunhapaulo/ReferenceCard/wiki/Regular-Expressions-(REGEXP))
 - [Design Patterns (Python)](https://github.com/cunhapaulo/ReferenceCard/wiki/Design-Patterns-%E2%80%90-Introduction)
 - [C++ Programming](https://github.com/cunhapaulo/ReferenceCard/wiki/C--plus-plus)
-- Python Programming:
+
+## Python Programming:
   - [Python](https://github.com/cunhapaulo/ReferenceCard/wiki/Python)
   - [Python examples](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-Examples)
   - [Python ‐ Functional Programming 1](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-1)
   - [Python ‐ Functional Programming 2](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-Functional-Programming-2)
   - [Python ‐ List Comprehension](https://github.com/cunhapaulo/ReferenceCard/wiki/Python-%E2%80%90-List-Comprehension)
-
-## Software & Configs
+#### Black (formatter)
+> - pip install black
+> - black meu_arquivo.py
+#### Ruff (formatter)
+> - pip install ruff
+> - ruff format meu_arquivo.py
 
 ## VSCode
 - [My Config](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-%E2%80%90-Config)
@@ -61,16 +60,6 @@ Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HT
 
 
 ## Tools
-
 ### Table Generator
 - [Table Generator](https://www.tablesgenerator.com/html_tables)
 
-### Python:
-
-#### Black (formatter)
-> - pip install black
-> - black meu_arquivo.py
-
-#### Ruff (formatter)
-> - pip install ruff
-> - ruff format meu_arquivo.py
