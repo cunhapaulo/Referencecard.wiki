@@ -11,13 +11,6 @@
 - [CSS tips](https://github.com/cunhapaulo/ReferenceCard/wiki/CSS)
 - [ASCII Comments](https://github.com/cunhapaulo/Referencecard/wiki/Text-to-ASCII-Art-Generator)
 
-## Editor Pandoc \> Markdown \> \LaTeX \> PDF (VSCode)
-
-Como construir um editor no VSCode usando Markdown, Pandoc e LaTeX
-
-- [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
-- [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
-
 ## Typesetting
 - [MARKDOWN](https://github.com/cunhapaulo/Referencecard/wiki/Markdown)
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
@@ -38,6 +31,11 @@ Como construir um editor no VSCode usando Markdown, Pandoc e LaTeX
 ## Pandoc
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
 - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
+### VSCode + Pandoc para editar e converter Markdown \> \LaTeX \> HTML \> PDF (VSCode)
+Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HTML via LaTeX
+- [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
+- [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
+- [Comandos Pandoc para conversão](https://github.com/cunhapaulo/Referencecard/wiki/Comandos-Pandoc)
 
 
 ## Greek Alphabet
