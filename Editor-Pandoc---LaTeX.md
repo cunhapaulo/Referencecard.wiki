@@ -79,7 +79,7 @@ Passo a passo para configurar o arquivo **tasks.json**
 | -V linestretch             | -V linestretch=1.5           | Controla o espaçamento entre linhas (ex: 1.5 para espaçamento 1,5).                                                               |
 | -V colorlinks              | -V colorlinks=true           | Colore os links e referências internas em vez de colocar caixas retangulares ao redor deles.                                      |
 
-## 3. Modelo de cabeçalho JSON para arquivo (Markdown \> LaTeX \> PDF)
+## 3. Modelos de cabeçalho JSON (Markdown \> LaTeX \> PDF)
 
 Este arquivo JSON contém as configurações tanto para LaTeX quanto para HTML.
 
@@ -95,6 +95,25 @@ margin-left: 2cm
 margin-right: 2cm
 ---
 ```
+e 
+```markdown
+---
+documentclass: book
+papersize: a4
+fontsize: 12pt
+geometry: margin=3.0cm
+lang: pt-BR
+title: Os Upanishads Sopro Vital do Eterno
+author: Suami Prabhavananda e Frederick Manchester
+header-includes:
+    - \setlength{\parindent}{1.5cm}
+    - \setlength{\parskip}{2pt}
+margin-top: 2cm
+margin-left: 2cm
+margin-right: 2cm
+---
+```
+
 ### Comando de linha: 
 - `pandoc reuniao01.md -s -o reuniao01.pdf` ou 
 - `pandoc reuniao01.md -s -o reuniao01.html`
