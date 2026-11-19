@@ -58,8 +58,12 @@ Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HT
 - [Config Tips](https://www.youtube.com/playlist?list=PLXDouhCU5r6q10ef9yXxzY4GwVpAQMvsZ)
 - [Color Styles](https://github.com/cunhapaulo/Referencecard/wiki/VS-Code-Color-Styles)
 
-
 ## Tools
 ### Table Generator
 - [Table Generator](https://www.tablesgenerator.com/html_tables)
 
+## Dissertações e Teses
+- [Trabalhos Acadêmicos](https://github.com/cunhapaulo/Referencecard/wiki/Estrutura-Geral-de-Disserta%C3%A7%C3%B5es-e-Teses-Acad%C3%AAmicas)
+- [Citação Indireta](https://github.com/cunhapaulo/Referencecard/wiki/Citacao-Indireta)
+- [Estrutura Planejada](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Estrutura-para-a-Disserta%C3%A7%C3%A3o)
+- [Proposta de Introdução](https://github.com/cunhapaulo/Referencecard/wiki/Proposta-de-Introdu%C3%A7%C3%A3o-%C3%A0-Disserta%C3%A7%C3%A3o)
