@@ -1,4 +1,5 @@
 ## Typography, Colors \&  CSS
+- Font discover: [luc.devroye.org](https://luc.devroye.org/fonts.html)
 - BEST APP: [colorize.design](https://colorize.design/) - Generate color palettes from any website.
 - BEST DESIGNERS: [Dribbble.com](https://dribbble.com/) - Work from the most talented and designers.
 - [Fonts and Colors](https://github.com/cunhapaulo/ReferenceCard/wiki/Fonts-and-Colors)
