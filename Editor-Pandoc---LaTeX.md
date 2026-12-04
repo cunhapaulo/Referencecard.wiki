@@ -85,16 +85,19 @@ Este arquivo JSON contém as configurações tanto para LaTeX quanto para HTML.
  
 ```markdown
 ---
-documentclass: book
+documentclass: article
 papersize: a4
 fontsize: 12pt
 geometry: margin=3.0cm
 lang: pt-BR
-title: Os Upanishads Sopro Vital do Eterno
-author: Suami Prabhavananda e Frederick Manchester
+title: Ciência Espírita
+author: Herculano Pires
 header-includes:
     - \setlength{\parindent}{1.5cm}
-    - \setlength{\parskip}{2pt}
+    - \setlength{\parskip}{4pt}
+    # - \usepackage[sfdefault]{FiraSans}
+    - \usepackage{DejaVuSansCondensed}
+    - \renewcommand*\familydefault{\sfdefault}
 margin-top: 2cm
 margin-left: 2cm
 margin-right: 2cm
