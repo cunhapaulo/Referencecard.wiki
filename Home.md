@@ -11,6 +11,13 @@
 - [MARP (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Marp)
 - [QUARTO (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Quarto)
 - [TYPST (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
+- [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
+  - Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HTML via LaTeX -  `VSCode` + `Pandoc` + `Markdown` \> `LaTeX` \> `HTML` \> `PDF`
+    - [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
+    - [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
+    - [Comandos Pandoc para conversão](https://github.com/cunhapaulo/Referencecard/wiki/Comandos-Pandoc)
+    - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
+
 
 ## LaTeX e TeX
 - [LATEX+ etc.](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
@@ -22,16 +29,6 @@
 - [BIBTEX-TIDY (BibTex formatter)](https://github.com/cunhapaulo/Referencecard/wiki/BibTex%E2%80%90Tidy)
 - [TEX-FMT (LaTeX code formatter)](https://github.com/cunhapaulo/Referencecard/wiki/TeX%E2%80%90FMT)
 - [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile#placeholders)
-
-## Pandoc
-- [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
-- [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
-
-### `VSCode` + `Pandoc` + `Markdown` \> `LaTeX` \> `HTML` \> `PDF`
-Como construir um ambiente no VSCode usando Markdown, Pandoc para gerar PDF e HTML via LaTeX
-- [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
-- [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
-- [Comandos Pandoc para conversão](https://github.com/cunhapaulo/Referencecard/wiki/Comandos-Pandoc)
 
 ## Greek Alphabet
 - [Greek Alphabet](https://github.com/cunhapaulo/ReferenceCard/wiki/Greek)
