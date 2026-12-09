@@ -1,3 +1,6 @@
+## AI
+- [Learning](https://github.com/cunhapaulo/Referencecard/wiki/AI-(Artificial-Inteligence))
+
 ## Typography, Colors \&  CSS
 - Font discover: [luc.devroye.org](https://luc.devroye.org/fonts.html)
 - BEST APP: [colorize.design](https://colorize.design/) - Generate color palettes from any website.
