@@ -47,7 +47,7 @@
     margin-left: 0px;
     margin-bottom: 15px;
     line-height: 1.25em;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.015em;
     font-size: 0.98em;
     // text-indent: 2em;
     
@@ -71,7 +71,7 @@
   h6 {
     font-weight: 600;
     line-height: 1.25;
-    font-family: "Dejavu Sans Condensed";
+    font-family:  "Dejavu Sans Condensed";
     // font-family: "Arial";
     margin-bottom: 10px;
     letter-spacing: -0.5px;
