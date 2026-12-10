@@ -25,13 +25,23 @@
 
   /* Tipografia padrão do sistema usada pelo GitHub */
 
+  --color-text: #242a36;
+  --color-header: #17007e;
+  --color-italic: #616161;
+  --color-bold: #161518;
+  --color-highlight: #4817fa;
+  --color-background: #ffffff;
+  --color-list-bold: #12122c;
+  --color-list-background: #e8eaeb5b;
+  --color-list-border: #cbd5e1;
+
   font-family:
     "Roboto Serif", "Open Sans", "Dejavu Sans", "Noto Sans", Helvetica, Arial,
     sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   font-size: 14.5px;
   line-height: 1.6;
-  color: #1f2328;
-  background-color: #ffffff;
+  color: var(--color-text);
+  background-color: var(--color-background);
   word-wrap: break-word;
   max-width: 790px;
   margin: 0 auto;
@@ -57,7 +67,7 @@
   }
 
   strong {
-    color: #2f323d;
+    color: var(--color-bold);
   }
 
   /* Títulos (H1 a H6) */
@@ -73,7 +83,7 @@
     // font-family: "Arial";
     margin-bottom: 10px;
     letter-spacing: -0.5px;
-    color: #17007e !important;
+    color: var(--color-header) !important;
   }
 
   /* Linha divisória abaixo de H1 e H2 */
@@ -87,7 +97,6 @@
     font-size: 1.3em;
     margin-top: 35px;
     padding-bottom: 0.3em;
-    color: #293442;
     border-bottom: 1px solid #d1d9e0;
   }
 
@@ -101,7 +110,7 @@
   }
 
   em {
-    color: rgb(97, 97, 97);
+    color: var(--color-italic);
   }
 
   /* Links */
@@ -141,7 +150,7 @@
 
   blockquote strong {
     font-weight: 600;
-    color: #414f61;
+    color: var(--color-list-bold) !important;
   }
 
   /* Código em linha (Inline code) */
@@ -208,7 +217,7 @@
     height: 0.25em;
     padding: 0;
     margin: 24px 0;
-    background-color: #d1d9e0;
+    background-color: var(--color-list-border);
     border: 0;
   }
 
@@ -219,6 +228,12 @@
     list-style: none;
     margin: 1rem 0;
     padding: 0;
+    background-color: var(--color-list-background);
+    border: 1px solid var(--color-list-border);
+    border-left: 1px solid var(--color-list-border); /* Destaque mais grosso na esquerda */
+    border-radius: 6px;
+    padding: 50px 50px 10px 40px;
+    background-color: var(--color-list-background);
   }
 
   blockquote ol > li {
@@ -252,6 +267,7 @@
     font-weight: 600;
     line-height: 1;
     box-sizing: border-box;
+    color: var(--color-highlight);
   }
 
   /* Linha vertical pontilhada conectando os círculos */
@@ -281,6 +297,10 @@
 
   blockquote ol > li p {
     margin: 0;
+  }
+
+  blockquote ol > li strong {
+    color: var(--color-highlight);
   }
 }
 ```
