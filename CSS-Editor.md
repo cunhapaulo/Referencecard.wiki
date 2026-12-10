@@ -30,6 +30,7 @@
   --color-italic: #616161;
   --color-bold: #161518;
   --color-highlight: #4817fa;
+  --color-highlight: #fa1f17;
   --color-background: #ffffff;
   --color-list-bold: #12122c;
   --color-list-background: #e8eaeb5b;
