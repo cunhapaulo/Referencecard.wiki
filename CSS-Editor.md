@@ -22,14 +22,15 @@
   // }
 
   @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap");
+  
 
   /* Tipografia padrão do sistema usada pelo GitHub */
 
-  font-family: 
+  font-family:
     "Roboto Serif", "Open Sans", "Dejavu Sans", "Noto Sans", Helvetica, Arial,
     sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: 14.5px;
+  line-height: 1.6;
   color: #1f2328;
   background-color: #ffffff;
   word-wrap: break-word;
@@ -39,6 +40,23 @@
   // margin-top: 24px;
   // margin-bottom: 15px;
   // margin-right: 24px;
+
+    /* Parágrafos e espaçamentos */
+  p {
+    margin-top: 0;
+    margin-left: 0px;
+    margin-bottom: 15px;
+    line-height: 1.25em;
+    letter-spacing: -0.02em;
+    font-size: 0.98em;
+    // text-indent: 2em;
+    
+  }
+
+  p + p {
+    text-indent: 1.5em;
+    margin-top: -10px;
+  }
 
   strong {
     color: #2f323d;
@@ -53,23 +71,26 @@
   h6 {
     font-weight: 600;
     line-height: 1.25;
-    // font-family: "Dejavu Sans";
+    font-family: "Dejavu Sans Condensed";
+    // font-family: "Arial";
     margin-bottom: 10px;
-    color: #031c50;
+    letter-spacing: -0.5px;
+    color: #17007e !important;
   }
 
   /* Linha divisória abaixo de H1 e H2 */
   h1 {
-    font-size: 1.6em;
-    padding-bottom: 0.2em;
-    border-bottom: 1px solid #d1d9e0;
+    font-size: 2em;
+    padding-bottom: 1.5em;
+    // border-bottom: 1px solid #d1d9e0;
   }
 
   h2 {
     font-size: 1.3em;
+    margin-top: 35px;
     padding-bottom: 0.3em;
     color: #293442;
-    // border-bottom: 1px solid #d1d9e0;
+    border-bottom: 1px solid #d1d9e0;
   }
 
   h3 {
@@ -79,16 +100,6 @@
 
   h4 {
     font-size: 1em;
-  }
-
-  /* Parágrafos e espaçamentos */
-  p {
-    margin-top: 0;
-    margin-left: 0px;
-    margin-bottom: 15px;
-    line-height: 17.15px;
-    letter-spacing: -0.02em;
-    font-size: 0.98em;
   }
 
   em {
@@ -114,7 +125,7 @@
   }
 
   li + li {
-    margin-top: 0.25em;
+    margin-top: 0.2em;
   }
 
   /* Citações (Blockquotes) */
