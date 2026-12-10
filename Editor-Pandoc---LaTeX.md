@@ -1,3 +1,33 @@
+## 0. Modelos de cabeçalho JSON (Markdown \> LaTeX \> PDF)
+
+Este arquivo JSON contém as configurações tanto para LaTeX quanto para HTML.
+ 
+```markdown
+---
+documentclass: article
+papersize: a4
+fontsize: 12pt
+geometry: margin=3.0cm
+lang: pt-BR
+title: Ciência Espírita
+author: Herculano Pires
+header-includes:
+    - \setlength{\parindent}{1.5cm}
+    - \setlength{\parskip}{4pt}
+    # - \usepackage[sfdefault]{FiraSans}
+    - \usepackage{DejaVuSansCondensed}
+    - \renewcommand*\familydefault{\sfdefault}
+margin-top: 2cm
+margin-left: 2cm
+margin-right: 2cm
+---
+```
+
+### Comando de linha: 
+- `pandoc reuniao01.md -s -o reuniao01.pdf` ou 
+- `pandoc reuniao01.md -s -o reuniao01.html`
+
+
 ## 1. Configurar o VSCode para usar `ctrl+shift+B`
 
 ## Pacotes usados:
@@ -78,35 +108,6 @@ Passo a passo para configurar o arquivo **tasks.json**
 | -V lang                    | -V lang=pt-BR                | Ajusta o idioma para hifenização e traduz termos automáticos (como "Capítulo" e "Sumário").                                       |
 | -V linestretch             | -V linestretch=1.5           | Controla o espaçamento entre linhas (ex: 1.5 para espaçamento 1,5).                                                               |
 | -V colorlinks              | -V colorlinks=true           | Colore os links e referências internas em vez de colocar caixas retangulares ao redor deles.                                      |
-
-## 3. Modelos de cabeçalho JSON (Markdown \> LaTeX \> PDF)
-
-Este arquivo JSON contém as configurações tanto para LaTeX quanto para HTML.
- 
-```markdown
----
-documentclass: article
-papersize: a4
-fontsize: 12pt
-geometry: margin=3.0cm
-lang: pt-BR
-title: Ciência Espírita
-author: Herculano Pires
-header-includes:
-    - \setlength{\parindent}{1.5cm}
-    - \setlength{\parskip}{4pt}
-    # - \usepackage[sfdefault]{FiraSans}
-    - \usepackage{DejaVuSansCondensed}
-    - \renewcommand*\familydefault{\sfdefault}
-margin-top: 2cm
-margin-left: 2cm
-margin-right: 2cm
----
-```
-
-### Comando de linha: 
-- `pandoc reuniao01.md -s -o reuniao01.pdf` ou 
-- `pandoc reuniao01.md -s -o reuniao01.html`
 
 ### Modelos de Tabela em Markdown
 
