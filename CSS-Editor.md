@@ -22,7 +22,6 @@
   // }
 
   @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap");
-  
 
   /* Tipografia padrão do sistema usada pelo GitHub */
 
@@ -41,16 +40,15 @@
   // margin-bottom: 15px;
   // margin-right: 24px;
 
-    /* Parágrafos e espaçamentos */
+  /* Parágrafos e espaçamentos */
   p {
     margin-top: 0;
     margin-left: 0px;
     margin-bottom: 15px;
-    line-height: 1.25em;
+    line-height: 1.2rem;
     letter-spacing: -0.015em;
-    font-size: 0.98em;
+    font-size: 1em;
     // text-indent: 2em;
-    
   }
 
   p + p {
@@ -71,7 +69,7 @@
   h6 {
     font-weight: 600;
     line-height: 1.25;
-    font-family:  "Dejavu Sans Condensed";
+    font-family: "Dejavu Sans Condensed", "Noto Sans", Arial;
     // font-family: "Arial";
     margin-bottom: 10px;
     letter-spacing: -0.5px;
@@ -212,6 +210,77 @@
     margin: 24px 0;
     background-color: #d1d9e0;
     border: 0;
+  }
+
+  // --------------------------------------------------------------
+
+  blockquote ol {
+    counter-reset: etapa;
+    list-style: none;
+    margin: 1rem 0;
+    padding: 0;
+  }
+
+  blockquote ol > li {
+    counter-increment: etapa;
+    position: relative;
+    padding-left: 3.25rem; /* espaço para o círculo (1.75rem) + respiro */
+    padding-bottom: 1.5rem;
+    font-family: "Dejavu Sans Condensed", "Noto Sans", Arial;
+    font-size: 11pt;
+    line-height: 1.12rem;
+  }
+
+  blockquote ol > li:last-child {
+    padding-bottom: 10;
+  }
+
+  /* Círculo com o número centralizado */
+  blockquote ol > li::before {
+    content: counter(etapa);
+    position: absolute;
+    left: 0;
+    top: 0.1rem;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+    border: 1.5px solid currentColor;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1;
+    box-sizing: border-box;
+  }
+
+  /* Linha vertical pontilhada conectando os círculos */
+  blockquote ol > li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: calc(0.875rem - 0.5px); /* centro exato do círculo de 1.75rem */
+    top: 2.05rem;
+    bottom: 0.2rem;
+    border-left: 2.5px dotted currentColor;
+    opacity: 0.75;
+  }
+
+  /* Hierarquia tipográfica interna do item (título, subtítulo/etiqueta, corpo) */
+  blockquote ol > li .etapa-titulo {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+  }
+
+  blockquote ol > li .etapa-subtitulo {
+    display: block;
+    font-style: italic;
+    opacity: 0.85;
+    margin-bottom: 0.45rem;
+  }
+
+  blockquote ol > li p {
+    margin: 0;
   }
 }
 ```
