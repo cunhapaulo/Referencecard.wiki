@@ -228,7 +228,7 @@
     padding-bottom: 1.5rem;
     font-family: "Dejavu Sans Condensed", "Noto Sans", Arial;
     font-size: 11pt;
-    line-height: 1.12rem;
+    line-height: 1.23rem;
   }
 
   blockquote ol > li:last-child {
@@ -240,7 +240,7 @@
     content: counter(etapa);
     position: absolute;
     left: 0;
-    top: 0.1rem;
+    top: -0.13rem;
     width: 1.75rem;
     height: 1.75rem;
     border-radius: 50%;
