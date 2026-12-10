@@ -40,6 +40,10 @@
   // margin-bottom: 15px;
   // margin-right: 24px;
 
+  strong {
+    color: #2f323d;
+  }
+
   /* Títulos (H1 a H6) */
   h1,
   h2,
@@ -51,6 +55,7 @@
     line-height: 1.25;
     // font-family: "Dejavu Sans";
     margin-bottom: 10px;
+    color: #031c50;
   }
 
   /* Linha divisória abaixo de H1 e H2 */
