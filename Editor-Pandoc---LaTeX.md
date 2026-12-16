@@ -9,8 +9,8 @@ papersize: a4
 fontsize: 12pt
 geometry: margin=3.0cm
 lang: pt-BR
-title: Ciência Espírita
-author: Herculano Pires
+title: Digite aqui o título do documento
+author: Digite aqui o nome do autor
 header-includes:
     - \setlength{\parindent}{1.5cm}
     - \setlength{\parskip}{4pt}
