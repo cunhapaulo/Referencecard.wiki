@@ -15,11 +15,11 @@
 - [QUARTO (Markdown slides)](https://github.com/cunhapaulo/ReferenceCard/wiki/Quarto)
 - [TYPST (typesetting)](https://github.com/cunhapaulo/ReferenceCard/wiki/Typst)
 - [PANDOC](https://github.com/cunhapaulo/ReferenceCard/wiki/Pandoc)
-  - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
   - Ambiente VSCode - Pandoc e Markdown -> PDF ou HTML
-    - [VSCode config](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
+    - [JSON e CSS VSCode](https://github.com/cunhapaulo/Referencecard/wiki/Editor-Pandoc---LaTeX)
     - [CSS para visualizar Markdown no VSCode](https://github.com/cunhapaulo/Referencecard/wiki/CSS-Editor)
     - [Comandos Pandoc para conversão](https://github.com/cunhapaulo/Referencecard/wiki/Comandos-Pandoc)
+  - [Markdown to LaTeX via Pandoc](https://github.com/cunhapaulo/ReferenceCard/wiki/Markdown-to-LaTeX-via-Pandoc)
 
 ## LaTeX e TeX
 - [LATEX+ etc.](https://github.com/cunhapaulo/ReferenceCard/wiki/LaTeX)
